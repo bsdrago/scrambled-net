@@ -25,7 +25,7 @@ Comparado com o código de https://github.com/SilentServices/Scrambled-Net, comm
 ## O que o relatório não menciona
 
 - Master e Insane ligam as bordas opostas do tabuleiro. No Insane, peças com 3 ou 4 conexões ficam invisíveis.
-- O tamanho do tabuleiro depende do nível e da tela (de 6x4 a 17x10).
+- O tamanho do tabuleiro depende do nível e da tela (de 5x4 a 17x10).
 - Toque longo (650 ms) trava a peça. Girar a mesma peça várias vezes seguidas conta como um clique.
 - "Solve it!" resolve sozinho; usar isso anula o recorde.
 - Pelo menos 85% das células devem ser usadas; o gerador tenta até 10 vezes.
