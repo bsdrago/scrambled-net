@@ -18,6 +18,10 @@ namespace ScrambledNet.DevConsole
     {
         const int MaximumLines = 500;
 
+        // Every character has the same width, so columns and boards line up.
+        static readonly string[] MonospacedFonts =
+            { "Cascadia Mono", "Consolas", "Menlo", "DejaVu Sans Mono", "Courier New" };
+
         readonly ConsoleCommands commands = new ConsoleCommands();
 
         PanelRenderer panel;
@@ -31,6 +35,7 @@ namespace ScrambledNet.DevConsole
             commands.Register("version", "Shows the Unity and C# runtime versions.",
                 _ => $"Unity {Application.unityVersion}, .NET {System.Environment.Version}");
             CoreCommands.Register(commands);
+            BoardCommands.Register(commands);
 
             panel = GetComponent<PanelRenderer>();
             panel.RegisterUIReloadCallback(OnUIReload);
@@ -58,6 +63,9 @@ namespace ScrambledNet.DevConsole
             if (version == uiVersion)
                 return;
             uiVersion = version;
+
+            Font font = Font.CreateDynamicFontFromOSFont(MonospacedFonts, 24);
+            root.style.unityFontDefinition = FontDefinition.FromFont(font);
 
             output = root.Q<ScrollView>("output");
             input = root.Q<TextField>("input");
