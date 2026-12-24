@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Console.uss" />
+    <ui:VisualElement class="screen">
+        <ui:ScrollView name="output" class="output" />
+        <ui:VisualElement class="prompt">
+            <ui:Label text="&gt;" class="prompt-sign" />
+            <ui:TextField name="input" class="input" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,7 @@
+{
+    "name": "ScrambledNet.Core",
+    "rootNamespace": "ScrambledNet.Core",
+    "references": [],
+    "autoReferenced": false,
+    "noEngineReferences": true
+}

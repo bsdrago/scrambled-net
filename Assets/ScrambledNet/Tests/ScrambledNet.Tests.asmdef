@@ -1,0 +1,11 @@
+{
+    "name": "ScrambledNet.Tests",
+    "rootNamespace": "ScrambledNet.Tests",
+    "references": [
+        "ScrambledNet.Core"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

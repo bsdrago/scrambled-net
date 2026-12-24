@@ -1,0 +1,36 @@
+.screen {
+    flex-grow: 1;
+    padding: 24px;
+    background-color: rgb(16, 20, 28);
+    font-size: 24px;
+}
+
+.output {
+    flex-grow: 1;
+}
+
+/* Keep line breaks and aligned columns. */
+.line {
+    white-space: pre-wrap;
+    margin-bottom: 4px;
+}
+
+.command { color: rgb(120, 190, 255); }
+.result { color: rgb(235, 238, 245); }
+.info { color: rgb(150, 160, 175); }
+.problem { color: rgb(255, 130, 110); }
+
+.prompt {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.prompt-sign {
+    color: rgb(110, 230, 130);
+    margin-right: 8px;
+}
+
+.input {
+    flex-grow: 1;
+}

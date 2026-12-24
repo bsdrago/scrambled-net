@@ -1,0 +1,8 @@
+{
+    "name": "ScrambledNet.DevConsole",
+    "rootNamespace": "ScrambledNet.DevConsole",
+    "references": [
+        "ScrambledNet.Core"
+    ],
+    "autoReferenced": false
+}
