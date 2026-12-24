@@ -24,6 +24,7 @@ namespace ScrambledNet.DevConsole
 
         readonly ConsoleCommands commands = new ConsoleCommands();
 
+        GameCommands game;
         PanelRenderer panel;
         int uiVersion;
         ScrollView output;
@@ -37,7 +38,8 @@ namespace ScrambledNet.DevConsole
             CoreCommands.Register(commands);
             BoardCommands.Register(commands);
             NetworkCommands.Register(commands);
-            new GameCommands().Register(commands);
+            game = new GameCommands(text => Print(text, "result"));
+            game.Register(commands);
 
             panel = GetComponent<PanelRenderer>();
             panel.RegisterUIReloadCallback(OnUIReload);
@@ -46,6 +48,11 @@ namespace ScrambledNet.DevConsole
         void OnDestroy()
         {
             panel.UnregisterUIReloadCallback(OnUIReload);
+        }
+
+        void Update()
+        {
+            game.Tick(Time.deltaTime);
         }
 
         void OnEnable()

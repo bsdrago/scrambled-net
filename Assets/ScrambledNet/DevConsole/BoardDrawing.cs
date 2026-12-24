@@ -21,6 +21,7 @@ namespace ScrambledNet.DevConsole
 
         const string ConnectedColor = "#6EE682";
         const string DisconnectedColor = "#6B7588";
+        const string LockedMark = "<mark=#FFD24D40>";
 
         // Each cell takes three characters, so the cables meet between cells.
         public static string Draw(Board board)
@@ -36,7 +37,7 @@ namespace ScrambledNet.DevConsole
             return text.ToString();
         }
 
-        // The same drawing, with coordinates and colors. Connected cells are green.
+        // The same drawing, with coordinates. Connected cells are green and locked ones are marked.
         public static string DrawGame(Board board)
         {
             var text = new StringBuilder("   ");
@@ -50,7 +51,11 @@ namespace ScrambledNet.DevConsole
                 {
                     Cell cell = board[x, y];
                     text.Append("<color=").Append(cell.IsConnected ? ConnectedColor : DisconnectedColor).Append('>');
+                    if (cell.IsLocked)
+                        text.Append(LockedMark);
                     AppendCell(text, cell);
+                    if (cell.IsLocked)
+                        text.Append("</mark>");
                     text.Append("</color>");
                 }
             }

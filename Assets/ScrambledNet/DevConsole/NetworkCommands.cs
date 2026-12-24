@@ -27,9 +27,11 @@ namespace ScrambledNet.DevConsole
 
         static string Show(string command, string[] arguments, bool scramble)
         {
-            if (!TryCreateBoard(arguments, scramble, out Board board, out string title))
+            if (!TryReadGame(arguments, out SkillLevel level, out int seed))
                 return $"Usage: {command} {Arguments}";
 
+            // The seed is shown, so the board can be repeated.
+            Board board = CreateBoard(level, seed, scramble);
             int used = 0;
             foreach (Cell cell in board.Cells)
             {
@@ -37,28 +39,26 @@ namespace ScrambledNet.DevConsole
                     used++;
             }
             int total = board.Width * board.Height;
-            return $"{title}: {used} of {total} cells. S is the server.\n{BoardDrawing.Draw(board)}";
+            return $"{level}, seed {seed}: {used} of {total} cells. S is the server.\n{BoardDrawing.Draw(board)}";
         }
 
-        // Reads "<level> [seed]" and creates that board.
-        internal static bool TryCreateBoard(
-            string[] arguments, bool scramble, out Board board, out string title)
+        // Reads "<level> [seed]". Without a seed, chooses one.
+        internal static bool TryReadGame(string[] arguments, out SkillLevel level, out int seed)
         {
-            board = null;
-            title = null;
+            level = SkillLevel.Novice;
+            seed = new Random().Next(1000);
             if (arguments.Length < 1 || arguments.Length > 2)
                 return false;
-            if (!BoardCommands.TryReadLevel(arguments[0], out SkillLevel level))
+            if (!BoardCommands.TryReadLevel(arguments[0], out level))
                 return false;
+            return arguments.Length == 1 || int.TryParse(arguments[1], out seed);
+        }
 
-            // Without a seed, choose one and show it, so the board can be repeated.
-            int seed = new Random().Next(1000);
-            if (arguments.Length == 2 && !int.TryParse(arguments[1], out seed))
-                return false;
-
+        static Board CreateBoard(SkillLevel level, int seed, bool scramble)
+        {
             LevelRules rules = LevelRules.For(level);
             BoardSize size = BoardSize.For(level);
-            board = new Board(size.Major, size.Minor, rules.Wraps);
+            var board = new Board(size.Major, size.Minor, rules.Wraps);
             var generator = new BoardGenerator(new Random(seed));
             generator.Generate(board, rules);
             if (scramble)
@@ -67,11 +67,10 @@ namespace ScrambledNet.DevConsole
                 FinishTurns(board);
             }
 
-            title = $"{level}, seed {seed}";
-            return true;
+            return board;
         }
 
-        internal static void FinishTurns(Board board)
+        static void FinishTurns(Board board)
         {
             foreach (Cell cell in board.Cells)
             {
