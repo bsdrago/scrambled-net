@@ -8,7 +8,6 @@
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
 using System;
-using System.Text;
 using ScrambledNet.Core;
 
 namespace ScrambledNet.DevConsole
@@ -17,10 +16,6 @@ namespace ScrambledNet.DevConsole
     public static class NetworkCommands
     {
         const string Arguments = "<novice|normal|expert|master|insane> [seed]";
-
-        // One symbol for each number from 0 to 15. Terminals have a double line.
-        const string Symbols = "\u00B7\u2562\u2564\u2510\u255F\u2500\u250C\u252C"
-                             + "\u2567\u2518\u2502\u2524\u2514\u2534\u251C\u253C";
 
         public static void Register(ConsoleCommands commands)
         {
@@ -32,27 +27,8 @@ namespace ScrambledNet.DevConsole
 
         static string Show(string command, string[] arguments, bool scramble)
         {
-            string usage = $"Usage: {command} {Arguments}";
-            if (arguments.Length < 1 || arguments.Length > 2)
-                return usage;
-            if (!BoardCommands.TryReadLevel(arguments[0], out SkillLevel level))
-                return usage;
-
-            // Without a seed, choose one and show it, so the board can be repeated.
-            int seed = new Random().Next(1000);
-            if (arguments.Length == 2 && !int.TryParse(arguments[1], out seed))
-                return usage;
-
-            LevelRules rules = LevelRules.For(level);
-            BoardSize size = BoardSize.For(level);
-            var board = new Board(size.Major, size.Minor, rules.Wraps);
-            var generator = new BoardGenerator(new Random(seed));
-            generator.Generate(board, rules);
-            if (scramble)
-            {
-                generator.Scramble(board, rules);
-                FinishTurns(board);
-            }
+            if (!TryCreateBoard(arguments, scramble, out Board board, out string title))
+                return $"Usage: {command} {Arguments}";
 
             int used = 0;
             foreach (Cell cell in board.Cells)
@@ -61,43 +37,47 @@ namespace ScrambledNet.DevConsole
                     used++;
             }
             int total = board.Width * board.Height;
-            return $"{level}, seed {seed}: {used} of {total} cells. S is the server.\n{Draw(board)}";
+            return $"{title}: {used} of {total} cells. S is the server.\n{BoardDrawing.Draw(board)}";
         }
 
-        static void FinishTurns(Board board)
+        // Reads "<level> [seed]" and creates that board.
+        internal static bool TryCreateBoard(
+            string[] arguments, bool scramble, out Board board, out string title)
+        {
+            board = null;
+            title = null;
+            if (arguments.Length < 1 || arguments.Length > 2)
+                return false;
+            if (!BoardCommands.TryReadLevel(arguments[0], out SkillLevel level))
+                return false;
+
+            // Without a seed, choose one and show it, so the board can be repeated.
+            int seed = new Random().Next(1000);
+            if (arguments.Length == 2 && !int.TryParse(arguments[1], out seed))
+                return false;
+
+            LevelRules rules = LevelRules.For(level);
+            BoardSize size = BoardSize.For(level);
+            board = new Board(size.Major, size.Minor, rules.Wraps);
+            var generator = new BoardGenerator(new Random(seed));
+            generator.Generate(board, rules);
+            if (scramble)
+            {
+                generator.Scramble(board, rules);
+                FinishTurns(board);
+            }
+
+            title = $"{level}, seed {seed}";
+            return true;
+        }
+
+        internal static void FinishTurns(Board board)
         {
             foreach (Cell cell in board.Cells)
             {
                 while (cell.IsTurning)
                     cell.Tick(Cell.DefaultTurnDuration);
             }
-        }
-
-        // Each cell takes three characters, so the cables meet between cells.
-        static string Draw(Board board)
-        {
-            var text = new StringBuilder();
-            for (int y = 0; y < board.Height; y++)
-            {
-                if (y > 0)
-                    text.Append('\n');
-                for (int x = 0; x < board.Width; x++)
-                    Append(text, board[x, y]);
-            }
-            return text.ToString();
-        }
-
-        static void Append(StringBuilder text, Cell cell)
-        {
-            if (cell.IsBlind)
-            {
-                text.Append(cell.IsServer ? " S " : " ? ");
-                return;
-            }
-
-            text.Append(cell.Connections.Has(Direction.Left) ? '\u2500' : ' ');
-            text.Append(cell.IsServer ? 'S' : Symbols[(int)cell.Connections]);
-            text.Append(cell.Connections.Has(Direction.Right) ? '\u2500' : ' ');
         }
     }
 }

@@ -20,8 +20,10 @@
 .info { color: rgb(150, 160, 175); }
 .problem { color: rgb(255, 130, 110); }
 
+/* Without flex-shrink: 0, a long output would squeeze the input field. */
 .prompt {
     flex-direction: row;
+    flex-shrink: 0;
     align-items: center;
     margin-top: 12px;
 }

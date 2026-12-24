@@ -37,6 +37,7 @@ namespace ScrambledNet.DevConsole
             CoreCommands.Register(commands);
             BoardCommands.Register(commands);
             NetworkCommands.Register(commands);
+            new GameCommands().Register(commands);
 
             panel = GetComponent<PanelRenderer>();
             panel.RegisterUIReloadCallback(OnUIReload);
@@ -111,7 +112,8 @@ namespace ScrambledNet.DevConsole
             if (output == null)
                 return;
 
-            var line = new Label(text) { enableRichText = false };
+            // Only results use color tags. What the user types is shown as it is.
+            var line = new Label(text) { enableRichText = styleClass == "result" };
             line.AddToClassList("line");
             line.AddToClassList(styleClass);
             output.Add(line);
