@@ -2,6 +2,7 @@
     "name": "ScrambledNet.Editor",
     "rootNamespace": "ScrambledNet.Editor",
     "references": [
+        "ScrambledNet.View",
         "Unity.Recorder",
         "Unity.Recorder.Base",
         "Unity.Recorder.Editor"

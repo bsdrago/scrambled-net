@@ -6,7 +6,7 @@
 
 A Unity port of the puzzle game **Scrambled Net**, targeting Android, Windows and WebGL. The player rotates the tiles of a scrambled network until every terminal is connected to the server.
 
-Status: in preparation, the code translation has not started yet.
+Status: in development. The rules of the game are done and tested, and the board is already drawn. Touch input, menus, sounds and saving are still missing.
 
 ### Origin and credits
 
@@ -18,6 +18,8 @@ This project is a derivative work of:
 - The original is an implementation of the KDE game **KNetWalk**, by Andi Peredri, Thomas Nagy and Reinhold Kainhofer.
 
 Unity port, in C#: © 2026 Bruno Drago. Work started on 24 December 2026.
+
+The cable, computer and server images are rendered at a higher resolution from the original SVG files, kept in `ArtSource/svg`. The tile backgrounds and the pulses were redrawn in the same style by `ArtSource/make_art.py`.
 
 This port is unofficial and is not affiliated with the original authors.
 
@@ -37,7 +39,7 @@ Unity `7000.0.0b2`, with the Android and Web modules to build for those platform
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
 
-Situação: em preparação, a tradução do código ainda não começou.
+Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e o tabuleiro já é desenhado. Ainda faltam o toque, os menus, os sons e o salvamento.
 
 ### Origem e créditos
 
@@ -49,6 +51,8 @@ Este projeto é um trabalho derivado de:
 - O original é uma implementação do jogo **KNetWalk**, do KDE, de Andi Peredri, Thomas Nagy e Reinhold Kainhofer.
 
 Port para Unity, em C#: © 2026 Bruno Drago. Trabalho iniciado em 24/12/2026.
+
+As imagens dos cabos, computadores e servidor são geradas em resolução maior a partir dos SVGs originais, guardados em `ArtSource/svg`. Os fundos das peças e os pulsos foram redesenhados no mesmo estilo por `ArtSource/make_art.py`.
 
 Este port não é oficial e não tem ligação com os autores originais.
 

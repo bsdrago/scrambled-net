@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f470da5317e97046b3eb7871564d8d8, type: 3}
+  m_Name: ClassicTiles
+  m_EditorClassIdentifier: ScrambledNet.View::ScrambledNet.View.TileSprites
+  connectedCables:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: e6f63ad6e5f8679439eb918b0067a29c, type: 3}
+  - {fileID: 21300000, guid: 7e0b73c3de7c08c49967edb79dcc873e, type: 3}
+  - {fileID: 21300000, guid: 0840df21cafe668419db9122daf363d3, type: 3}
+  - {fileID: 21300000, guid: d012ef49d5560754297504a224babbfd, type: 3}
+  - {fileID: 21300000, guid: ee4359455ec3aba46ba1a781013d2c2b, type: 3}
+  - {fileID: 21300000, guid: e10ca52f31e306e439e3a0538157ab01, type: 3}
+  - {fileID: 21300000, guid: 3b1cf7fa77d9f944e8178295d4c09485, type: 3}
+  - {fileID: 21300000, guid: a2a2aa9efad99eb439d49add01dc9fbe, type: 3}
+  - {fileID: 21300000, guid: 0dc2886d04a57bf4d8066e150033df0d, type: 3}
+  - {fileID: 21300000, guid: 80ba305dd358d4742b03af9d98ddd5aa, type: 3}
+  - {fileID: 21300000, guid: 5a85cc6c72a9bd1438288ce5ed57340e, type: 3}
+  - {fileID: 21300000, guid: 4a6c331db0423ad45893e8288cfc9296, type: 3}
+  - {fileID: 21300000, guid: 44c43ddd411fefc45a0898c36b330304, type: 3}
+  - {fileID: 21300000, guid: b137d5ace4a9be94b952302c96ec4e65, type: 3}
+  - {fileID: 21300000, guid: b5d1591866af3ce48bb9c3883d4e675b, type: 3}
+  disconnectedCables:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: 4663589a09854c249a28baa68fe3e63f, type: 3}
+  - {fileID: 21300000, guid: 1150902ff5c0ca8489468a426e6f4ca8, type: 3}
+  - {fileID: 21300000, guid: 640870c066b41964a81054ed9d699a1d, type: 3}
+  - {fileID: 21300000, guid: 46fa609ad2b64884fa0a25275997bfa4, type: 3}
+  - {fileID: 21300000, guid: 56ce3dd39f8403545b37b041141d45a9, type: 3}
+  - {fileID: 21300000, guid: 7a5fd7b28cf2d4a4488a3d272c1f8d14, type: 3}
+  - {fileID: 21300000, guid: 4456fb434248420468f28d09f159c4a7, type: 3}
+  - {fileID: 21300000, guid: 6bd363f085284d34f9575bcb0c1a0605, type: 3}
+  - {fileID: 21300000, guid: 6ff898a4bccf4cb439c3e846a3ad9057, type: 3}
+  - {fileID: 21300000, guid: 76b127f556b0c324e8356b2f95135966, type: 3}
+  - {fileID: 21300000, guid: b17527904d0c2004da80565eb055b962, type: 3}
+  - {fileID: 21300000, guid: 2763ea7bcdb7a804d881d34a314373ab, type: 3}
+  - {fileID: 21300000, guid: a55f00baaa463f447b4e757980eda830, type: 3}
+  - {fileID: 21300000, guid: a840c26975af8034ab575d86bc621506, type: 3}
+  - {fileID: 21300000, guid: a49d8b7780b1bdb4ebc87f611a58b81b, type: 3}
+  normalTile: {fileID: 21300000, guid: 6d173ddb8c93e554ca2b9875fe99e88c, type: 3}
+  lockedTile: {fileID: 21300000, guid: b75fd55347d57334b842e7b78e738fef, type: 3}
+  emptyTile: {fileID: 21300000, guid: 733fb669fcdcd24418067eb91234126f, type: 3}
+  terminalOff: {fileID: 21300000, guid: d61e20f30a5ef5746bae875fbffc10cf, type: 3}
+  terminalOn: {fileID: 21300000, guid: 8539d3b74e4f0f84aa5c3b0a0fe6c723, type: 3}
+  server: {fileID: 21300000, guid: a22e3e9546f9938499010794d8ff3871, type: 3}
+  serverSolved: {fileID: 21300000, guid: a11ead097047c834e80f0c5acb53bc8d, type: 3}
