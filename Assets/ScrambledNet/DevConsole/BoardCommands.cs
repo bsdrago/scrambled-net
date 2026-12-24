@@ -45,8 +45,7 @@ namespace ScrambledNet.DevConsole
             if (arguments.Length != 1 && arguments.Length != 3)
                 return Usage;
 
-            // TryParse also accepts numbers, so IsDefined refuses the ones that are not a level.
-            if (!Enum.TryParse(arguments[0], true, out SkillLevel level) || !Enum.IsDefined(typeof(SkillLevel), level))
+            if (!TryReadLevel(arguments[0], out SkillLevel level))
                 return Usage;
 
             BoardSize size = BoardSize.For(level);
@@ -60,6 +59,12 @@ namespace ScrambledNet.DevConsole
                 return $"The cell must be from 0 0 to {board.Width - 1} {board.Height - 1}.";
 
             return Draw(board, board[x, y]);
+        }
+
+        // TryParse also accepts numbers, so IsDefined refuses the ones that are not a level.
+        internal static bool TryReadLevel(string text, out SkillLevel level)
+        {
+            return Enum.TryParse(text, true, out level) && Enum.IsDefined(typeof(SkillLevel), level);
         }
 
         // "O" is the chosen cell. L, D, R and U are its neighbors.

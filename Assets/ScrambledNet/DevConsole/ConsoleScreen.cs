@@ -36,6 +36,7 @@ namespace ScrambledNet.DevConsole
                 _ => $"Unity {Application.unityVersion}, .NET {System.Environment.Version}");
             CoreCommands.Register(commands);
             BoardCommands.Register(commands);
+            NetworkCommands.Register(commands);
 
             panel = GetComponent<PanelRenderer>();
             panel.RegisterUIReloadCallback(OnUIReload);
