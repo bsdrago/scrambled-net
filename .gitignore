@@ -153,3 +153,6 @@ crashlytics-build.properties
 
 # Generated per machine by Unity 7
 /Assets/*.gen.props
+
+# Lesson videos (local documentation)
+/Videos/

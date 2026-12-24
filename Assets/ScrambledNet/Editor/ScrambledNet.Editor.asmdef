@@ -1,0 +1,13 @@
+{
+    "name": "ScrambledNet.Editor",
+    "rootNamespace": "ScrambledNet.Editor",
+    "references": [
+        "Unity.Recorder",
+        "Unity.Recorder.Base",
+        "Unity.Recorder.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

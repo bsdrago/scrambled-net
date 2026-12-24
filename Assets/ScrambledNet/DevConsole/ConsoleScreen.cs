@@ -30,6 +30,7 @@ namespace ScrambledNet.DevConsole
             commands.Register("clear", "Clears the screen.", _ => ClearOutput());
             commands.Register("version", "Shows the Unity and C# runtime versions.",
                 _ => $"Unity {Application.unityVersion}, .NET {System.Environment.Version}");
+            CoreCommands.Register(commands);
 
             panel = GetComponent<PanelRenderer>();
             panel.RegisterUIReloadCallback(OnUIReload);

@@ -2,10 +2,19 @@
     "name": "ScrambledNet.Tests",
     "rootNamespace": "ScrambledNet.Tests",
     "references": [
-        "ScrambledNet.Core"
+        "ScrambledNet.Core",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
     ],
     "includePlatforms": [
         "Editor"
     ],
-    "autoReferenced": false
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
 }
