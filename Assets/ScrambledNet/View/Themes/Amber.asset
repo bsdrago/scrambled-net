@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ecee1174e1e964c859a149aec13ce8, type: 3}
+  m_Name: Amber
+  m_EditorClassIdentifier: ScrambledNet.View::ScrambledNet.View.Theme
+  id: amber
+  sprites: {fileID: 11400000, guid: 560a0a3cc2a1e6b458d603b5c3a43bad, type: 2}
+  background: {r: 0.05882353, g: 0.039215688, b: 0.011764706, a: 1}
+  tile: {r: 0.10980392, g: 0.078431375, b: 0.03137255, a: 1}
+  tileEdge: {r: 0.18039216, g: 0.13333334, b: 0.05882353, a: 1}
+  lockedTile: {r: 0.24705882, g: 0.18039216, b: 0.0627451, a: 1}
+  emptyTile: {r: 0.05882353, g: 0.039215688, b: 0.011764706, a: 1}
+  padlock: {r: 1, g: 0.8117647, b: 0.4392157, a: 1}
+  focus: {r: 1, g: 0.9529412, b: 0.8392157, a: 1}
+  shine: {r: 1, g: 0.8117647, b: 0.4392157, a: 1}
+  cableOn: {r: 1, g: 0.6901961, b: 0, a: 1}
+  cableOff: {r: 0.45490196, g: 0.34117648, b: 0.10980392, a: 1}
+  data: {r: 1, g: 0.9529412, b: 0.8392157, a: 1}
+  dataEdge: {r: 1, g: 0.6901961, b: 0, a: 1}
+  spark: {r: 1, g: 0.8784314, b: 0.627451, a: 1}
+  glow: {r: 1, g: 0.6901961, b: 0, a: 1}
+  frameOn: {r: 1, g: 0.8117647, b: 0.4392157, a: 1}
+  frameOff: {r: 0.5411765, g: 0.41568628, b: 0.17254902, a: 1}
+  screenOn: {r: 1, g: 0.6901961, b: 0, a: 1}
+  screenOff: {r: 0.05882353, g: 0.039215688, b: 0.011764706, a: 1}
+  bars: {r: 0.10980392, g: 0.078431375, b: 0.03137255, a: 1}
+  serverFrame: {r: 1, g: 0.8117647, b: 0.4392157, a: 1}
+  serverRack: {r: 0.24705882, g: 0.18039216, b: 0.0627451, a: 1}
+  ledOn: {r: 1, g: 0.8784314, b: 0.627451, a: 1}
+  ledWait: {r: 0.5411765, g: 0.41568628, b: 0.17254902, a: 1}

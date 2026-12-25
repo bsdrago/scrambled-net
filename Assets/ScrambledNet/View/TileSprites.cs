@@ -7,11 +7,27 @@
 //
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
+using System;
+using ScrambledNet.Core;
 using UnityEngine;
 
 namespace ScrambledNet.View
 {
-    /// <summary>The images of a theme. Another theme is just another asset of this type.</summary>
+    /// <summary>One image of a drawing made of several, each with its own color.</summary>
+    [Serializable]
+    public struct TileLayer
+    {
+        public Sprite sprite;
+        public ThemePart part;
+
+        public TileLayer(Sprite sprite, ThemePart part)
+        {
+            this.sprite = sprite;
+            this.part = part;
+        }
+    }
+
+    /// <summary>The images of the board. Several themes may share them, with other colors.</summary>
     [CreateAssetMenu(menuName = "Scrambled Net/Tile Sprites")]
     public sealed class TileSprites : ScriptableObject
     {
@@ -23,19 +39,31 @@ namespace ScrambledNet.View
         public Sprite normalTile;
         public Sprite lockedTile;
         public Sprite emptyTile;
+        [Tooltip("Optional: drawn over a locked cell.")]
+        public Sprite padlock;
+        public Sprite focus;
 
-        [Header("Devices")]
-        public Sprite terminalOff;
-        public Sprite terminalOn;
-        public Sprite server;
-        public Sprite serverSolved;
+        [Header("Devices, from the back to the front")]
+        public TileLayer[] terminalOff;
+        public TileLayer[] terminalOn;
+        public TileLayer[] server;
+        public TileLayer[] serverSolved;
 
-        [Header("Data in the cables")]
-        public Sprite pulse;
-        public Sprite pulseGrey;
+        [Header("Data in the cables, from the back to the front")]
+        public TileLayer[] pulse;
+        public TileLayer[] pulseGrey;
         public Sprite glow;
 
         [Header("Shine of a refused cell, frame by frame")]
         public Sprite[] shine = new Sprite[8];
+
+        public TileLayer[] GetDevice(Cell cell, bool isSolved)
+        {
+            if (cell.IsServer)
+                return isSolved ? serverSolved : server;
+            if (cell.IsTerminal)
+                return cell.IsConnected ? terminalOn : terminalOff;
+            return Array.Empty<TileLayer>();
+        }
     }
 }

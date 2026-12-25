@@ -4,7 +4,7 @@
 
     <ui:VisualElement name="welcome" class="screen hidden">
         <ui:VisualElement class="box">
-            <ui:Label text="Scrambled Net" class="title" />
+            <ui:VisualElement class="logo" />
             <ui:Label class="text">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="welcome.text" />
@@ -144,6 +144,11 @@
                     <ui:Button name="menu-fullscreen" class="button">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="menu.fullscreen" />
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button name="menu-theme" class="button">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="menu.theme" />
                         </Bindings>
                     </ui:Button>
                     <ui:Button name="menu-help" class="button">
@@ -295,13 +300,13 @@
                         </Bindings>
                     </ui:Label>
             <ui:VisualElement class="help-strip">
-                <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-right" /><ui:VisualElement class="tile-part server" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part grey-vertical" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part grey-left" /><ui:VisualElement class="tile-part terminal-off" /></ui:VisualElement>
+                <ui:VisualElement class="tile cable-right server" /><ui:VisualElement class="tile grey-vertical" /><ui:VisualElement class="tile grey-left terminal-off" />
                 <ui:VisualElement class="help-arrow" />
-                <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-right" /><ui:VisualElement class="tile-part server" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-horizontal" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-left" /><ui:VisualElement class="tile-part terminal-on" /></ui:VisualElement>
+                <ui:VisualElement class="tile cable-right server" /><ui:VisualElement class="tile cable-horizontal" /><ui:VisualElement class="tile cable-left terminal-on" />
             </ui:VisualElement>
             <ui:ScrollView name="help-list" horizontal-scroller-visibility="Hidden">
                 <ui:VisualElement class="help-row">
-                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-left" /><ui:VisualElement class="tile-part terminal-on" /></ui:VisualElement>
+                    <ui:VisualElement class="tile cable-left terminal-on" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.goal" />
@@ -309,7 +314,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row help-desktop">
-                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:VisualElement class="tile cable-corner" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.turn.mouse" />
@@ -317,7 +322,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row help-touch">
-                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:VisualElement class="tile cable-corner" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.turn.touch" />
@@ -325,7 +330,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row help-desktop">
-                    <ui:VisualElement class="tile tile-locked"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:VisualElement class="tile tile-locked cable-corner" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.lock.mouse" />
@@ -333,7 +338,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row help-touch">
-                    <ui:VisualElement class="tile tile-locked"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:VisualElement class="tile tile-locked cable-corner" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.lock.touch" />
@@ -341,7 +346,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row help-desktop">
-                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-corner" /><ui:VisualElement class="tile-part tile-focus" /></ui:VisualElement>
+                    <ui:VisualElement class="tile cable-corner tile-focus" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.keys" />
@@ -349,7 +354,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row">
-                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-right" /><ui:VisualElement class="tile-part server" /></ui:VisualElement>
+                    <ui:VisualElement class="tile cable-right server" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.saved" />
@@ -357,7 +362,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row">
-                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part grey-tee" /></ui:VisualElement>
+                    <ui:VisualElement class="tile grey-tee" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.tip" />
@@ -365,7 +370,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row">
-                    <ui:VisualElement class="tile"></ui:VisualElement>
+                    <ui:VisualElement class="tile" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.levels" />
@@ -373,7 +378,7 @@
                     </ui:Label>
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row">
-                    <ui:VisualElement class="tile tile-empty"></ui:VisualElement>
+                    <ui:VisualElement class="tile tile-empty" />
                     <ui:Label class="help-text">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="help.records" />
@@ -389,9 +394,26 @@
         </ui:VisualElement>
     </ui:VisualElement>
 
+    <!-- GameScreens.SetUpThemes adds one button for each theme. -->
+    <ui:VisualElement name="themes" class="screen hidden">
+        <ui:VisualElement class="box help-box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.theme" />
+                </Bindings>
+            </ui:Label>
+            <ui:ScrollView name="theme-list" horizontal-scroller-visibility="Hidden" />
+            <ui:Button name="themes-ok" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="theme.use" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
     <ui:VisualElement name="about" class="screen hidden">
         <ui:VisualElement class="box">
-            <ui:Label text="Scrambled Net" class="title" />
+            <ui:VisualElement class="logo" />
             <ui:Label class="text">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="about.text" />

@@ -21,13 +21,13 @@ using UnityEngine;
 namespace ScrambledNet.Editor
 {
     /// <summary>
-    /// Prepares the images: import settings, grey cables and the TileSprites asset.
+    /// Prepares the images: import settings, grey cables and the TileSprites assets.
     /// Run it again after changing an image.
     /// </summary>
     public static class TileArtBuilder
     {
         const string ArtFolder = "Assets/ScrambledNet/View/Art";
-        const string AssetPath = "Assets/ScrambledNet/View/ClassicTiles.asset";
+        const string ThemeFolder = "Assets/ScrambledNet/View/Themes";
         const int PixelsPerCell = 256;
 
         [MenuItem("Scrambled Net/Build Tile Art")]
@@ -36,9 +36,15 @@ namespace ScrambledNet.Editor
             CreateGreyCables();
             AssetDatabase.Refresh();
             foreach (string guid in AssetDatabase.FindAssets("t:Texture2D", new[] { ArtFolder }))
-                ConfigureImport(AssetDatabase.GUIDToAssetPath(guid));
+            {
+                string path = AssetDatabase.GUIDToAssetPath(guid);
+                if (!path.Contains("/Icon/"))     // The icon of the app has its own settings.
+                    ConfigureImport(path);
+            }
 
-            FillTileSprites();
+            FillClassic();
+            FillModern("ModernTiles", "_off");
+            FillModern("ContrastTiles", "_thin");
             AssetDatabase.SaveAssets();
         }
 
@@ -81,38 +87,105 @@ namespace ScrambledNet.Editor
             importer.SaveAndReimport();
         }
 
-        static void FillTileSprites()
+        // These images already have their colors: the theme paints them with white.
+        static void FillClassic()
         {
-            var tiles = AssetDatabase.LoadAssetAtPath<TileSprites>(AssetPath);
-            if (tiles == null)
-            {
-                tiles = ScriptableObject.CreateInstance<TileSprites>();
-                AssetDatabase.CreateAsset(tiles, AssetPath);
-            }
-
-            // The file name has the four bits: cable1100 is up + right.
-            for (int bits = 1; bits < 16; bits++)
-            {
-                string name = "cable" + Convert.ToString(bits, 2).PadLeft(4, '0');
-                tiles.connectedCables[bits] = LoadSprite("Cables/" + name);
-                tiles.disconnectedCables[bits] = LoadSprite("CablesGrey/" + name);
-            }
-
+            TileSprites tiles = LoadTiles("ClassicTiles");
+            FillCables(tiles.connectedCables, "Cables/", "");
+            FillCables(tiles.disconnectedCables, "CablesGrey/", "");
             tiles.normalTile = LoadSprite("Tiles/tile");
             tiles.lockedTile = LoadSprite("Tiles/tile_locked");
             tiles.emptyTile = LoadSprite("Tiles/tile_empty");
-            tiles.terminalOff = LoadSprite("Devices/computer1");
-            tiles.terminalOn = LoadSprite("Devices/computer2");
-            tiles.server = LoadSprite("Devices/server");
-            tiles.serverSolved = LoadSprite("Devices/server1");
-            tiles.pulse = LoadSprite("Pulses/pulse");
-            tiles.pulseGrey = LoadSprite("Pulses/pulse_grey");
+            tiles.padlock = null;
+            tiles.focus = LoadSprite("Tiles/focus");
+            tiles.terminalOff = new[] { Layer("Devices/computer1", ThemePart.ScreenOff) };
+            tiles.terminalOn = new[] { Layer("Devices/computer2", ThemePart.ScreenOn) };
+            tiles.server = new[] { Layer("Devices/server", ThemePart.ServerRack) };
+            tiles.serverSolved = new[] { Layer("Devices/server1", ThemePart.ServerRack) };
+            tiles.pulse = new[] { Layer("Pulses/pulse", ThemePart.Data) };
+            tiles.pulseGrey = new[] { Layer("Pulses/pulse_grey", ThemePart.Data) };
             tiles.glow = LoadSprite("Pulses/glow");
+            FillShine(tiles);
+        }
+
+        // White images, one for each color. The cable without signal has two versions.
+        static void FillModern(string assetName, string offSuffix)
+        {
+            TileSprites tiles = LoadTiles(assetName);
+            FillCables(tiles.connectedCables, "Modern/", "");
+            FillCables(tiles.disconnectedCables, "Modern/", offSuffix);
+            tiles.normalTile = LoadSprite("Modern/face");
+            tiles.lockedTile = tiles.normalTile;
+            tiles.emptyTile = LoadSprite("Modern/square");
+            tiles.padlock = LoadSprite("Modern/padlock");
+            tiles.focus = LoadSprite("Modern/focus");
+            tiles.terminalOff = new[]
+            {
+                Layer("Modern/terminal_frame", ThemePart.FrameOff),
+                Layer("Modern/terminal_screen", ThemePart.ScreenOff)
+            };
+            tiles.terminalOn = new[]
+            {
+                Layer("Modern/terminal_frame", ThemePart.FrameOn),
+                Layer("Modern/terminal_screen", ThemePart.ScreenOn),
+                Layer("Modern/terminal_bars", ThemePart.Bars)
+            };
+            tiles.server = CreateServer(ThemePart.LedWait);
+            tiles.serverSolved = CreateServer(ThemePart.LedOn);
+            tiles.pulse = new[]
+            {
+                Layer("Modern/pulse_ring", ThemePart.DataEdge),
+                Layer("Modern/pulse_core", ThemePart.Data)
+            };
+            tiles.pulseGrey = new[]
+            {
+                Layer("Modern/pulse_ring", ThemePart.CableOff),
+                Layer("Modern/pulse_core", ThemePart.Tile)
+            };
+            tiles.glow = LoadSprite("Modern/glow");
+            FillShine(tiles);
+        }
+
+        static TileLayer[] CreateServer(ThemePart otherLeds)
+        {
+            return new[]
+            {
+                Layer("Modern/server_frame", ThemePart.ServerFrame),
+                Layer("Modern/server_rack", ThemePart.ServerRack),
+                Layer("Modern/server_lines", ThemePart.ServerFrame),
+                Layer("Modern/server_led_on", ThemePart.LedOn),
+                Layer("Modern/server_led_wait", otherLeds)
+            };
+        }
+
+        static TileSprites LoadTiles(string name)
+        {
+            string path = $"{ThemeFolder}/{name}.asset";
+            var tiles = AssetDatabase.LoadAssetAtPath<TileSprites>(path);
+            if (tiles == null)
+            {
+                tiles = ScriptableObject.CreateInstance<TileSprites>();
+                AssetDatabase.CreateAsset(tiles, path);
+            }
+            EditorUtility.SetDirty(tiles);
+            return tiles;
+        }
+
+        // The file name has the four bits: cable1100 is up + right.
+        static void FillCables(Sprite[] cables, string folder, string suffix)
+        {
+            for (int bits = 1; bits < 16; bits++)
+                cables[bits] = LoadSprite($"{folder}cable{Convert.ToString(bits, 2).PadLeft(4, '0')}{suffix}");
+        }
+
+        static void FillShine(TileSprites tiles)
+        {
             tiles.shine = new Sprite[8];
             for (int i = 0; i < tiles.shine.Length; i++)
                 tiles.shine[i] = LoadSprite("Shine/shine" + i);
-            EditorUtility.SetDirty(tiles);
         }
+
+        static TileLayer Layer(string name, ThemePart part) => new TileLayer(LoadSprite(name), part);
 
         static Sprite LoadSprite(string name)
         {

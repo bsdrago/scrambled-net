@@ -81,6 +81,17 @@ MonoBehaviour:
   - rid: 7277200742937002199
   - rid: 7277200742937002200
   - rid: 7277200742937002201
+  - rid: 7277200742937002218
+  - rid: 7277200742937002219
+  - rid: 7277200742937002220
+  - rid: 7277200742937002221
+  - rid: 7277200742937002222
+  - rid: 7277200742937002223
+  - rid: 7277200742937002224
+  - rid: 7277200742937002225
+  - rid: 7277200742937002226
+  - rid: 7277200742937002227
+  - rid: 7277200742937002228
   references:
     version: 2
     RefIds:
@@ -167,7 +178,7 @@ MonoBehaviour:
         m_KeyId: 924175562084614149
         m_Metadata:
           m_Items: []
-        m_Value: Show data on the cables
+        m_Value: Animate the data in cables and computers
     - rid: 7277200742937002071
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -541,3 +552,80 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Choose the size of the board in the menu. Each level and size has its own records.
+    - rid: 7277200742937002218
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose theme
+    - rid: 7277200742937002219
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: Use this theme
+    - rid: 7277200742937002220
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Classic
+    - rid: 7277200742937002221
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: Modern, classic colors
+    - rid: 7277200742937002222
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: Green, dark
+    - rid: 7277200742937002223
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: Green, light
+    - rid: 7277200742937002224
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: Orange and blue
+    - rid: 7277200742937002225
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: High contrast, dark
+    - rid: 7277200742937002226
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: High contrast, light
+    - rid: 7277200742937002227
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Amber monitor
+    - rid: 7277200742937002228
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: Green phosphor

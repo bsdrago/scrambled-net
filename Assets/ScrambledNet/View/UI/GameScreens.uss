@@ -223,7 +223,8 @@
 
 /* Over the list, so that the columns stay under their titles. */
 #records-list .unity-scroll-view__vertical-scroller,
-#help-list .unity-scroll-view__vertical-scroller {
+#help-list .unity-scroll-view__vertical-scroller,
+#theme-list .unity-scroll-view__vertical-scroller {
     position: absolute;
     top: 0;
     right: 0;
@@ -234,24 +235,29 @@
 
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
+#theme-list .unity-scroller__low-button,
 #records-list .unity-scroller__high-button,
-#help-list .unity-scroller__high-button {
+#help-list .unity-scroller__high-button,
+#theme-list .unity-scroller__high-button {
     display: none;
 }
 
 #records-list .unity-scroller__slider,
-#help-list .unity-scroller__slider {
+#help-list .unity-scroller__slider,
+#theme-list .unity-scroller__slider {
     margin: 0;
 }
 
 #records-list .unity-base-slider__tracker,
-#help-list .unity-base-slider__tracker {
+#help-list .unity-base-slider__tracker,
+#theme-list .unity-base-slider__tracker {
     border-width: 0;
     background-color: rgb(32, 39, 56);
 }
 
 #records-list .unity-base-slider__dragger,
-#help-list .unity-base-slider__dragger {
+#help-list .unity-base-slider__dragger,
+#theme-list .unity-base-slider__dragger {
     border-width: 0;
     border-radius: 6px;
     background-color: rgb(90, 102, 128);
@@ -281,7 +287,8 @@
 }
 
 /* The list shrinks and scrolls when it does not fit. */
-#help-list {
+#help-list,
+#theme-list {
     flex-shrink: 1;
     margin-bottom: 10px;
 }
@@ -303,6 +310,7 @@
     color: rgb(215, 220, 232);
 }
 
+/* ThemePreview draws the contents, with the images and colors of the theme. */
 .tile {
     flex-shrink: 0;
     width: 40px;
@@ -317,58 +325,32 @@
     bottom: 0;
 }
 
-.tile {
-    background-image: url("../Art/Tiles/tile.png");
+.logo {
+    height: 170px;
+    margin-bottom: 18px;
+    background-image: url("../Art/Logo/logo.png");
+    background-size: contain;
 }
 
-.tile-locked {
-    background-image: url("../Art/Tiles/tile_locked.png");
+#theme-list .unity-scroll-view__content-container {
+    flex-direction: row;
+    flex-wrap: wrap;
 }
 
-.tile-empty {
-    background-image: url("../Art/Tiles/tile_empty.png");
+.theme {
+    width: 32%;
+    margin: 4px 0.6%;
+    padding: 6px;
+    align-items: center;
 }
 
-.tile-focus {
-    background-image: url("../Art/Tiles/focus.png");
+.theme-strip {
+    flex-direction: row;
+    padding: 6px;
+    border-radius: 6px;
 }
 
-.cable-right {
-    background-image: url("../Art/Cables/cable0100.png");
-}
-
-.cable-left {
-    background-image: url("../Art/Cables/cable0001.png");
-}
-
-.cable-horizontal {
-    background-image: url("../Art/Cables/cable0101.png");
-}
-
-.cable-corner {
-    background-image: url("../Art/Cables/cable1100.png");
-}
-
-.grey-vertical {
-    background-image: url("../Art/CablesGrey/cable1010.png");
-}
-
-.grey-left {
-    background-image: url("../Art/CablesGrey/cable0001.png");
-}
-
-.grey-tee {
-    background-image: url("../Art/CablesGrey/cable0111.png");
-}
-
-.server {
-    background-image: url("../Art/Devices/server.png");
-}
-
-.terminal-off {
-    background-image: url("../Art/Devices/computer1.png");
-}
-
-.terminal-on {
-    background-image: url("../Art/Devices/computer2.png");
+.theme-name {
+    margin-top: 4px;
+    font-size: 18px;
 }

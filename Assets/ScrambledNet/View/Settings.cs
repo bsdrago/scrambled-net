@@ -28,6 +28,7 @@ namespace ScrambledNet.View
         public SkillLevel level = SkillLevel.Novice;
         public SoundMode soundMode = SoundMode.Full;
         public bool isAnimated = true;
+        public string themeId = "";       // Empty until the player chooses one.
         public bool isRotationLocked = true;
         public bool isSizeCustom;
         public Vector2Int chosenSize;     // It may be larger than the limit of the window now.
@@ -39,6 +40,7 @@ namespace ScrambledNet.View
                 level = SkillLevel.Novice;
             if (!Enum.IsDefined(typeof(SoundMode), soundMode))
                 soundMode = SoundMode.Full;
+            themeId ??= "";
             if (chosenSize.x < BoardSize.Minimum || chosenSize.y < BoardSize.Minimum)
             {
                 chosenSize = Vector2Int.zero;

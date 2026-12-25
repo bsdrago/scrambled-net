@@ -3,6 +3,7 @@
     "rootNamespace": "ScrambledNet.Tests",
     "references": [
         "ScrambledNet.Core",
+        "ScrambledNet.View",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

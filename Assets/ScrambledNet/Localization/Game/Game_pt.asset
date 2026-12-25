@@ -81,6 +81,17 @@ MonoBehaviour:
   - rid: 7277200742937002210
   - rid: 7277200742937002211
   - rid: 7277200742937002212
+  - rid: 7277200742937002229
+  - rid: 7277200742937002230
+  - rid: 7277200742937002231
+  - rid: 7277200742937002232
+  - rid: 7277200742937002233
+  - rid: 7277200742937002234
+  - rid: 7277200742937002235
+  - rid: 7277200742937002236
+  - rid: 7277200742937002237
+  - rid: 7277200742937002238
+  - rid: 7277200742937002239
   references:
     version: 2
     RefIds:
@@ -167,7 +178,7 @@ MonoBehaviour:
         m_KeyId: 924175562084614149
         m_Metadata:
           m_Items: []
-        m_Value: Mostrar dados nos cabos
+        m_Value: Animar os dados nos cabos e computadores
     - rid: 7277200742937002097
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -532,3 +543,80 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Escolha o tamanho do tabuleiro no menu. Cada n\xEDvel e tamanho tem os seus pr\xF3prios recordes."
+    - rid: 7277200742937002229
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Selecionar tema
+    - rid: 7277200742937002230
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: Usar este tema
+    - rid: 7277200742937002231
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cl\xE1ssico"
+    - rid: 7277200742937002232
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Moderno, cores do cl\xE1ssico"
+    - rid: 7277200742937002233
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: Verde escuro
+    - rid: 7277200742937002234
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: Verde claro
+    - rid: 7277200742937002235
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: Laranja e azul
+    - rid: 7277200742937002236
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: Alto contraste escuro
+    - rid: 7277200742937002237
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: Alto contraste claro
+    - rid: 7277200742937002238
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: "Monitor \xE2mbar"
+    - rid: 7277200742937002239
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: "F\xF3sforo verde"

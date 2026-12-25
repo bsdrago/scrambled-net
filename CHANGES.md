@@ -29,6 +29,9 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 | Keyboard | Arrows and the keys above | Also WASD, and Esc for the menu. The number keys 0, 4, 6 and 9 were left out |
 | Languages | English and Chinese (Simplified and Traditional), following the device | English and Portuguese, with a choice in the menu |
 | Images | Tiles of 64 x 64 pixels | 256 x 256, rendered from the original SVG files. Tile backgrounds and pulses were redrawn |
+| Themes | One look | Nine, chosen the first time the game opens or later in the menu: the classic images and a modern drawing in eight sets of colors, among them two of high contrast, one in orange and blue for color blindness, and two that imitate old monitors |
+| Data in the cables | Pulses, and a flash at the terminal | The same, with small sparks along the way. The option of the menu turns everything off |
+| Logo | An icon and a background picture | A logo drawn for this port, with tiles and a cable, and another icon |
 | Phones | Android menus | Menus that fill the screen and stay clear of the front camera |
 
 ### Not ported
@@ -42,6 +45,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 - The rules are in `Assets/ScrambledNet/Core`, plain C# that does not use Unity. The original keeps rules, drawing and input together in `BoardView.java` and `Cell.java`.
 - `Assets/ScrambledNet/Tests` has the automated tests. The original repository has none for the game.
 - The same seed, level and board size always give the same board.
+- The images of the modern themes are white, and the `SpriteRenderer` paints them. A new theme is only a list of colors: an asset of the type `Theme` in `Assets/ScrambledNet/View/Themes`, added to the list of `GameScreens`, and its name in the text table.
 - `Assets/ScrambledNet/DevConsole` is a scene where the rules can be tried as text.
 
 ## Português
@@ -71,6 +75,9 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 | Teclado | Setas e as teclas acima | Também WASD, e Esc para o menu. As teclas 0, 4, 6 e 9 ficaram de fora |
 | Idiomas | Inglês e chinês (simplificado e tradicional), conforme o aparelho | Inglês e português, com escolha no menu |
 | Imagens | Peças de 64 x 64 pixels | 256 x 256, geradas dos SVGs originais. Fundos das peças e pulsos foram redesenhados |
+| Temas | Um visual só | Nove, escolhidos na primeira abertura ou depois, no menu: as imagens clássicas e um desenho moderno em oito jogos de cores, entre eles dois de alto contraste, um em laranja e azul para daltonismo e dois que imitam monitores antigos |
+| Dados nos cabos | Pulsos e um clarão no terminal | O mesmo, com pequenas faíscas pelo caminho. A opção do menu desliga tudo |
+| Logotipo | Um ícone e uma imagem de fundo | Um logotipo desenhado para este port, com peças e um cabo, e outro ícone |
 | Celular | Menus do Android | Menus que ocupam a tela toda e ficam longe da câmera frontal |
 
 ### Não trazido
@@ -84,4 +91,5 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 - As regras ficam em `Assets/ScrambledNet/Core`, em C# puro, sem usar a Unity. O original mantém regras, desenho e entrada juntos em `BoardView.java` e `Cell.java`.
 - `Assets/ScrambledNet/Tests` tem os testes automáticos. O repositório original não tem testes do jogo.
 - A mesma semente, com o mesmo nível e tamanho, dá sempre o mesmo tabuleiro.
+- As imagens dos temas modernos são brancas, e o `SpriteRenderer` as pinta. Um tema novo é só uma lista de cores: um asset do tipo `Theme` em `Assets/ScrambledNet/View/Themes`, incluído na lista do `GameScreens`, e o nome dele na tabela de textos.
 - `Assets/ScrambledNet/DevConsole` é uma cena para experimentar as regras em modo texto.

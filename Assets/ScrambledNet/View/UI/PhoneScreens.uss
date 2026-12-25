@@ -109,6 +109,24 @@
     height: 76px;
 }
 
+.phone .logo {
+    height: 240px;
+    margin-bottom: 28px;
+}
+
+.phone .theme {
+    width: 48.8%;
+}
+
+.phone .theme-strip > .tile {
+    width: 56px;
+    height: 56px;
+}
+
+.phone .theme-name {
+    font-size: 25px;
+}
+
 .phone .help-row {
     padding: 8px 10px 8px 0;
 }
@@ -186,4 +204,13 @@
 
 .phone-lying .help-text {
     font-size: 22px;
+}
+
+.phone-lying .theme {
+    width: 32%;
+}
+
+.phone-lying .logo {
+    height: 180px;
+    margin-bottom: 12px;
 }

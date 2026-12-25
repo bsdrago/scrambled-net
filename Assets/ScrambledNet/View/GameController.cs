@@ -79,6 +79,7 @@ namespace ScrambledNet.View
             screens.NewGameRequested += OnNewGameRequested;
             screens.AnimationChanged += OnAnimationChanged;
             screens.SoundChanged += OnSoundChanged;
+            screens.ThemeChanged += OnThemeChanged;
             keys.Enable();
         }
 
@@ -96,6 +97,7 @@ namespace ScrambledNet.View
             screens.NewGameRequested -= OnNewGameRequested;
             screens.AnimationChanged -= OnAnimationChanged;
             screens.SoundChanged -= OnSoundChanged;
+            screens.ThemeChanged -= OnThemeChanged;
             keys.Disable();
         }
 
@@ -104,11 +106,12 @@ namespace ScrambledNet.View
             Settings settings = screens.Settings;
             sounds.SetMode(settings.soundMode);
             signalView.enabled = settings.isAnimated;
+            OnThemeChanged(screens.CurrentTheme);
 
             if (seed == 0 && ContinueGame(SaveStore.ReadGame()))
                 return;
             StartGame(seed == 0 && SaveStore.HasSettings ? settings.level : level);
-            screens.Show(ScreenId.Welcome);
+            screens.ShowFirst(ScreenId.Welcome);
         }
 
         // Opens the game that was left, paused: the clock waits for the player.
@@ -118,7 +121,7 @@ namespace ScrambledNet.View
                 return false;
 
             ShowGame(saved.wideWindow);
-            screens.Show(ScreenId.Paused);
+            screens.ShowFirst(ScreenId.Paused);
             return true;
         }
 
@@ -191,7 +194,9 @@ namespace ScrambledNet.View
         // The Menu button and Esc open the menu, or leave the screen that is open.
         void ToggleMenu()
         {
-            if (!screens.IsOpen || screens.Current == ScreenId.About
+            if (screens.Current == ScreenId.Themes)
+                screens.CloseThemes();
+            else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Records)
                 screens.Show(ScreenId.Menu);
@@ -302,6 +307,12 @@ namespace ScrambledNet.View
         void OnAnimationChanged(bool isAnimated)
         {
             signalView.enabled = isAnimated;
+        }
+
+        void OnThemeChanged(Theme theme)
+        {
+            boardView.SetTheme(theme);
+            signalView.SetTheme(theme);
         }
 
         // The sample lets the player hear the new volume.

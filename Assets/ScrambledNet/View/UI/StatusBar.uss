@@ -7,7 +7,7 @@
     padding: 0 16px;
     flex-direction: row;
     align-items: center;
-    background-color: rgba(8, 10, 16, 0.75);
+    background-color: rgb(9, 11, 16);
 }
 
 /* The same width for each text, so nothing moves when a number changes. */

@@ -29,12 +29,13 @@ namespace ScrambledNet.View
         const float ClearGain = 0.95f;
 
         [SerializeField] CellView cellPrefab;
-        [SerializeField] TileSprites tiles;
         [SerializeField] Camera boardCamera;
         [SerializeField] SpriteRenderer focusFrame;
+        [SerializeField] SpriteRenderer edge;     // Behind the cells: it appears between them.
 
         readonly Dictionary<Cell, CellView> views = new Dictionary<Cell, CellView>();
         Board board;
+        Theme theme;
         bool wasWindowWide;
         bool isTurned;
         float turnProgress;
@@ -48,6 +49,15 @@ namespace ScrambledNet.View
         // The part of the screen width that the camera of a phone may cover, on each side.
         public float SideShare { get; set; }
 
+        public void SetTheme(Theme newTheme)
+        {
+            theme = newTheme;
+            boardCamera.backgroundColor = theme.background;
+            focusFrame.sprite = theme.Sprites.focus;
+            focusFrame.color = theme.focus;
+            edge.color = theme.tileEdge;
+        }
+
         // A saved board may have been made for a window of the other shape. If so, it turns.
         public void Build(Board newBoard, bool? madeForWideWindow = null)
         {
@@ -59,6 +69,7 @@ namespace ScrambledNet.View
             wasWindowWide = madeForWideWindow ?? IsWindowWide;
             isTurned = false;     // A new board already has the shape that the player wants.
             turnProgress = 0f;
+            edge.transform.localScale = new Vector3(board.Width, board.Height, 1f);
             foreach (Cell cell in board.Cells)
             {
                 CellView view = Instantiate(cellPrefab, transform);
@@ -73,7 +84,7 @@ namespace ScrambledNet.View
             FollowWindow();
 
             foreach (KeyValuePair<Cell, CellView> pair in views)
-                pair.Value.Render(pair.Key, tiles, isSolved);
+                pair.Value.Render(pair.Key, theme, isSolved);
         }
 
         public void Shine(Cell cell)
@@ -81,7 +92,7 @@ namespace ScrambledNet.View
             views[cell].Shine();
         }
 
-        // Puts the red frame of the keyboard around a cell. Null hides it.
+        // Puts the frame of the keyboard around a cell. Null hides it.
         public void ShowFocus(Cell cell)
         {
             focusFrame.enabled = cell != null;

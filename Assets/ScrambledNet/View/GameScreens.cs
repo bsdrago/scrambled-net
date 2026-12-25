@@ -21,7 +21,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -43,6 +43,10 @@ namespace ScrambledNet.View
         public event Action StopRequested;
         public event Action<bool> AnimationChanged;
         public event Action<SoundMode> SoundChanged;
+        public event Action<Theme> ThemeChanged;
+
+        [Tooltip("The first one is used until the player chooses.")]
+        [SerializeField] Theme[] themes;
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
@@ -67,6 +71,7 @@ namespace ScrambledNet.View
         bool isSolved;
         bool hasRecord;
         bool isNewRecord;
+        ScreenId afterThemes = ScreenId.Menu;
         Rect phoneArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
@@ -80,6 +85,9 @@ namespace ScrambledNet.View
         Vector2Int LimitedSize => Vector2Int.Min(Settings.chosenSize, sizeLimit);
 
         public bool IsOpen => Current != ScreenId.None;
+
+        // A theme that no longer exists is the same as none.
+        public Theme CurrentTheme => Array.Find(themes, theme => theme.Id == Settings.themeId) ?? themes[0];
 
         // After a victory the board stays in sight, with the data running.
         public bool CoversBoard => IsOpen && Current != ScreenId.Victory;
@@ -130,6 +138,7 @@ namespace ScrambledNet.View
             SetUpTapToClose("welcome");
             SetUpTapToClose("paused");
             SetUpMenu();
+            SetUpThemes();
 
             OnClick("rules-ok", Close);
             OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
@@ -195,6 +204,7 @@ namespace ScrambledNet.View
 
             OnClick("menu-window", DisplayMode.UseWindow);
             OnClick("menu-fullscreen", DisplayMode.UseFullScreen);
+            OnClick("menu-theme", ShowThemes);
             OnClick("menu-records", ShowRecords);
             OnClick("menu-help", ShowHelp);
             OnClick("menu-about", () => Show(ScreenId.About));
@@ -266,6 +276,61 @@ namespace ScrambledNet.View
             NewRecord.Time => "win.record.time",
             _ => "win.best"
         };
+
+        // One button for each theme, with a sample of the board.
+        void SetUpThemes()
+        {
+            var list = root.Q("theme-list");
+            foreach (Theme theme in themes)
+            {
+                Button button = ThemePreview.CreateButton(theme, Table);
+                button.clicked += () => ChangeTheme(theme);
+                list.Add(button);
+            }
+            OnClick("themes-ok", CloseThemes);
+            RefreshTheme();
+        }
+
+        // The first time the game opens, the player chooses the theme before anything else.
+        public void ShowFirst(ScreenId screen)
+        {
+            if (Settings.themeId != "")
+            {
+                Show(screen);
+                return;
+            }
+            afterThemes = screen;
+            Show(ScreenId.Themes);
+        }
+
+        void ShowThemes()
+        {
+            afterThemes = ScreenId.Menu;
+            Show(ScreenId.Themes);
+        }
+
+        public void CloseThemes()
+        {
+            Settings.themeId = CurrentTheme.Id;
+            SaveStore.WriteSettings(Settings);
+            Show(afterThemes);
+        }
+
+        void ChangeTheme(Theme theme)
+        {
+            Settings.themeId = theme.Id;
+            SaveStore.WriteSettings(Settings);
+            RefreshTheme();
+            ThemeChanged?.Invoke(theme);
+        }
+
+        // The drawings of the instructions also follow the theme.
+        void RefreshTheme()
+        {
+            root.Query<Button>(null, ThemePreview.ButtonClass).ForEach(
+                button => button.EnableInClassList(CurrentClass, button.name == ThemePreview.GetButtonName(CurrentTheme)));
+            root.Q("help").Query(null, ThemePreview.TileClass).ForEach(tile => ThemePreview.Fill(tile, CurrentTheme));
+        }
 
         // Each device reads only about the controls that it has.
         void ShowHelp()

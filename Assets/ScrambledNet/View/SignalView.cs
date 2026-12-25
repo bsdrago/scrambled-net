@@ -28,12 +28,17 @@ namespace ScrambledNet.View
         // The part of the step in which the pulse becomes a glow, near a device.
         const float GlowStart = 0.3f;
 
-        // Pulses run over the cables (1) and behind the devices (3). The glow is in front.
+        // Pulses run over the cables (1) and behind the devices (4 to 8). The glow is in front.
         const int PulseOrder = 2;
-        const int GlowOrder = 4;
+        const int GlowOrder = 9;
+
+        // Sparks that the data leaves behind.
+        const float SparkInterval = 0.05f;
+        const float SparkSpeed = 0.35f;     // In cells per second, like the other measures.
+        const float SparkSpread = 0.05f;
 
         [SerializeField] SpriteRenderer pulsePrefab;
-        [SerializeField] TileSprites tiles;
+        [SerializeField] ParticleSystem sparks;
 
         // Pulses are never destroyed: the ones left over are hidden and used again.
         readonly List<SpriteRenderer> pool = new List<SpriteRenderer>();
@@ -43,6 +48,15 @@ namespace ScrambledNet.View
         Board board;
         SignalFlow flow;
         float stepProgress;
+        Theme theme;
+        float sparkTimer;
+        bool isSparkFrame;
+
+        public void SetTheme(Theme newTheme)
+        {
+            theme = newTheme;
+            sparks.Clear();
+        }
 
         public void Build(BoardView newBoardView)
         {
@@ -50,6 +64,7 @@ namespace ScrambledNet.View
             board = boardView.Board;
             flow = new SignalFlow(board);
             stepProgress = 0f;
+            sparks.Clear();
         }
 
         public void Clear(Cell cell)
@@ -69,6 +84,11 @@ namespace ScrambledNet.View
                 flow.Step();
             }
 
+            sparkTimer += deltaTime;
+            isSparkFrame = sparkTimer >= SparkInterval;
+            if (isSparkFrame)
+                sparkTimer %= SparkInterval;
+
             usedCount = 0;
             foreach (Cell cell in board.Cells)
             {
@@ -87,6 +107,8 @@ namespace ScrambledNet.View
                 if (pulse != null)
                     pulse.enabled = false;
             }
+            if (sparks != null)
+                sparks.Clear();
         }
 
         void DrawCell(Cell cell)
@@ -123,21 +145,42 @@ namespace ScrambledNet.View
         // The distance goes from 0, at the center, to 1, at the border.
         void DrawPulse(Cell cell, Vector3 center, Direction side, float distance)
         {
-            SpriteRenderer pulse = TakePulse();
-            pulse.sprite = cell.IsConnected ? tiles.pulse : tiles.pulseGrey;
-            pulse.color = Color.white;
-            pulse.sortingOrder = PulseOrder;
-            pulse.transform.localPosition = center + GetOffset(side) * (distance * 0.5f);
-            pulse.transform.localScale = Vector3.one;
+            Vector3 position = center + GetOffset(side) * (distance * 0.5f);
+            TileLayer[] layers = cell.IsConnected ? theme.Sprites.pulse : theme.Sprites.pulseGrey;
+            for (int i = 0; i < layers.Length; i++)
+            {
+                SpriteRenderer pulse = TakePulse();
+                pulse.sprite = layers[i].sprite;
+                pulse.color = theme.GetColor(layers[i].part);
+                pulse.sortingOrder = PulseOrder + i;
+                pulse.transform.localPosition = position;
+                pulse.transform.localScale = Vector3.one;
+            }
+            if (isSparkFrame && cell.IsConnected)
+                EmitSpark(position);
+        }
+
+        // The size, the life and the fading are in the ParticleSystem, in the Inspector.
+        void EmitSpark(Vector3 position)
+        {
+            var spark = new ParticleSystem.EmitParams
+            {
+                position = position + (Vector3)(Random.insideUnitCircle * SparkSpread),
+                velocity = Random.insideUnitCircle * SparkSpeed,
+                startColor = theme.spark
+            };
+            sparks.Emit(spark, 1);
         }
 
         // Grows while it disappears.
         void DrawGlow(Vector3 center, float progress)
         {
             SpriteRenderer glow = TakePulse();
-            glow.sprite = tiles.glow;
+            glow.sprite = theme.Sprites.glow;
             glow.sortingOrder = GlowOrder;
-            glow.color = new Color(1f, 1f, 1f, 1f - progress);
+            Color color = theme.glow;
+            color.a *= 1f - progress;
+            glow.color = color;
             glow.transform.localPosition = center;
             glow.transform.localScale = Vector3.one * Mathf.Lerp(0.5f, 1.2f, progress);
         }
