@@ -23,6 +23,7 @@ namespace ScrambledNet.View
         const string Table = "Game";
 
         public event Action MenuRequested;
+        public event Action StopRequested;
 
         readonly LocalizedString clicksText = new LocalizedString();
         readonly LocalizedString levelText = new LocalizedString();
@@ -33,6 +34,8 @@ namespace ScrambledNet.View
         Label clicksLabel;
         Label levelLabel;
         Label timeLabel;
+        VisualElement menuButton;
+        VisualElement stopButton;
         SkillLevel? shownLevel;
         int shownSeconds;
         int uiVersion;
@@ -78,7 +81,10 @@ namespace ScrambledNet.View
             clicksLabel = root.Q<Label>("clicks");
             levelLabel = root.Q<Label>("level");
             timeLabel = root.Q<Label>("time");
+            menuButton = root.Q("menu-button");
+            stopButton = root.Q("stop-button");
             root.Q<Button>("menu-button").clicked += () => MenuRequested?.Invoke();
+            root.Q<Button>("stop-button").clicked += () => StopRequested?.Invoke();
             shownSeconds = -1;
 
             // Called now and again whenever the language changes.
@@ -105,6 +111,10 @@ namespace ScrambledNet.View
                 shownLevel = session.Level;
                 levelText.SetReference(Table, GetLevelKey(session.Level));
             }
+
+            // While the solver works, the same place stops it. Esc still opens the menu.
+            menuButton.EnableInClassList("hidden", session.IsSolving);
+            stopButton.EnableInClassList("hidden", !session.IsSolving);
 
             int seconds = (int)session.ElapsedTime;
             if (shownSeconds != seconds)

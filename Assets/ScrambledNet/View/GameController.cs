@@ -46,6 +46,7 @@ namespace ScrambledNet.View
         Cell lastTurnedCell;
         bool isStartPending;
         bool isVictoryPending;
+        bool wasSolving;
         float victoryTimer;
         float saveTimer;
 
@@ -64,7 +65,11 @@ namespace ScrambledNet.View
             boardInput.LockRequested += OnLockRequested;
             session.ConnectionMade += OnConnectionMade;
             session.Solved += OnSolved;
+            session.SolverTurned += OnSolverTurned;
             statusBar.MenuRequested += ToggleMenu;
+            statusBar.StopRequested += session.StopSolver;
+            screens.SolveRequested += OnSolveRequested;
+            screens.StopRequested += OnStopRequested;
             screens.NewGameRequested += OnNewGameRequested;
             screens.AnimationChanged += OnAnimationChanged;
             screens.SoundChanged += OnSoundChanged;
@@ -77,7 +82,11 @@ namespace ScrambledNet.View
             boardInput.LockRequested -= OnLockRequested;
             session.ConnectionMade -= OnConnectionMade;
             session.Solved -= OnSolved;
+            session.SolverTurned -= OnSolverTurned;
             statusBar.MenuRequested -= ToggleMenu;
+            statusBar.StopRequested -= session.StopSolver;
+            screens.SolveRequested -= OnSolveRequested;
+            screens.StopRequested -= OnStopRequested;
             screens.NewGameRequested -= OnNewGameRequested;
             screens.AnimationChanged -= OnAnimationChanged;
             screens.SoundChanged -= OnSoundChanged;
@@ -142,10 +151,12 @@ namespace ScrambledNet.View
                 session.Pause();
             else
                 session.Resume();
-            boardInput.enabled = !screens.IsOpen;
+            boardInput.enabled = !screens.IsOpen && !session.IsSolving;
+            screens.SetSolver(session.IsSolving, session.IsSolved);
 
             PlayStart();
             session.Tick(Time.deltaTime);
+            UpdateSolverFrame();
             UpdateVictory();
             UpdateSave();
             boardView.Render(session.IsSolved);
@@ -188,6 +199,14 @@ namespace ScrambledNet.View
 
             isStartPending = false;
             sounds.Play(sounds.start);
+        }
+
+        // The frame of the keyboard shows where the solver is. It leaves with the solver.
+        void UpdateSolverFrame()
+        {
+            if (wasSolving && !session.IsSolving)
+                boardView.ShowFocus(null);
+            wasSolving = session.IsSolving;
         }
 
         void UpdateVictory()
@@ -282,6 +301,25 @@ namespace ScrambledNet.View
         {
             sounds.SetMode(mode);
             sounds.Play(sounds.pop);
+        }
+
+        void OnSolveRequested()
+        {
+            session.StartSolver();
+            screens.Close();
+        }
+
+        void OnStopRequested()
+        {
+            session.StopSolver();
+            screens.Close();
+        }
+
+        void OnSolverTurned(Cell cell)
+        {
+            boardView.ShowFocus(cell);
+            signalView.Clear(cell);
+            lastTurnedCell = cell;
         }
 
         void OnTurnRequested(Cell cell, int quarterTurn)

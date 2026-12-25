@@ -67,6 +67,9 @@ MonoBehaviour:
   - rid: 7277200742937002166
   - rid: 7277200742937002167
   - rid: 7277200742937002169
+  - rid: 7277200742937002176
+  - rid: 7277200742937002177
+  - rid: 7277200742937002178
   references:
     version: 2
     RefIds:
@@ -420,3 +423,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "N\xEDvel"
+    - rid: 7277200742937002176
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: Resolver (sem recorde)
+    - rid: 7277200742937002177
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: Parar de resolver
+    - rid: 7277200742937002178
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Parar

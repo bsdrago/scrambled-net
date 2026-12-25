@@ -39,6 +39,8 @@ namespace ScrambledNet.View
         const string PublisherUrl = "https://www.xuti.net";
 
         public event Action<SkillLevel> NewGameRequested;
+        public event Action SolveRequested;
+        public event Action StopRequested;
         public event Action<bool> AnimationChanged;
         public event Action<SoundMode> SoundChanged;
 
@@ -61,6 +63,8 @@ namespace ScrambledNet.View
         PanelRenderer panel;
         VisualElement root;
         int uiVersion;
+        bool isSolving;
+        bool isSolved;
         bool hasRecord;
         bool isNewRecord;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
@@ -152,6 +156,8 @@ namespace ScrambledNet.View
         {
             OnClick("menu-continue", Close);
             OnClick("menu-new", () => NewGameRequested?.Invoke(Settings.level));
+            OnClick("menu-solve", () => SolveRequested?.Invoke());
+            OnClick("menu-stop", () => StopRequested?.Invoke());
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
                 OnClick(GetLevelButton(choice), () => NewGameRequested?.Invoke(choice));
 
@@ -295,6 +301,23 @@ namespace ScrambledNet.View
             SoundChanged?.Invoke(mode);
         }
 
+        // The menu offers to solve the board, or to stop.
+        public void SetSolver(bool isNowSolving, bool isNowSolved)
+        {
+            if (isSolving == isNowSolving && isSolved == isNowSolved)
+                return;
+            isSolving = isNowSolving;
+            isSolved = isNowSolved;
+            if (root != null)
+                RefreshSolverButtons();
+        }
+
+        void RefreshSolverButtons()
+        {
+            SetVisible("menu-solve", !isSolving && !isSolved);
+            SetVisible("menu-stop", isSolving);
+        }
+
         public void SetSizeLimit(Vector2Int limit)
         {
             if (sizeLimit == limit)
@@ -370,6 +393,7 @@ namespace ScrambledNet.View
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
             SetVisible("size-choice", Settings.isSizeCustom);
             RefreshSize();
+            RefreshSolverButtons();
             RefreshDisplayButtons();
             FocusMainButton();
         }

@@ -30,6 +30,16 @@
                         <loc:LocalizedString property="text" table="Game" entry="menu.new" />
                     </Bindings>
                 </ui:Button>
+                <ui:Button name="menu-solve" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.solve" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="menu-stop" class="button hidden">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.stop" />
+                    </Bindings>
+                </ui:Button>
             </ui:VisualElement>
             <ui:Label class="caption">
                 <Bindings>

@@ -67,6 +67,9 @@ MonoBehaviour:
   - rid: 7277200742937002157
   - rid: 7277200742937002158
   - rid: 7277200742937002168
+  - rid: 7277200742937002173
+  - rid: 7277200742937002174
+  - rid: 7277200742937002175
   references:
     version: 2
     RefIds:
@@ -429,3 +432,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Level
+    - rid: 7277200742937002173
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: Solve it (no record)
+    - rid: 7277200742937002174
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: Stop solving
+    - rid: 7277200742937002175
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Stop

@@ -42,13 +42,14 @@ namespace ScrambledNet.DevConsole
             commands.Register("tap", "Turns a cell of the game. Example: tap 3 2", Tap);
             commands.Register("lock", "Locks or unlocks a cell. Example: lock 3 2", Lock);
             commands.Register("pause", "Pauses the game or continues it.", _ => Pause());
+            commands.Register("solve", "The game solves itself. Type it again to stop.", _ => Solve());
             commands.Register("status", "Shows the board, the clicks and the time.", _ => Status());
         }
 
         public void Tick(float deltaTime)
         {
             session.Tick(deltaTime);
-            if (isDrawingPending && !IsAnyCellTurning())
+            if (isDrawingPending && !session.IsSolving && !IsAnyCellTurning())
             {
                 isDrawingPending = false;
                 print(DescribeGame());
@@ -115,6 +116,22 @@ namespace ScrambledNet.DevConsole
             return "The game is paused. Type pause again to continue.";
         }
 
+        string Solve()
+        {
+            if (session.State == GameState.Ready)
+                return NoGame;
+            if (session.State == GameState.Paused)
+                return "The game is paused.";
+            isDrawingPending = true;
+            if (session.IsSolving)
+            {
+                session.StopSolver();
+                return "The solver stopped.";
+            }
+            session.StartSolver();
+            return "Solving. The board appears at the end.";
+        }
+
         string Status()
         {
             return session.State == GameState.Ready ? NoGame : DescribeGame();
@@ -142,6 +159,8 @@ namespace ScrambledNet.DevConsole
         {
             if (session.State == GameState.Paused)
                 return "The game is paused.";
+            if (session.IsSolving)
+                return "The solver is working.";
             return cell.IsLocked ? "The cell is locked." : "The cell is empty.";
         }
 

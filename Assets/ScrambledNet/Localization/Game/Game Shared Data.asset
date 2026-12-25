@@ -267,6 +267,21 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924333214945148928
+    m_Key: menu.solve
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924333214945148929
+    m_Key: menu.stop
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924333214945148930
+    m_Key: solver.stop
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

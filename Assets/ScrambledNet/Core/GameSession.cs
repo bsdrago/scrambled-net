@@ -24,8 +24,10 @@ namespace ScrambledNet.Core
     {
         public event Action ConnectionMade;
         public event Action Solved;
+        public event Action<Cell> SolverTurned;
 
         Cell lastClickedCell;
+        AutoSolver solver;
 
         public Board Board { get; private set; }
         public Direction[,] Solution { get; private set; }
@@ -35,6 +37,7 @@ namespace ScrambledNet.Core
         public float ElapsedTime { get; private set; }
         public bool IsSolved { get; private set; }
         public bool SolverUsed { get; set; }
+        public bool IsSolving => solver != null;
 
         // Starts a game with the size of the level.
         public void StartGame(SkillLevel level, bool portrait, Random random)
@@ -62,6 +65,7 @@ namespace ScrambledNet.Core
             ElapsedTime = 0f;
             IsSolved = false;
             SolverUsed = false;
+            solver = null;
             lastClickedCell = null;
             State = GameState.Running;
         }
@@ -104,6 +108,7 @@ namespace ScrambledNet.Core
             ElapsedTime = saved.elapsedTime;
             IsSolved = false;
             SolverUsed = saved.solverUsed;
+            solver = null;
             lastClickedCell = saved.lastClicked < 0 ? null : CellAt(saved.lastClicked);
             State = GameState.Running;
             return true;
@@ -125,10 +130,24 @@ namespace ScrambledNet.Core
                 State = GameState.Running;
         }
 
-        // Returns false if the cell cannot turn: empty, locked or game not running.
+        // From here on the game is not worth a record, even if the player stops the solver.
+        public void StartSolver()
+        {
+            if (Board == null || IsSolving)
+                return;
+            SolverUsed = true;
+            solver = new AutoSolver(Board, Solution);
+        }
+
+        public void StopSolver()
+        {
+            solver = null;
+        }
+
+        // Returns false if the cell cannot turn: empty, locked, or the player cannot act now.
         public bool TurnCell(Cell cell, int quarterTurn)
         {
-            if (State != GameState.Running || cell.IsEmpty || cell.IsLocked)
+            if (State != GameState.Running || IsSolving || cell.IsEmpty || cell.IsLocked)
                 return false;
 
             cell.Turn(quarterTurn);
@@ -143,10 +162,10 @@ namespace ScrambledNet.Core
             return true;
         }
 
-        // Locks or unlocks a cell. Returns false if it is empty or the game is not running.
+        // Locks or unlocks a cell. Returns false if it is empty, or the player cannot act now.
         public bool ToggleLock(Cell cell)
         {
-            if (State != GameState.Running || cell.IsEmpty)
+            if (State != GameState.Running || IsSolving || cell.IsEmpty)
                 return false;
 
             cell.IsLocked = !cell.IsLocked;
@@ -159,6 +178,7 @@ namespace ScrambledNet.Core
                 return;
             if (!IsSolved)
                 ElapsedTime += deltaTime;
+            TickSolver(deltaTime);
 
             bool changed = false;
             foreach (Cell cell in Board.Cells)
@@ -175,6 +195,24 @@ namespace ScrambledNet.Core
                 foreach (Cell cell in Board.Cells)
                     cell.IsBlind = false;
                 Solved?.Invoke();
+            }
+        }
+
+        void TickSolver(float deltaTime)
+        {
+            if (solver == null)
+                return;
+            if (solver.IsFinished)
+            {
+                solver = null;
+                return;
+            }
+
+            Cell cell = solver.Tick(deltaTime);
+            if (cell != null)
+            {
+                NetworkTracer.UpdateConnections(Board);
+                SolverTurned?.Invoke(cell);
             }
         }
 

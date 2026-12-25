@@ -10,5 +10,10 @@
                 <loc:LocalizedString property="text" table="Game" entry="menu.open" />
             </Bindings>
         </ui:Button>
+        <ui:Button name="stop-button" class="status-menu hidden" focusable="false">
+            <Bindings>
+                <loc:LocalizedString property="text" table="Game" entry="solver.stop" />
+            </Bindings>
+        </ui:Button>
     </ui:VisualElement>
 </ui:UXML>
