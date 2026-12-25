@@ -1,0 +1,83 @@
+# Changes from the original / Mudanças em relação ao original
+
+[English](#english) | [Português](#português)
+
+## English
+
+This compares the Unity port with the Java source it comes from: [Scrambled Net 5.0.4](https://github.com/SilentServices/Scrambled-Net), commit `9ebb0a6`. Later versions of the original app are not covered, because their source is not in that repository.
+
+### Kept from the original
+
+- The rules: a tree of cables grown from the server, tiles turned by quarter turns, and victory when every terminal is connected, even with tiles to spare.
+- The five levels, with the same limits: Master and Insane wrap around the edges, and Insane hides tiles with three or more cables.
+- How clicks are counted: turning the same tile several times in a row is one click.
+- Locking a tile with a 650 ms press, the pulses that run along the cables, the automatic solver, pause, and the three sound modes with the six original sounds.
+- The keys: arrows, Enter, Z, N, X, M, Space and P.
+
+### Added or changed
+
+| Subject | Original | This port |
+|---|---|---|
+| Platforms | Android | Android, Windows, Linux (built, not yet tried on Linux) and web |
+| Board size | Chosen by the app from five tables, according to the screen. The player cannot change it | Each level uses the table for the largest screens, and the player can choose any size from 4 x 4 up to what fits the screen, 40 x 40 at most |
+| Records | Fewest clicks and shortest time for each level | The same two for each level **and board size**. 10 x 5 and 5 x 10 share a record |
+| Game in progress | Kept only while Android keeps the state of the app | Saved on the device, and reopened paused after the app is closed |
+| Rotating the screen | The board turns with the device | The same, plus a lock in the menu. On a computer the board follows the shape of the window |
+| Solver | One turn every 0.8 s | The same, but faster on huge boards, so they take about a minute and a half |
+| Keyboard | Arrows and the keys above | Also WASD, and Esc for the menu. The number keys 0, 4, 6 and 9 were left out |
+| Languages | English and Chinese (Simplified and Traditional), following the device | English and Portuguese, with a choice in the menu |
+| Images | Tiles of 64 x 64 pixels | 256 x 256, rendered from the original SVG files. Tile backgrounds and pulses were redrawn |
+| Phones | Android menus | Menus that fill the screen and stay clear of the front camera |
+
+### Not ported
+
+- The user's manual (*Help*) and its hints for each level.
+- The Chinese translations.
+- The date of each record, and the command that resets all records.
+
+### For developers
+
+- The rules are in `Assets/ScrambledNet/Core`, plain C# that does not use Unity. The original keeps rules, drawing and input together in `BoardView.java` and `Cell.java`.
+- `Assets/ScrambledNet/Tests` has the automated tests. The original repository has none for the game.
+- The same seed, level and board size always give the same board.
+- `Assets/ScrambledNet/DevConsole` is a scene where the rules can be tried as text.
+
+## Português
+
+Esta é a comparação do port para Unity com o código Java de onde ele vem: [Scrambled Net 5.0.4](https://github.com/SilentServices/Scrambled-Net), commit `9ebb0a6`. As versões seguintes do app original ficam de fora, porque o código delas não está naquele repositório.
+
+### Mantido do original
+
+- As regras: uma árvore de cabos que cresce a partir do servidor, peças que giram em quartos de volta e vitória quando todos os terminais estão ligados, mesmo que sobrem peças.
+- Os cinco níveis, com os mesmos limites: Mestre e Insano ligam as bordas opostas, e o Insano esconde as peças com três ou mais cabos.
+- A contagem de cliques: girar a mesma peça várias vezes seguidas vale um clique.
+- Travar uma peça segurando por 650 ms, os pulsos que correm pelos cabos, o resolvedor automático, a pausa e os três modos de som, com os seis sons originais.
+- As teclas: setas, Enter, Z, N, X, M, Espaço e P.
+
+### Acrescentado ou alterado
+
+| Assunto | Original | Este port |
+|---|---|---|
+| Plataformas | Android | Android, Windows, Linux (gerada, ainda não experimentada em um Linux) e web |
+| Tamanho do tabuleiro | Escolhido pelo app entre cinco tabelas, conforme a tela. O jogador não pode mudar | Cada nível usa a tabela das telas maiores, e o jogador pode escolher de 4 x 4 até o que couber na tela, no máximo 40 x 40 |
+| Recordes | Menos cliques e menor tempo de cada nível | Os mesmos dois para cada nível **e tamanho de tabuleiro**. 10 x 5 e 5 x 10 dividem o mesmo recorde |
+| Partida em andamento | Guardada só enquanto o Android mantém o estado do app | Salva no aparelho e reaberta em pausa depois de fechar o app |
+| Girar a tela | O tabuleiro gira com o aparelho | Igual, com uma trava no menu. No computador, o tabuleiro acompanha a forma da janela |
+| Resolvedor | Um giro a cada 0,8 s | Igual, porém mais rápido em tabuleiros enormes, que levam cerca de um minuto e meio |
+| Teclado | Setas e as teclas acima | Também WASD, e Esc para o menu. As teclas 0, 4, 6 e 9 ficaram de fora |
+| Idiomas | Inglês e chinês (simplificado e tradicional), conforme o aparelho | Inglês e português, com escolha no menu |
+| Imagens | Peças de 64 x 64 pixels | 256 x 256, geradas dos SVGs originais. Fundos das peças e pulsos foram redesenhados |
+| Celular | Menus do Android | Menus que ocupam a tela toda e ficam longe da câmera frontal |
+
+### Não trazido
+
+- O manual do usuário (*Help*), com as dicas de cada nível.
+- As traduções para o chinês.
+- A data de cada recorde e o comando que apaga todos os recordes.
+
+### Para desenvolvedores
+
+- As regras ficam em `Assets/ScrambledNet/Core`, em C# puro, sem usar a Unity. O original mantém regras, desenho e entrada juntos em `BoardView.java` e `Cell.java`.
+- `Assets/ScrambledNet/Tests` tem os testes automáticos. O repositório original não tem testes do jogo.
+- A mesma semente, com o mesmo nível e tamanho, dá sempre o mesmo tabuleiro.
+- `Assets/ScrambledNet/DevConsole` é uma cena para experimentar as regras em modo texto.
