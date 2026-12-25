@@ -1,4 +1,4 @@
-/* The measures are for a screen of 720 x 720. PanelSettings scales them to the real one. */
+/* The measures are for a screen with a short side of 720. ScreenLayout scales them to the real one. */
 .screen {
     position: absolute;
     top: 48px;     /* Below the status bar. */
@@ -172,6 +172,7 @@
     margin-bottom: 10px;
 }
 
+#about-list,
 #records-list {
     flex-shrink: 1;
 }
@@ -204,6 +205,7 @@
 }
 
 /* Over the list, so that the columns stay under their titles. */
+#about-list .unity-scroll-view__vertical-scroller,
 #records-list .unity-scroll-view__vertical-scroller,
 #help-list .unity-scroll-view__vertical-scroller,
 #languages-list .unity-scroll-view__vertical-scroller,
@@ -218,12 +220,14 @@
     background-color: rgba(0, 0, 0, 0);
 }
 
+#about-list .unity-scroller__low-button,
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
 #languages-list .unity-scroller__low-button,
 #theme-list .unity-scroller__low-button,
 #keys-list .unity-scroller__low-button,
 #colors-parts .unity-scroller__low-button,
+#about-list .unity-scroller__high-button,
 #records-list .unity-scroller__high-button,
 #help-list .unity-scroller__high-button,
 #languages-list .unity-scroller__high-button,
@@ -233,6 +237,7 @@
     display: none;
 }
 
+#about-list .unity-scroller__slider,
 #records-list .unity-scroller__slider,
 #help-list .unity-scroller__slider,
 #languages-list .unity-scroller__slider,
@@ -242,6 +247,7 @@
     margin: 0;
 }
 
+#about-list .unity-base-slider__tracker,
 #records-list .unity-base-slider__tracker,
 #help-list .unity-base-slider__tracker,
 #languages-list .unity-base-slider__tracker,
@@ -252,6 +258,7 @@
     background-color: rgb(32, 39, 56);
 }
 
+#about-list .unity-base-slider__dragger,
 #records-list .unity-base-slider__dragger,
 #help-list .unity-base-slider__dragger,
 #languages-list .unity-base-slider__dragger,
@@ -266,6 +273,31 @@
 .help-box {
     width: 900px;
     max-height: 100%;
+}
+
+/* It fills the screen: the credits on one side, and the logo and the links on the other. */
+.about-box {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+#about-list {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    max-height: 100%;
+    margin-right: 28px;
+}
+
+.about-side {
+    flex-shrink: 0;
+    width: 42%;
+}
+
+.about-top-logo {
+    display: none;
 }
 
 .help-strip {

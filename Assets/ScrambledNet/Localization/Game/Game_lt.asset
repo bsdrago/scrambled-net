@@ -1,0 +1,1046 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_lt
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: lt
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463712487
+  - rid: 7277200757463712488
+  - rid: 7277200757463712489
+  - rid: 7277200757463712490
+  - rid: 7277200757463712491
+  - rid: 7277200757463712492
+  - rid: 7277200757463712493
+  - rid: 7277200757463712494
+  - rid: 7277200757463712495
+  - rid: 7277200757463712496
+  - rid: 7277200757463712497
+  - rid: 7277200757463712498
+  - rid: 7277200757463712499
+  - rid: 7277200757463712500
+  - rid: 7277200757463712501
+  - rid: 7277200757463712502
+  - rid: 7277200757463712503
+  - rid: 7277200757463712504
+  - rid: 7277200757463712505
+  - rid: 7277200757463712506
+  - rid: 7277200757463712507
+  - rid: 7277200757463712508
+  - rid: 7277200757463712509
+  - rid: 7277200757463712510
+  - rid: 7277200757463712511
+  - rid: 7277200757463712512
+  - rid: 7277200757463712513
+  - rid: 7277200757463712514
+  - rid: 7277200757463712515
+  - rid: 7277200757463712516
+  - rid: 7277200757463712517
+  - rid: 7277200757463712518
+  - rid: 7277200757463712519
+  - rid: 7277200757463712520
+  - rid: 7277200757463712521
+  - rid: 7277200757463712522
+  - rid: 7277200757463712523
+  - rid: 7277200757463712524
+  - rid: 7277200757463712525
+  - rid: 7277200757463712526
+  - rid: 7277200757463712527
+  - rid: 7277200757463712528
+  - rid: 7277200757463712529
+  - rid: 7277200757463712530
+  - rid: 7277200757463712531
+  - rid: 7277200757463712532
+  - rid: 7277200757463712533
+  - rid: 7277200757463712534
+  - rid: 7277200757463712535
+  - rid: 7277200757463712536
+  - rid: 7277200757463712537
+  - rid: 7277200757463712538
+  - rid: 7277200757463712539
+  - rid: 7277200757463712540
+  - rid: 7277200757463712541
+  - rid: 7277200757463712542
+  - rid: 7277200757463712543
+  - rid: 7277200757463712544
+  - rid: 7277200757463712545
+  - rid: 7277200757463712546
+  - rid: 7277200757463712547
+  - rid: 7277200757463712548
+  - rid: 7277200757463712549
+  - rid: 7277200757463712550
+  - rid: 7277200757463712551
+  - rid: 7277200757463712552
+  - rid: 7277200757463712553
+  - rid: 7277200757463712554
+  - rid: 7277200757463712555
+  - rid: 7277200757463712556
+  - rid: 7277200757463712557
+  - rid: 7277200757463712558
+  - rid: 7277200757463712559
+  - rid: 7277200757463712560
+  - rid: 7277200757463712561
+  - rid: 7277200757463712562
+  - rid: 7277200757463712563
+  - rid: 7277200757463712564
+  - rid: 7277200757463712565
+  - rid: 7277200757463712566
+  - rid: 7277200757463712567
+  - rid: 7277200757463712568
+  - rid: 7277200757463712569
+  - rid: 7277200757463712570
+  - rid: 7277200757463712571
+  - rid: 7277200757463712572
+  - rid: 7277200757463712573
+  - rid: 7277200757463712574
+  - rid: 7277200757463712575
+  - rid: 7277200757463712576
+  - rid: 7277200757463712577
+  - rid: 7277200757463712578
+  - rid: 7277200757463712579
+  - rid: 7277200757463712580
+  - rid: 7277200757463712581
+  - rid: 7277200757463712582
+  - rid: 7277200757463712583
+  - rid: 7277200757463712584
+  - rid: 7277200757463712585
+  - rid: 7277200757463712586
+  - rid: 7277200757463712587
+  - rid: 7277200757463712588
+  - rid: 7277200757463712589
+  - rid: 7277200757463712590
+  - rid: 7277200757463712591
+  - rid: 7277200757463712592
+  - rid: 7277200757463712593
+  - rid: 7277200757463712594
+  - rid: 7277200757463712595
+  - rid: 7277200757463712596
+  - rid: 7277200757463712597
+  - rid: 7277200757463712598
+  - rid: 7277200757463712599
+  - rid: 7277200757463712600
+  - rid: 7277200757463712601
+  - rid: 7277200757463712602
+  - rid: 7277200757463712603
+  - rid: 7277200757463712604
+  - rid: 7277200757463712605
+  - rid: 7277200757463712606
+  - rid: 7277200757463712607
+  - rid: 7277200757463712608
+  - rid: 7277200757463712609
+  - rid: 7277200757463712610
+  - rid: 7277200757463712611
+  - rid: 7277200757463712612
+  - rid: 7277200757699380111
+  - rid: 7277200757699380112
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463712487
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: "{clicks:plural:{} paspaudimas|{} paspaudimai|{} paspaudim\u0173}"
+    - rid: 7277200757463712488
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Naujokas
+    - rid: 7277200757463712489
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u012Eprastas"
+    - rid: 7277200757463712490
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Ekspertas
+    - rid: 7277200757463712491
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Meistras
+    - rid: 7277200757463712492
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: "Beprotyb\u0117"
+    - rid: 7277200757463712493
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Meniu
+    - rid: 7277200757463712494
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\u0119sti"
+    - rid: 7277200757463712495
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: "Naujas \u017Eaidimas"
+    - rid: 7277200757463712496
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lygis (pradeda nauj\u0105 \u017Eaidim\u0105)"
+    - rid: 7277200757463712497
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Kalba
+    - rid: 7277200757463712498
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Animuoti duomenis kabeliuose ir kompiuteriuose
+    - rid: 7277200757463712499
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Daisti lange"
+    - rid: 7277200757463712500
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Daisti visame ekrane"
+    - rid: 7277200757463712501
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: "Apie \u017Eaidim\u0105"
+    - rid: 7277200757463712502
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161eiti"
+    - rid: 7277200757463712503
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sukdami plyteles sujunkite visus terminalus su serveriu.\n\nPalieskite plytel\u0119, kad j\u0105 pasuktum\u0117te. Palaikykite, kad j\u0105 u\u017Erakintum\u0117te, kai manote, kad ji teisinga."
+    - rid: 7277200757463712504
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palieskite, kad prad\u0117tum\u0117te"
+    - rid: 7277200757463712505
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Daidimas pristabdytas"
+    - rid: 7277200757463712506
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palieskite, kad t\u0119stum\u0117te"
+    - rid: 7277200757463712507
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: "Naujos taisykl\u0117s"
+    - rid: 7277200757463712508
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lygyje \u201EMeistras\u201C lentos kra\u0161tai sujungti: de\u0161iniojo kra\u0161to kabeliai t\u0119siasi kairiajame, o vir\u0161utinio \u2013 apatiniame.\n\nYra ir plyteli\u0173 su keturiais kabeliais."
+    - rid: 7277200757463712509
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lygyje \u201EBeprotyb\u0117\u201C lentos kra\u0161tai sujungti kaip ir lygyje \u201EMeistras\u201C. Be to, plyteli\u0173 su trimis ar keturiomis jungtimis kabeliai nematomi.\n\nS\u0117km\u0117s!"
+    - rid: 7277200757463712510
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: "Prad\u0117ti"
+    - rid: 7277200757463712511
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: "Laim\u0117jote!"
+    - rid: 7277200757463712512
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "Visas tinklas sujungtas per {time}. Rezultatas: {clicks:plural:{} paspaudimas|{} paspaudimai|{} paspaudim\u0173}."
+    - rid: 7277200757463712513
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares:plural:Liko {} plytel\u0117|Liko {} plytel\u0117s|Liko {} plyteli\u0173}!"
+    - rid: 7277200757463712514
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Prad\u0117kite nauj\u0105 \u017Eaidim\u0105 arba t\u0119skite ir eksperimentuokite su \u0161ia lenta."
+    - rid: 7277200757463712515
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\n\u201EUnity\u201C versija: Bruno Drago\n\nSukurta pagal \u201EScrambled Net\u201C, skirt\u0105 \u201EAndroid\u201C\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\n\u012Ekv\u0117p\u0117 \u201EKNetWalk\u201C, autoriai: Andi Peredri, Thomas Nagy ir Reinhold Kainhofer\n\nLaisvoji programa pagal GNU GPL licencijos 2 versij\u0105. Be garantijos."
+    - rid: 7277200757463712516
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: Pradinis kodas
+    - rid: 7277200757463712517
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: "XUTI svetain\u0117"
+    - rid: 7277200757463712518
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Atgal
+    - rid: 7277200757463712519
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "U\u017Erakinti ekrano pasukim\u0105"
+    - rid: 7277200757463712520
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "Savas dydis (kitas \u017Eaidimas)"
+    - rid: 7277200757463712521
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Stulpeliai: {columns} (iki {max})'
+    - rid: 7277200757463712522
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: "Eilut\u0117s: {rows} (iki {max})"
+    - rid: 7277200757463712523
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Garsas
+    - rid: 7277200757463712524
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161j."
+    - rid: 7277200757463712525
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Tylus
+    - rid: 7277200757463712526
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u012Eprastas"
+    - rid: 7277200757463712527
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekordai
+    - rid: 7277200757463712528
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekord\u0173 dar n\u0117ra. I\u0161spr\u0119skite lent\u0105 be automatinio sprendimo, kad patektum\u0117te \u012F s\u0105ra\u0161\u0105."
+    - rid: 7277200757463712529
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Dydis
+    - rid: 7277200757463712530
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Paspaudimai
+    - rid: 7277200757463712531
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Laikas
+    - rid: 7277200757463712532
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: "{size} rekordas: {clicks:plural:{} paspaudimas|{} paspaudimai|{} paspaudim\u0173} ir {time}"
+    - rid: 7277200757463712533
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nauji {size} rekordai: {clicks:plural:{} paspaudimas|{} paspaudimai|{} paspaudim\u0173} ir {time}!"
+    - rid: 7277200757463712534
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: "Naujas {size} rekordas: {clicks:plural:{} paspaudimas|{} paspaudimai|{} paspaudim\u0173}!"
+    - rid: 7277200757463712535
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Naujas {size} rekordas: {time}!'
+    - rid: 7277200757463712536
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Lygis
+    - rid: 7277200757463712537
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161spr\u0119sti (be rekordo)"
+    - rid: 7277200757463712538
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: "Stabdyti sprendim\u0105"
+    - rid: 7277200757463712539
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Stabdyti
+    - rid: 7277200757463712540
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kaip \u017Eaisti"
+    - rid: 7277200757463712541
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: Sukite plyteles, kol visi terminalai bus sujungti su serveriu.
+    - rid: 7277200757463712542
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Spustel\u0117kite plytel\u0119, kad j\u0105 pasuktum\u0117te. Keli tos pa\u010Dios plytel\u0117s pasukimai i\u0161 eil\u0117s skai\u010Diuojami kaip vienas paspaudimas."
+    - rid: 7277200757463712543
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palieskite plytel\u0119, kad j\u0105 pasuktum\u0117te. Keli tos pa\u010Dios plytel\u0117s pasukimai i\u0161 eil\u0117s skai\u010Diuojami kaip vienas paspaudimas."
+    - rid: 7277200757463712544
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "De\u0161iniuoju mygtuku arba laikydami kair\u012Fj\u012F u\u017Erakinsite jau teising\u0105 plytel\u0119. Pakartokite, kad j\u0105 atrakintum\u0117te."
+    - rid: 7277200757463712545
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palaikykite jau teising\u0105 plytel\u0119, kad j\u0105 u\u017Erakintum\u0117te. Pakartokite, kad j\u0105 atrakintum\u0117te."
+    - rid: 7277200757463712546
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klaviat\u016Bra: {move} \u2013 plytel\u0117s pasirinkimas. Sukti kair\u0117n: {back}. Sukti de\u0161in\u0117n: {turn}. U\u017Erakinti: {lock}. Pauz\u0117: {pause}. Meniu: {menu}. Keisti: Meniu > Klavi\u0161ai."
+    - rid: 7277200757463712547
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Prad\u0117kite nuo kra\u0161t\u0173: lygiuose nuo \u201ENaujokas\u201C iki \u201EEkspertas\u201C joks kabelis nei\u0161eina u\u017E lentos. O du terminalai niekada nesujungti tiesiogiai."
+    - rid: 7277200757463712548
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lygiuose \u201EMeistras\u201C ir \u201EBeprotyb\u0117\u201C kabelis gali i\u0161eiti pro vien\u0105 kra\u0161t\u0105 ir \u012Feiti pro prie\u0161ing\u0105. \u201EBeprotyb\u0117\u201C dar slepia plyteles su trimis ar daugiau kabeli\u0173."
+    - rid: 7277200757463712549
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Daidim\u0105 galite bet kada u\u017Edaryti. Kai gr\u012F\u0161ite, jis t\u0119sis nuo tos pa\u010Dios vietos."
+    - rid: 7277200757463712550
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lentos dyd\u012F pasirinkite meniu. Kiekvienas lygis ir dydis turi savo rekordus."
+    - rid: 7277200757463712551
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirinkti tem\u0105"
+    - rid: 7277200757463712552
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Naudoti \u0161i\u0105 tem\u0105"
+    - rid: 7277200757463712553
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klasikin\u0117"
+    - rid: 7277200757463712554
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Moderni, klasikin\u0117s spalvos"
+    - rid: 7277200757463712555
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Dalia, tamsi"
+    - rid: 7277200757463712556
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Dalia, \u0161viesi"
+    - rid: 7277200757463712557
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oran\u017Ein\u0117 ir m\u0117lyna"
+    - rid: 7277200757463712558
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: Didelis kontrastas, tamsi
+    - rid: 7277200757463712559
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: "Didelis kontrastas, \u0161viesi"
+    - rid: 7277200757463712560
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Gintarinis ekranas
+    - rid: 7277200757463712561
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Dalias fosforas"
+    - rid: 7277200757463712562
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: Keisti spalvas
+    - rid: 7277200757463712563
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: Sava
+    - rid: 7277200757463712564
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: Keisti spalvas
+    - rid: 7277200757463712565
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pradin\u0117 tema"
+    - rid: 7277200757463712566
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Spalva
+    - rid: 7277200757463712567
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: Sodrumas
+    - rid: 7277200757463712568
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ry\u0161kumas"
+    - rid: 7277200757463712569
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atkurti \u0161i\u0105 spalv\u0105"
+    - rid: 7277200757463712570
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atkurti visk\u0105"
+    - rid: 7277200757463712571
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atkurti visk\u0105? Paspauskite dar kart\u0105"
+    - rid: 7277200757463712572
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Baigta
+    - rid: 7277200757463712573
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Fonas
+    - rid: 7277200757463712574
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: "Plytel\u0117"
+    - rid: 7277200757463712575
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: "Linijos tarp plyteli\u0173"
+    - rid: 7277200757463712576
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: "U\u017Erakinta plytel\u0117"
+    - rid: 7277200757463712577
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tu\u0161\u010Dia plytel\u0117"
+    - rid: 7277200757463712578
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: Spyna
+    - rid: 7277200757463712579
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klaviat\u016Bros r\u0117melis"
+    - rid: 7277200757463712580
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "U\u017Erakintos plytel\u0117s blyksnis"
+    - rid: 7277200757463712581
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Kabelis su signalu
+    - rid: 7277200757463712582
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Kabelis be signalo
+    - rid: 7277200757463712583
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Duomenys
+    - rid: 7277200757463712584
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: "Duomen\u0173 kont\u016Bras"
+    - rid: 7277200757463712585
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kibirk\u0161tys"
+    - rid: 7277200757463712586
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kompiuterio \u0161vyt\u0117jimas"
+    - rid: 7277200757463712587
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: Prijungtas kompiuteris
+    - rid: 7277200757463712588
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: Neprijungtas kompiuteris
+    - rid: 7277200757463712589
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u012Ejungtas ekranas"
+    - rid: 7277200757463712590
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161jungtas ekranas"
+    - rid: 7277200757463712591
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: Juostos ekrane
+    - rid: 7277200757463712592
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Serveris
+    - rid: 7277200757463712593
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: Serverio vidus
+    - rid: 7277200757463712594
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: "Serverio lemput\u0117, prijungta"
+    - rid: 7277200757463712595
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: "Serverio lemput\u0117, laukiama"
+    - rid: 7277200757463712596
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII grafika
+    - rid: 7277200757463712597
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klavi\u0161ai"
+    - rid: 7277200757463712598
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Spustel\u0117kite mygtuk\u0105, kad pasirinktum\u0117te jo klavi\u0161\u0105. Kiekvienas klavi\u0161as atlieka tik vien\u0105 veiksm\u0105."
+    - rid: 7277200757463712599
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Paspauskite nauj\u0105 klavi\u0161\u0105. Esc at\u0161aukia, Delete pa\u0161alina klavi\u0161\u0105."
+    - rid: 7277200757463712600
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klavi\u0161as {key} jau buvo naudojamas ir pa\u0161alintas i\u0161 veiksmo: {action}."
+    - rid: 7277200757463712601
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: "Numatytieji klavi\u0161ai"
+    - rid: 7277200757463712602
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atkurti visk\u0105? Paspauskite dar kart\u0105"
+    - rid: 7277200757463712603
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: Tarpas
+    - rid: 7277200757463712604
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirinkti plytel\u0119 vir\u0161uje"
+    - rid: 7277200757463712605
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirinkti plytel\u0119 apa\u010Dioje"
+    - rid: 7277200757463712606
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirinkti plytel\u0119 kair\u0117je"
+    - rid: 7277200757463712607
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirinkti plytel\u0119 de\u0161in\u0117je"
+    - rid: 7277200757463712608
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sukti de\u0161in\u0117n"
+    - rid: 7277200757463712609
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sukti kair\u0117n"
+    - rid: 7277200757463712610
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: "U\u017Erakinti ir atrakinti"
+    - rid: 7277200757463712611
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pauz\u0117"
+    - rid: 7277200757463712612
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: Atidaryti meniu
+    - rid: 7277200757699380111
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kiti XUTI \u017Eaidimai"
+    - rid: 7277200757699380112
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sukurta su \u201EUnity\u201C varikliu, kuris n\u0117ra atvirojo kodo.\nXUTI.NET pavadinimas ir logotipas priklauso j\u0173 savininkams."

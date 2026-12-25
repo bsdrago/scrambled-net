@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757463450592
   - rid: 7277200757463450593
   - rid: 7277200757463450594
+  - rid: 7277200757699380129
+  - rid: 7277200757699380130
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\xD6ppna menyn"
+    - rid: 7277200757699380129
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Fler spel fr\xE5n XUTI"
+    - rid: 7277200757699380130
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Skapat med Unity-motorn, som inte har \xF6ppen k\xE4llkod.\nNamnet och logotypen XUTI.NET tillh\xF6r sina \xE4gare."

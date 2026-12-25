@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757463450453
   - rid: 7277200757463450454
   - rid: 7277200757463450455
+  - rid: 7277200757699380105
+  - rid: 7277200757699380106
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Men\xFCy\xFC a\xE7"
+    - rid: 7277200757699380105
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Di\u011Fer XUTI oyunlar\u0131"
+    - rid: 7277200757699380106
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "A\xE7\u0131k kaynakl\u0131 olmayan Unity motoruyla yap\u0131ld\u0131.\nXUTI.NET ad\u0131 ve logosu sahiplerine aittir."

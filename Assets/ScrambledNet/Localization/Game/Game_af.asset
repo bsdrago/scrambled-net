@@ -1,0 +1,1048 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_af
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: af
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463712235
+  - rid: 7277200757463712236
+  - rid: 7277200757463712237
+  - rid: 7277200757463712238
+  - rid: 7277200757463712239
+  - rid: 7277200757463712240
+  - rid: 7277200757463712241
+  - rid: 7277200757463712242
+  - rid: 7277200757463712243
+  - rid: 7277200757463712244
+  - rid: 7277200757463712245
+  - rid: 7277200757463712246
+  - rid: 7277200757463712247
+  - rid: 7277200757463712248
+  - rid: 7277200757463712249
+  - rid: 7277200757463712250
+  - rid: 7277200757463712251
+  - rid: 7277200757463712252
+  - rid: 7277200757463712253
+  - rid: 7277200757463712254
+  - rid: 7277200757463712255
+  - rid: 7277200757463712256
+  - rid: 7277200757463712257
+  - rid: 7277200757463712258
+  - rid: 7277200757463712259
+  - rid: 7277200757463712260
+  - rid: 7277200757463712261
+  - rid: 7277200757463712262
+  - rid: 7277200757463712263
+  - rid: 7277200757463712264
+  - rid: 7277200757463712265
+  - rid: 7277200757463712266
+  - rid: 7277200757463712267
+  - rid: 7277200757463712268
+  - rid: 7277200757463712269
+  - rid: 7277200757463712270
+  - rid: 7277200757463712271
+  - rid: 7277200757463712272
+  - rid: 7277200757463712273
+  - rid: 7277200757463712274
+  - rid: 7277200757463712275
+  - rid: 7277200757463712276
+  - rid: 7277200757463712277
+  - rid: 7277200757463712278
+  - rid: 7277200757463712279
+  - rid: 7277200757463712280
+  - rid: 7277200757463712281
+  - rid: 7277200757463712282
+  - rid: 7277200757463712283
+  - rid: 7277200757463712284
+  - rid: 7277200757463712285
+  - rid: 7277200757463712286
+  - rid: 7277200757463712287
+  - rid: 7277200757463712288
+  - rid: 7277200757463712289
+  - rid: 7277200757463712290
+  - rid: 7277200757463712291
+  - rid: 7277200757463712292
+  - rid: 7277200757463712293
+  - rid: 7277200757463712294
+  - rid: 7277200757463712295
+  - rid: 7277200757463712296
+  - rid: 7277200757463712297
+  - rid: 7277200757463712298
+  - rid: 7277200757463712299
+  - rid: 7277200757463712300
+  - rid: 7277200757463712301
+  - rid: 7277200757463712302
+  - rid: 7277200757463712303
+  - rid: 7277200757463712304
+  - rid: 7277200757463712305
+  - rid: 7277200757463712306
+  - rid: 7277200757463712307
+  - rid: 7277200757463712308
+  - rid: 7277200757463712309
+  - rid: 7277200757463712310
+  - rid: 7277200757463712311
+  - rid: 7277200757463712312
+  - rid: 7277200757463712313
+  - rid: 7277200757463712314
+  - rid: 7277200757463712315
+  - rid: 7277200757463712316
+  - rid: 7277200757463712317
+  - rid: 7277200757463712318
+  - rid: 7277200757463712319
+  - rid: 7277200757463712320
+  - rid: 7277200757463712321
+  - rid: 7277200757463712322
+  - rid: 7277200757463712323
+  - rid: 7277200757463712324
+  - rid: 7277200757463712325
+  - rid: 7277200757463712326
+  - rid: 7277200757463712327
+  - rid: 7277200757463712328
+  - rid: 7277200757463712329
+  - rid: 7277200757463712330
+  - rid: 7277200757463712331
+  - rid: 7277200757463712332
+  - rid: 7277200757463712333
+  - rid: 7277200757463712334
+  - rid: 7277200757463712335
+  - rid: 7277200757463712336
+  - rid: 7277200757463712337
+  - rid: 7277200757463712338
+  - rid: 7277200757463712339
+  - rid: 7277200757463712340
+  - rid: 7277200757463712341
+  - rid: 7277200757463712342
+  - rid: 7277200757463712343
+  - rid: 7277200757463712344
+  - rid: 7277200757463712345
+  - rid: 7277200757463712346
+  - rid: 7277200757463712347
+  - rid: 7277200757463712348
+  - rid: 7277200757463712349
+  - rid: 7277200757463712350
+  - rid: 7277200757463712351
+  - rid: 7277200757463712352
+  - rid: 7277200757463712353
+  - rid: 7277200757463712354
+  - rid: 7277200757463712355
+  - rid: 7277200757463712356
+  - rid: 7277200757463712357
+  - rid: 7277200757463712358
+  - rid: 7277200757463712359
+  - rid: 7277200757463712360
+  - rid: 7277200757699380083
+  - rid: 7277200757699380084
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463712235
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: '{clicks:plural:{} klik|{} klikke}'
+    - rid: 7277200757463712236
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Beginner
+    - rid: 7277200757463712237
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Normaal
+    - rid: 7277200757463712238
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Kenner
+    - rid: 7277200757463712239
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Meester
+    - rid: 7277200757463712240
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: Waansin
+    - rid: 7277200757463712241
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Kieslys
+    - rid: 7277200757463712242
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Gaan voort
+    - rid: 7277200757463712243
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Nuwe spel
+    - rid: 7277200757463712244
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: Vlak (begin 'n nuwe spel)
+    - rid: 7277200757463712245
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Taal
+    - rid: 7277200757463712246
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Animeer data in kabels en rekenaars
+    - rid: 7277200757463712247
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Speel in 'n venster
+    - rid: 7277200757463712248
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: Speel op volskerm
+    - rid: 7277200757463712249
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: Oor die spel
+    - rid: 7277200757463712250
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: Verlaat
+    - rid: 7277200757463712251
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Verbind al die terminale met die bediener deur die te\xEBls te draai.\n\nTik op 'n te\xEBl om dit te draai. Hou dit in om dit te sluit wanneer jy dink dit is reg."
+    - rid: 7277200757463712252
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: Tik om te begin
+    - rid: 7277200757463712253
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: Spel is onderbreek
+    - rid: 7277200757463712254
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: Tik om voort te gaan
+    - rid: 7277200757463712255
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nuwe re\xEBls"
+    - rid: 7277200757463712256
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Op vlak Meester is die rande van die bord verbind: die kabels van die regterrand gaan aan die linkerkant voort, en di\xE9 van bo gaan onder voort.\n\nDaar is ook te\xEBls met vier kabels."
+    - rid: 7277200757463712257
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "Op vlak Waansin is die rande van die bord verbind, net soos op Meester. Boonop is die kabels van te\xEBls met drie of vier verbindings onsigbaar.\n\nSterkte!"
+    - rid: 7277200757463712258
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Begin
+    - rid: 7277200757463712259
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: Jy het gewen!
+    - rid: 7277200757463712260
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: Jy het die hele netwerk in {time} verbind, met {clicks:plural:{} klik|{} klikke}.
+    - rid: 7277200757463712261
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares:plural:{} te\xEBl|{} te\xEBls} het oorgebly!"
+    - rid: 7277200757463712262
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: Begin 'n nuwe spel, of gaan voort om met hierdie bord te eksperimenteer.
+    - rid: 7277200757463712263
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nUnity-weergawe deur Bruno Drago\n\nGebaseer op Scrambled Net vir Android\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nGe\xEFnspireer deur KNetWalk, deur Andi Peredri, Thomas Nagy en Reinhold Kainhofer\n\nVrye sagteware onder die GNU GPL, weergawe 2. Geen waarborg nie."
+    - rid: 7277200757463712264
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: Bronkode
+    - rid: 7277200757463712265
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: XUTI se webwerf
+    - rid: 7277200757463712266
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Terug
+    - rid: 7277200757463712267
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: Sluit skermrotasie
+    - rid: 7277200757463712268
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: Eie grootte (volgende spel)
+    - rid: 7277200757463712269
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Kolomme: {columns} (tot {max})'
+    - rid: 7277200757463712270
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Rye: {rows} (tot {max})'
+    - rid: 7277200757463712271
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Klank
+    - rid: 7277200757463712272
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Af
+    - rid: 7277200757463712273
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Sag
+    - rid: 7277200757463712274
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normaal
+    - rid: 7277200757463712275
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekords
+    - rid: 7277200757463712276
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: Nog geen rekords nie. Los 'n bord op sonder die outomatiese oplosser om op die lys te kom.
+    - rid: 7277200757463712277
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Grootte
+    - rid: 7277200757463712278
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Klikke
+    - rid: 7277200757463712279
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Tyd
+    - rid: 7277200757463712280
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Rekord vir {size}: {clicks:plural:{} klik|{} klikke} en {time}'
+    - rid: 7277200757463712281
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Nuwe rekords vir {size}: {clicks:plural:{} klik|{} klikke} en {time}!'
+    - rid: 7277200757463712282
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Nuwe rekord vir {size}: {clicks:plural:{} klik|{} klikke}!'
+    - rid: 7277200757463712283
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Nuwe rekord vir {size}: {time}!'
+    - rid: 7277200757463712284
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Vlak
+    - rid: 7277200757463712285
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: Los op (geen rekord)
+    - rid: 7277200757463712286
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: Hou op oplos
+    - rid: 7277200757463712287
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Stop
+    - rid: 7277200757463712288
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: Hoe om te speel
+    - rid: 7277200757463712289
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "Draai die te\xEBls totdat al die terminale met die bediener verbind is."
+    - rid: 7277200757463712290
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klik op 'n te\xEBl om dit te draai. Verskeie draaie na mekaar op dieselfde te\xEBl tel as een klik."
+    - rid: 7277200757463712291
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tik op 'n te\xEBl om dit te draai. Verskeie draaie na mekaar op dieselfde te\xEBl tel as een klik."
+    - rid: 7277200757463712292
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gebruik die regterknoppie, of hou die linkerknoppie in, om 'n te\xEBl te sluit wat reeds reg is. Doen dit weer om dit te ontsluit."
+    - rid: 7277200757463712293
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hou 'n te\xEBl in wat reeds reg is om dit te sluit. Doen dit weer om dit te ontsluit."
+    - rid: 7277200757463712294
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sleutelbord: {move} kies 'n te\xEBl. Draai links: {back}. Draai regs: {turn}. Sluit: {lock}. Onderbreek: {pause}. Kieslys: {menu}. Verander dit in Kieslys > Sleutels."
+    - rid: 7277200757463712295
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Begin by die rande: van Beginner tot Kenner gaan geen kabel van die bord af nie. En twee terminale is nooit direk met mekaar verbind nie.'
+    - rid: 7277200757463712296
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Op Meester en Waansin kan 'n kabel by een rand uitgaan en by die oorkantste rand inkom. Waansin versteek ook die te\xEBls met drie of meer kabels."
+    - rid: 7277200757463712297
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: Jy kan die spel enige tyd toemaak. Wanneer jy terugkom, gaan dit op dieselfde plek voort.
+    - rid: 7277200757463712298
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: Kies die bord se grootte in die kieslys. Elke vlak en grootte het sy eie rekords.
+    - rid: 7277200757463712299
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Kies 'n tema
+    - rid: 7277200757463712300
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: Gebruik hierdie tema
+    - rid: 7277200757463712301
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klassiek
+    - rid: 7277200757463712302
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: Modern, klassieke kleure
+    - rid: 7277200757463712303
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: Groen, donker
+    - rid: 7277200757463712304
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: Groen, lig
+    - rid: 7277200757463712305
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: Oranje en blou
+    - rid: 7277200757463712306
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ho\xEB kontras, donker"
+    - rid: 7277200757463712307
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ho\xEB kontras, lig"
+    - rid: 7277200757463712308
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Ambermonitor
+    - rid: 7277200757463712309
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: Groen fosfor
+    - rid: 7277200757463712310
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: Pas kleure aan
+    - rid: 7277200757463712311
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: Eie
+    - rid: 7277200757463712312
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: Pas kleure aan
+    - rid: 7277200757463712313
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: Begin met
+    - rid: 7277200757463712314
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Kleur
+    - rid: 7277200757463712315
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: Intensiteit
+    - rid: 7277200757463712316
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: Helderheid
+    - rid: 7277200757463712317
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: Herstel hierdie kleur
+    - rid: 7277200757463712318
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: Herstel alles
+    - rid: 7277200757463712319
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: Herstel alles? Druk weer
+    - rid: 7277200757463712320
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Klaar
+    - rid: 7277200757463712321
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Agtergrond
+    - rid: 7277200757463712322
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: "Te\xEBl"
+    - rid: 7277200757463712323
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lyne tussen die te\xEBls"
+    - rid: 7277200757463712324
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: "Geslote te\xEBl"
+    - rid: 7277200757463712325
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "Le\xEB te\xEBl"
+    - rid: 7277200757463712326
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: Hangslot
+    - rid: 7277200757463712327
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: Raam van die sleutelbord
+    - rid: 7277200757463712328
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "Flits van 'n geslote te\xEBl"
+    - rid: 7277200757463712329
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Kabel met sein
+    - rid: 7277200757463712330
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Kabel sonder sein
+    - rid: 7277200757463712331
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Data
+    - rid: 7277200757463712332
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: Buitelyn van die data
+    - rid: 7277200757463712333
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: Vonke
+    - rid: 7277200757463712334
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: Gloed van die rekenaar
+    - rid: 7277200757463712335
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: Verbinde rekenaar
+    - rid: 7277200757463712336
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: Onverbinde rekenaar
+    - rid: 7277200757463712337
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: Skerm aan
+    - rid: 7277200757463712338
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: Skerm af
+    - rid: 7277200757463712339
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: Stawe op die skerm
+    - rid: 7277200757463712340
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Bediener
+    - rid: 7277200757463712341
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: Binnekant van die bediener
+    - rid: 7277200757463712342
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: Bedienerlig, verbind
+    - rid: 7277200757463712343
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: Bedienerlig, wag
+    - rid: 7277200757463712344
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII-grafika
+    - rid: 7277200757463712345
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Sleutels
+    - rid: 7277200757463712346
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: Klik op 'n knoppie om sy sleutel te kies. Elke sleutel doen net een ding.
+    - rid: 7277200757463712347
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: Druk die nuwe sleutel. Esc kanselleer en Delete verwyder die sleutel.
+    - rid: 7277200757463712348
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: '{key} was reeds in gebruik en is van hierdie aksie verwyder: {action}.'
+    - rid: 7277200757463712349
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: Herstel verstekwaardes
+    - rid: 7277200757463712350
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: Herstel alles? Druk weer
+    - rid: 7277200757463712351
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: Spasie
+    - rid: 7277200757463712352
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kies die te\xEBl bo"
+    - rid: 7277200757463712353
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kies die te\xEBl onder"
+    - rid: 7277200757463712354
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kies die te\xEBl links"
+    - rid: 7277200757463712355
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kies die te\xEBl regs"
+    - rid: 7277200757463712356
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: Draai regs
+    - rid: 7277200757463712357
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: Draai links
+    - rid: 7277200757463712358
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: Sluit en ontsluit
+    - rid: 7277200757463712359
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Onderbreek
+    - rid: 7277200757463712360
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: Maak die kieslys oop
+    - rid: 7277200757699380083
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: Meer speletjies deur XUTI
+    - rid: 7277200757699380084
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Gemaak met die Unity-enjin, wat nie oopbron is nie.
+
+          Die naam en logo van XUTI.NET behoort aan hul eienaars.'

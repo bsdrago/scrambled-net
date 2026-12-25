@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757013348584
   - rid: 7277200757013348585
   - rid: 7277200757013348586
+  - rid: 7277200757699380121
+  - rid: 7277200757699380122
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Men\xFC \xF6ffnen"
+    - rid: 7277200757699380121
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: Weitere Spiele von XUTI
+    - rid: 7277200757699380122
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Erstellt mit der Unity-Engine, die nicht quelloffen ist.\nName und Logo von XUTI.NET geh\xF6ren ihren Eigent\xFCmern."

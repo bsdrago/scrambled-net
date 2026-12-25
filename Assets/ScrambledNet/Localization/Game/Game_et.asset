@@ -1,0 +1,1046 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_et
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: et
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463712613
+  - rid: 7277200757463712614
+  - rid: 7277200757463712615
+  - rid: 7277200757463712616
+  - rid: 7277200757463712617
+  - rid: 7277200757463712618
+  - rid: 7277200757463712619
+  - rid: 7277200757463712620
+  - rid: 7277200757463712621
+  - rid: 7277200757463712622
+  - rid: 7277200757463712623
+  - rid: 7277200757463712624
+  - rid: 7277200757463712625
+  - rid: 7277200757463712626
+  - rid: 7277200757463712627
+  - rid: 7277200757463712628
+  - rid: 7277200757463712629
+  - rid: 7277200757463712630
+  - rid: 7277200757463712631
+  - rid: 7277200757463712632
+  - rid: 7277200757463712633
+  - rid: 7277200757463712634
+  - rid: 7277200757463712635
+  - rid: 7277200757463712636
+  - rid: 7277200757463712637
+  - rid: 7277200757463712638
+  - rid: 7277200757463712639
+  - rid: 7277200757463712640
+  - rid: 7277200757463712641
+  - rid: 7277200757463712642
+  - rid: 7277200757463712643
+  - rid: 7277200757463712644
+  - rid: 7277200757463712645
+  - rid: 7277200757463712646
+  - rid: 7277200757463712647
+  - rid: 7277200757463712648
+  - rid: 7277200757463712649
+  - rid: 7277200757463712650
+  - rid: 7277200757463712651
+  - rid: 7277200757463712652
+  - rid: 7277200757463712653
+  - rid: 7277200757463712654
+  - rid: 7277200757463712655
+  - rid: 7277200757463712656
+  - rid: 7277200757463712657
+  - rid: 7277200757463712658
+  - rid: 7277200757463712659
+  - rid: 7277200757463712660
+  - rid: 7277200757463712661
+  - rid: 7277200757463712662
+  - rid: 7277200757463712663
+  - rid: 7277200757463712664
+  - rid: 7277200757463712665
+  - rid: 7277200757463712666
+  - rid: 7277200757463712667
+  - rid: 7277200757463712668
+  - rid: 7277200757463712669
+  - rid: 7277200757463712670
+  - rid: 7277200757463712671
+  - rid: 7277200757463712672
+  - rid: 7277200757463712673
+  - rid: 7277200757463712674
+  - rid: 7277200757463712675
+  - rid: 7277200757463712676
+  - rid: 7277200757463712677
+  - rid: 7277200757463712678
+  - rid: 7277200757463712679
+  - rid: 7277200757463712680
+  - rid: 7277200757463712681
+  - rid: 7277200757463712682
+  - rid: 7277200757463712683
+  - rid: 7277200757463712684
+  - rid: 7277200757463712685
+  - rid: 7277200757463712686
+  - rid: 7277200757463712687
+  - rid: 7277200757463712688
+  - rid: 7277200757463712689
+  - rid: 7277200757463712690
+  - rid: 7277200757463712691
+  - rid: 7277200757463712692
+  - rid: 7277200757463712693
+  - rid: 7277200757463712694
+  - rid: 7277200757463712695
+  - rid: 7277200757463712696
+  - rid: 7277200757463712697
+  - rid: 7277200757463712698
+  - rid: 7277200757463712699
+  - rid: 7277200757463712700
+  - rid: 7277200757463712701
+  - rid: 7277200757463712702
+  - rid: 7277200757463712703
+  - rid: 7277200757463712704
+  - rid: 7277200757463712705
+  - rid: 7277200757463712706
+  - rid: 7277200757463712707
+  - rid: 7277200757463712708
+  - rid: 7277200757463712709
+  - rid: 7277200757463712710
+  - rid: 7277200757463712711
+  - rid: 7277200757463712712
+  - rid: 7277200757463712713
+  - rid: 7277200757463712714
+  - rid: 7277200757463712715
+  - rid: 7277200757463712716
+  - rid: 7277200757463712717
+  - rid: 7277200757463712718
+  - rid: 7277200757463712719
+  - rid: 7277200757463712720
+  - rid: 7277200757463712721
+  - rid: 7277200757463712722
+  - rid: 7277200757463712723
+  - rid: 7277200757463712724
+  - rid: 7277200757463712725
+  - rid: 7277200757463712726
+  - rid: 7277200757463712727
+  - rid: 7277200757463712728
+  - rid: 7277200757463712729
+  - rid: 7277200757463712730
+  - rid: 7277200757463712731
+  - rid: 7277200757463712732
+  - rid: 7277200757463712733
+  - rid: 7277200757463712734
+  - rid: 7277200757463712735
+  - rid: 7277200757463712736
+  - rid: 7277200757463712737
+  - rid: 7277200757463712738
+  - rid: 7277200757699380113
+  - rid: 7277200757699380114
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463712613
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: "{clicks:plural:{} kl\xF5ps|{} kl\xF5psu}"
+    - rid: 7277200757463712614
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Algaja
+    - rid: 7277200757463712615
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Tavaline
+    - rid: 7277200757463712616
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Ekspert
+    - rid: 7277200757463712617
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Meister
+    - rid: 7277200757463712618
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: Hullus
+    - rid: 7277200757463712619
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: "Men\xFC\xFC"
+    - rid: 7277200757463712620
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\xE4tka"
+    - rid: 7277200757463712621
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uus m\xE4ng"
+    - rid: 7277200757463712622
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tase (alustab uut m\xE4ngu)"
+    - rid: 7277200757463712623
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Keel
+    - rid: 7277200757463712624
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Animeeri andmeid kaablites ja arvutites
+    - rid: 7277200757463712625
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE4ngi aknas"
+    - rid: 7277200757463712626
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE4ngi t\xE4isekraanil"
+    - rid: 7277200757463712627
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE4ngust"
+    - rid: 7277200757463712628
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4lju"
+    - rid: 7277200757463712629
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDChenda k\xF5ik terminalid serveriga, p\xF6\xF6rates plaate.\n\nPuuduta plaati, et seda p\xF6\xF6rata. Hoia seda all, et see lukustada, kui arvad, et see on \xF5ige."
+    - rid: 7277200757463712630
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: Puuduta alustamiseks
+    - rid: 7277200757463712631
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE4ng on peatatud"
+    - rid: 7277200757463712632
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: "Puuduta j\xE4tkamiseks"
+    - rid: 7277200757463712633
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: Uued reeglid
+    - rid: 7277200757463712634
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tasemel Meister on laua servad \xFChendatud: parema serva kaablid j\xE4tkuvad vasakus servas ja \xFClemise omad alumises.\n\nOn ka nelja kaabliga plaate."
+    - rid: 7277200757463712635
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tasemel Hullus on laua servad \xFChendatud nagu tasemel Meister. Lisaks on kolme v\xF5i nelja \xFChendusega plaatide kaablid n\xE4htamatud.\n\nEdu!"
+    - rid: 7277200757463712636
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Alusta
+    - rid: 7277200757463712637
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xF5it!"
+    - rid: 7277200757463712638
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kogu v\xF5rk on \xFChendatud ajaga {time}. Tulemus: {clicks:plural:{} kl\xF5ps|{} kl\xF5psu}."
+    - rid: 7277200757463712639
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares:plural:{} plaat|{} plaati} j\xE4i \xFCle!"
+    - rid: 7277200757463712640
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alusta uut m\xE4ngu v\xF5i j\xE4tka ja katseta selle lauaga."
+    - rid: 7277200757463712641
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nUnity versioon: Bruno Drago\n\nP\xF5hineb Androidi m\xE4ngul Scrambled Net\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nInspireeritud m\xE4ngust KNetWalk, autorid Andi Peredri, Thomas Nagy ja Reinhold Kainhofer\n\nVaba tarkvara GNU GPL litsentsi versiooni 2 alusel. Garantiita."
+    - rid: 7277200757463712642
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE4htekood"
+    - rid: 7277200757463712643
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: XUTI veebisait
+    - rid: 7277200757463712644
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Tagasi
+    - rid: 7277200757463712645
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lukusta ekraani p\xF6\xF6ramine"
+    - rid: 7277200757463712646
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oma suurus (j\xE4rgmine m\xE4ng)"
+    - rid: 7277200757463712647
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Veerud: {columns} (kuni {max})'
+    - rid: 7277200757463712648
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Read: {rows} (kuni {max})'
+    - rid: 7277200757463712649
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Heli
+    - rid: 7277200757463712650
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4ljas"
+    - rid: 7277200757463712651
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Vaikne
+    - rid: 7277200757463712652
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Tavaline
+    - rid: 7277200757463712653
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekordid
+    - rid: 7277200757463712654
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekordeid veel pole. Lahenda laud ilma automaatse lahendajata, et nimekirja p\xE4\xE4seda."
+    - rid: 7277200757463712655
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Suurus
+    - rid: 7277200757463712656
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kl\xF5psud"
+    - rid: 7277200757463712657
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Aeg
+    - rid: 7277200757463712658
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekord ({size}): {clicks:plural:{} kl\xF5ps|{} kl\xF5psu} ja {time}"
+    - rid: 7277200757463712659
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uued rekordid ({size}): {clicks:plural:{} kl\xF5ps|{} kl\xF5psu} ja {time}!"
+    - rid: 7277200757463712660
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uus rekord ({size}): {clicks:plural:{} kl\xF5ps|{} kl\xF5psu}!"
+    - rid: 7277200757463712661
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Uus rekord ({size}): {time}!'
+    - rid: 7277200757463712662
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Tase
+    - rid: 7277200757463712663
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: Lahenda (rekordita)
+    - rid: 7277200757463712664
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: Peata lahendamine
+    - rid: 7277200757463712665
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Peata
+    - rid: 7277200757463712666
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kuidas m\xE4ngida"
+    - rid: 7277200757463712667
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xF6\xF6ra plaate, kuni k\xF5ik terminalid on serveriga \xFChendatud."
+    - rid: 7277200757463712668
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kl\xF5psa plaadil, et seda p\xF6\xF6rata. Sama plaadi mitu j\xE4rjestikust p\xF6\xF6ret loetakse \xFCheks kl\xF5psuks."
+    - rid: 7277200757463712669
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "Puuduta plaati, et seda p\xF6\xF6rata. Sama plaadi mitu j\xE4rjestikust p\xF6\xF6ret loetakse \xFCheks kl\xF5psuks."
+    - rid: 7277200757463712670
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Parema nupuga v\xF5i vasakut all hoides saad lukustada juba \xF5ige plaadi. Korda, et see avada."
+    - rid: 7277200757463712671
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hoia juba \xF5iget plaati all, et see lukustada. Korda, et see avada."
+    - rid: 7277200757463712672
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klaviatuur: {move} \u2013 plaadi valik. P\xF6\xF6ra vasakule: {back}. P\xF6\xF6ra paremale: {turn}. Lukusta: {lock}. Paus: {pause}. Men\xFC\xFC: {menu}. Muuda: Men\xFC\xFC > Klahvid."
+    - rid: 7277200757463712673
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alusta servadest: tasemetel Algaja kuni Ekspert ei l\xE4he \xFCkski kaabel laualt v\xE4lja. Ja kaks terminali pole kunagi otse \xFChendatud."
+    - rid: 7277200757463712674
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tasemetel Meister ja Hullus v\xF5ib kaabel minna \xFChest servast v\xE4lja ja tulla vastasservast sisse. Hullus peidab ka kolme v\xF5i enama kaabliga plaadid."
+    - rid: 7277200757463712675
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE4ngu v\xF5id igal ajal sulgeda. Kui naased, j\xE4tkub see samast kohast."
+    - rid: 7277200757463712676
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vali laua suurus men\xFC\xFCst. Igal tasemel ja suurusel on oma rekordid."
+    - rid: 7277200757463712677
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Vali teema
+    - rid: 7277200757463712678
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: Kasuta seda teemat
+    - rid: 7277200757463712679
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klassikaline
+    - rid: 7277200757463712680
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Moodne, klassikalised v\xE4rvid"
+    - rid: 7277200757463712681
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: Roheline, tume
+    - rid: 7277200757463712682
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: Roheline, hele
+    - rid: 7277200757463712683
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oran\u017E ja sinine"
+    - rid: 7277200757463712684
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: Suur kontrast, tume
+    - rid: 7277200757463712685
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: Suur kontrast, hele
+    - rid: 7277200757463712686
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Merevaigukollane ekraan
+    - rid: 7277200757463712687
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: Roheline fosfor
+    - rid: 7277200757463712688
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kohanda v\xE4rve"
+    - rid: 7277200757463712689
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: Kohandatud
+    - rid: 7277200757463712690
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kohanda v\xE4rve"
+    - rid: 7277200757463712691
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE4hteteema"
+    - rid: 7277200757463712692
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4rv"
+    - rid: 7277200757463712693
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xFCllastus"
+    - rid: 7277200757463712694
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: Heledus
+    - rid: 7277200757463712695
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: "Taasta see v\xE4rv"
+    - rid: 7277200757463712696
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: "Taasta k\xF5ik"
+    - rid: 7277200757463712697
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kas taastada k\xF5ik? Vajuta uuesti"
+    - rid: 7277200757463712698
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Valmis
+    - rid: 7277200757463712699
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Taust
+    - rid: 7277200757463712700
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: Plaat
+    - rid: 7277200757463712701
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: Jooned plaatide vahel
+    - rid: 7277200757463712702
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: Lukustatud plaat
+    - rid: 7277200757463712703
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFChi plaat"
+    - rid: 7277200757463712704
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: Tabalukk
+    - rid: 7277200757463712705
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: Klaviatuuri raam
+    - rid: 7277200757463712706
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lukustatud plaadi v\xE4lgatus"
+    - rid: 7277200757463712707
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Signaaliga kaabel
+    - rid: 7277200757463712708
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Signaalita kaabel
+    - rid: 7277200757463712709
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Andmed
+    - rid: 7277200757463712710
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: Andmete piirjoon
+    - rid: 7277200757463712711
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\xE4demed"
+    - rid: 7277200757463712712
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: Arvuti kuma
+    - rid: 7277200757463712713
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDChendatud arvuti"
+    - rid: 7277200757463712714
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDChendamata arvuti"
+    - rid: 7277200757463712715
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: Ekraan sees
+    - rid: 7277200757463712716
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ekraan v\xE4ljas"
+    - rid: 7277200757463712717
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: Ribad ekraanil
+    - rid: 7277200757463712718
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Server
+    - rid: 7277200757463712719
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: Serveri sisemus
+    - rid: 7277200757463712720
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: "Serveri tuli, \xFChendatud"
+    - rid: 7277200757463712721
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: Serveri tuli, ootel
+    - rid: 7277200757463712722
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII-graafika
+    - rid: 7277200757463712723
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Klahvid
+    - rid: 7277200757463712724
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kl\xF5psa nupul, et valida selle klahv. Iga klahv teeb ainult \xFCht asja."
+    - rid: 7277200757463712725
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vajuta uut klahvi. Esc t\xFChistab, Delete eemaldab klahvi."
+    - rid: 7277200757463712726
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Klahv {key} oli juba kasutusel ja eemaldati toimingust: {action}.'
+    - rid: 7277200757463712727
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: Taasta vaikeklahvid
+    - rid: 7277200757463712728
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kas taastada k\xF5ik? Vajuta uuesti"
+    - rid: 7277200757463712729
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFChik"
+    - rid: 7277200757463712730
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vali \xFClemine plaat"
+    - rid: 7277200757463712731
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: Vali alumine plaat
+    - rid: 7277200757463712732
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: Vali vasakpoolne plaat
+    - rid: 7277200757463712733
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: Vali parempoolne plaat
+    - rid: 7277200757463712734
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xF6\xF6ra paremale"
+    - rid: 7277200757463712735
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xF6\xF6ra vasakule"
+    - rid: 7277200757463712736
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: Lukusta ja ava
+    - rid: 7277200757463712737
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Paus
+    - rid: 7277200757463712738
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ava men\xFC\xFC"
+    - rid: 7277200757699380113
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Teised XUTI m\xE4ngud"
+    - rid: 7277200757699380114
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tehtud Unity m\xE4ngumootoriga, mis ei ole avatud l\xE4htekoodiga.\nXUTI.NET-i nimi ja logo kuuluvad nende omanikele."

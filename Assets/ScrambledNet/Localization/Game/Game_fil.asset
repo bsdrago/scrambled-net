@@ -1,0 +1,1057 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_fil
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: fil
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463712361
+  - rid: 7277200757463712362
+  - rid: 7277200757463712363
+  - rid: 7277200757463712364
+  - rid: 7277200757463712365
+  - rid: 7277200757463712366
+  - rid: 7277200757463712367
+  - rid: 7277200757463712368
+  - rid: 7277200757463712369
+  - rid: 7277200757463712370
+  - rid: 7277200757463712371
+  - rid: 7277200757463712372
+  - rid: 7277200757463712373
+  - rid: 7277200757463712374
+  - rid: 7277200757463712375
+  - rid: 7277200757463712376
+  - rid: 7277200757463712377
+  - rid: 7277200757463712378
+  - rid: 7277200757463712379
+  - rid: 7277200757463712380
+  - rid: 7277200757463712381
+  - rid: 7277200757463712382
+  - rid: 7277200757463712383
+  - rid: 7277200757463712384
+  - rid: 7277200757463712385
+  - rid: 7277200757463712386
+  - rid: 7277200757463712387
+  - rid: 7277200757463712388
+  - rid: 7277200757463712389
+  - rid: 7277200757463712390
+  - rid: 7277200757463712391
+  - rid: 7277200757463712392
+  - rid: 7277200757463712393
+  - rid: 7277200757463712394
+  - rid: 7277200757463712395
+  - rid: 7277200757463712396
+  - rid: 7277200757463712397
+  - rid: 7277200757463712398
+  - rid: 7277200757463712399
+  - rid: 7277200757463712400
+  - rid: 7277200757463712401
+  - rid: 7277200757463712402
+  - rid: 7277200757463712403
+  - rid: 7277200757463712404
+  - rid: 7277200757463712405
+  - rid: 7277200757463712406
+  - rid: 7277200757463712407
+  - rid: 7277200757463712408
+  - rid: 7277200757463712409
+  - rid: 7277200757463712410
+  - rid: 7277200757463712411
+  - rid: 7277200757463712412
+  - rid: 7277200757463712413
+  - rid: 7277200757463712414
+  - rid: 7277200757463712415
+  - rid: 7277200757463712416
+  - rid: 7277200757463712417
+  - rid: 7277200757463712418
+  - rid: 7277200757463712419
+  - rid: 7277200757463712420
+  - rid: 7277200757463712421
+  - rid: 7277200757463712422
+  - rid: 7277200757463712423
+  - rid: 7277200757463712424
+  - rid: 7277200757463712425
+  - rid: 7277200757463712426
+  - rid: 7277200757463712427
+  - rid: 7277200757463712428
+  - rid: 7277200757463712429
+  - rid: 7277200757463712430
+  - rid: 7277200757463712431
+  - rid: 7277200757463712432
+  - rid: 7277200757463712433
+  - rid: 7277200757463712434
+  - rid: 7277200757463712435
+  - rid: 7277200757463712436
+  - rid: 7277200757463712437
+  - rid: 7277200757463712438
+  - rid: 7277200757463712439
+  - rid: 7277200757463712440
+  - rid: 7277200757463712441
+  - rid: 7277200757463712442
+  - rid: 7277200757463712443
+  - rid: 7277200757463712444
+  - rid: 7277200757463712445
+  - rid: 7277200757463712446
+  - rid: 7277200757463712447
+  - rid: 7277200757463712448
+  - rid: 7277200757463712449
+  - rid: 7277200757463712450
+  - rid: 7277200757463712451
+  - rid: 7277200757463712452
+  - rid: 7277200757463712453
+  - rid: 7277200757463712454
+  - rid: 7277200757463712455
+  - rid: 7277200757463712456
+  - rid: 7277200757463712457
+  - rid: 7277200757463712458
+  - rid: 7277200757463712459
+  - rid: 7277200757463712460
+  - rid: 7277200757463712461
+  - rid: 7277200757463712462
+  - rid: 7277200757463712463
+  - rid: 7277200757463712464
+  - rid: 7277200757463712465
+  - rid: 7277200757463712466
+  - rid: 7277200757463712467
+  - rid: 7277200757463712468
+  - rid: 7277200757463712469
+  - rid: 7277200757463712470
+  - rid: 7277200757463712471
+  - rid: 7277200757463712472
+  - rid: 7277200757463712473
+  - rid: 7277200757463712474
+  - rid: 7277200757463712475
+  - rid: 7277200757463712476
+  - rid: 7277200757463712477
+  - rid: 7277200757463712478
+  - rid: 7277200757463712479
+  - rid: 7277200757463712480
+  - rid: 7277200757463712481
+  - rid: 7277200757463712482
+  - rid: 7277200757463712483
+  - rid: 7277200757463712484
+  - rid: 7277200757463712485
+  - rid: 7277200757463712486
+  - rid: 7277200757699380095
+  - rid: 7277200757699380096
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463712361
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: '{clicks} pag-click'
+    - rid: 7277200757463712362
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Baguhan
+    - rid: 7277200757463712363
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal
+    - rid: 7277200757463712364
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Eksperto
+    - rid: 7277200757463712365
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Maestro
+    - rid: 7277200757463712366
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: Baliw
+    - rid: 7277200757463712367
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Menu
+    - rid: 7277200757463712368
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Ituloy
+    - rid: 7277200757463712369
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Bagong laro
+    - rid: 7277200757463712370
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: Antas (magsisimula ng bagong laro)
+    - rid: 7277200757463712371
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Wika
+    - rid: 7277200757463712372
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: I-animate ang data sa mga kable at computer
+    - rid: 7277200757463712373
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Maglaro sa window
+    - rid: 7277200757463712374
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: Maglaro nang full screen
+    - rid: 7277200757463712375
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: Tungkol dito
+    - rid: 7277200757463712376
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: Lumabas
+    - rid: 7277200757463712377
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Ikonekta ang lahat ng terminal sa server sa pamamagitan ng pag-ikot ng mga tile.
+
+
+          Mag-tap ng tile para iikot ito. Pindutin nang matagal para i-lock ito kapag sa tingin mo ay tama na.'
+    - rid: 7277200757463712378
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: Mag-tap para magsimula
+    - rid: 7277200757463712379
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: Naka-pause ang laro
+    - rid: 7277200757463712380
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: Mag-tap para ituloy
+    - rid: 7277200757463712381
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga bagong patakaran
+    - rid: 7277200757463712382
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Sa antas na Maestro, magkakadugtong ang mga gilid ng board: ang mga kable sa kanang gilid ay tumutuloy sa kaliwa, at ang mga nasa itaas ay tumutuloy sa ibaba.
+
+
+          Mayroon ding mga tile na may apat na kable.'
+    - rid: 7277200757463712383
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Sa antas na Baliw, magkakadugtong ang mga gilid ng board, tulad ng sa Maestro. Bukod dito, hindi nakikita ang mga kable ng mga tile na may tatlo o apat na koneksyon.
+
+
+          Good luck!'
+    - rid: 7277200757463712384
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Simulan
+    - rid: 7277200757463712385
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: Panalo ka!
+    - rid: 7277200757463712386
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: Naikonekta mo ang buong network sa loob ng {time}, sa {clicks} pag-click.
+    - rid: 7277200757463712387
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: May {spares} tile na natira!
+    - rid: 7277200757463712388
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: Magsimula ng bagong laro, o ituloy para mag-eksperimento sa board na ito.
+    - rid: 7277200757463712389
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nBersyon sa Unity ni Bruno Drago\n\nBatay sa Scrambled Net para sa Android\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nHango sa KNetWalk nina Andi Peredri, Thomas Nagy at Reinhold Kainhofer\n\nMalayang software sa ilalim ng GNU GPL, bersyon 2. Walang garantiya."
+    - rid: 7277200757463712390
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: Source code
+    - rid: 7277200757463712391
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: Website ng XUTI
+    - rid: 7277200757463712392
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Bumalik
+    - rid: 7277200757463712393
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: I-lock ang pag-ikot ng screen
+    - rid: 7277200757463712394
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: Sariling laki (susunod na laro)
+    - rid: 7277200757463712395
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Mga column: {columns} (hanggang {max})'
+    - rid: 7277200757463712396
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Mga row: {rows} (hanggang {max})'
+    - rid: 7277200757463712397
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Tunog
+    - rid: 7277200757463712398
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Wala
+    - rid: 7277200757463712399
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Mahina
+    - rid: 7277200757463712400
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal
+    - rid: 7277200757463712401
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga record
+    - rid: 7277200757463712402
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: Wala pang record. Lutasin ang isang board nang walang awtomatikong solver para mapasama sa listahan.
+    - rid: 7277200757463712403
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Laki
+    - rid: 7277200757463712404
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga click
+    - rid: 7277200757463712405
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Oras
+    - rid: 7277200757463712406
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Record para sa {size}: {clicks} pag-click at {time}'
+    - rid: 7277200757463712407
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Mga bagong record para sa {size}: {clicks} pag-click at {time}!'
+    - rid: 7277200757463712408
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Bagong record para sa {size}: {clicks} pag-click!'
+    - rid: 7277200757463712409
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Bagong record para sa {size}: {time}!'
+    - rid: 7277200757463712410
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Antas
+    - rid: 7277200757463712411
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: Lutasin (walang record)
+    - rid: 7277200757463712412
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: Ihinto ang paglutas
+    - rid: 7277200757463712413
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Ihinto
+    - rid: 7277200757463712414
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: Paano maglaro
+    - rid: 7277200757463712415
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: Iikot ang mga tile hanggang makonekta ang lahat ng terminal sa server.
+    - rid: 7277200757463712416
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: Mag-click ng tile para iikot ito. Ang ilang magkakasunod na pag-ikot ng iisang tile ay binibilang na isang click.
+    - rid: 7277200757463712417
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: Mag-tap ng tile para iikot ito. Ang ilang magkakasunod na pag-ikot ng iisang tile ay binibilang na isang click.
+    - rid: 7277200757463712418
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: Gamitin ang kanang button, o pindutin nang matagal ang kaliwa, para i-lock ang tile na tama na. Ulitin para i-unlock ito.
+    - rid: 7277200757463712419
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: Pindutin nang matagal ang tile na tama na para i-lock ito. Ulitin para i-unlock ito.
+    - rid: 7277200757463712420
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Keyboard: {move} para pumili ng tile. Iikot pakaliwa: {back}. Iikot pakanan: {turn}. I-lock: {lock}. I-pause: {pause}. Menu: {menu}. Baguhin sa Menu > Mga key.'
+    - rid: 7277200757463712421
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Magsimula sa mga gilid: mula Baguhan hanggang Eksperto, walang kableng lumalabas sa board. At hindi kailanman direktang magkakonekta ang dalawang terminal.'
+    - rid: 7277200757463712422
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: Sa Maestro at Baliw, puwedeng lumabas ang kable sa isang gilid at pumasok sa kabila. Itinatago rin ng Baliw ang mga tile na may tatlo o higit pang kable.
+    - rid: 7277200757463712423
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: Puwede mong isara ang laro kahit kailan. Pagbalik mo, magpapatuloy ito sa parehong lugar.
+    - rid: 7277200757463712424
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: Piliin ang laki ng board sa menu. May sariling mga record ang bawat antas at laki.
+    - rid: 7277200757463712425
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Pumili ng tema
+    - rid: 7277200757463712426
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: Gamitin ang temang ito
+    - rid: 7277200757463712427
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klasiko
+    - rid: 7277200757463712428
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: Moderno, klasikong kulay
+    - rid: 7277200757463712429
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: Berde, madilim
+    - rid: 7277200757463712430
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: Berde, maliwanag
+    - rid: 7277200757463712431
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: Orange at asul
+    - rid: 7277200757463712432
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: Mataas na contrast, madilim
+    - rid: 7277200757463712433
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: Mataas na contrast, maliwanag
+    - rid: 7277200757463712434
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Amber na monitor
+    - rid: 7277200757463712435
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: Berdeng phosphor
+    - rid: 7277200757463712436
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: I-customize ang kulay
+    - rid: 7277200757463712437
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: Sarili
+    - rid: 7277200757463712438
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: I-customize ang kulay
+    - rid: 7277200757463712439
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: Magsimula sa
+    - rid: 7277200757463712440
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Kulay
+    - rid: 7277200757463712441
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: Tindi
+    - rid: 7277200757463712442
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: Liwanag
+    - rid: 7277200757463712443
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: Ibalik ang kulay na ito
+    - rid: 7277200757463712444
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: Ibalik lahat
+    - rid: 7277200757463712445
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: Ibalik lahat? Pindutin ulit
+    - rid: 7277200757463712446
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Tapos na
+    - rid: 7277200757463712447
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Background
+    - rid: 7277200757463712448
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: Tile
+    - rid: 7277200757463712449
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga guhit sa pagitan ng tile
+    - rid: 7277200757463712450
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: Naka-lock na tile
+    - rid: 7277200757463712451
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: Walang lamang tile
+    - rid: 7277200757463712452
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: Kandado
+    - rid: 7277200757463712453
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: Frame ng keyboard
+    - rid: 7277200757463712454
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: Kislap ng naka-lock na tile
+    - rid: 7277200757463712455
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Kableng may signal
+    - rid: 7277200757463712456
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Kableng walang signal
+    - rid: 7277200757463712457
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Data
+    - rid: 7277200757463712458
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: Balangkas ng data
+    - rid: 7277200757463712459
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga kislap
+    - rid: 7277200757463712460
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: Ningning ng computer
+    - rid: 7277200757463712461
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: Nakakonektang computer
+    - rid: 7277200757463712462
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: Hindi nakakonektang computer
+    - rid: 7277200757463712463
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: Bukas na screen
+    - rid: 7277200757463712464
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: Patay na screen
+    - rid: 7277200757463712465
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga bar sa screen
+    - rid: 7277200757463712466
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Server
+    - rid: 7277200757463712467
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: Loob ng server
+    - rid: 7277200757463712468
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: Ilaw ng server, konektado
+    - rid: 7277200757463712469
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: Ilaw ng server, naghihintay
+    - rid: 7277200757463712470
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII graphics
+    - rid: 7277200757463712471
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga key
+    - rid: 7277200757463712472
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: Mag-click ng button para piliin ang key nito. Isang bagay lang ang ginagawa ng bawat key.
+    - rid: 7277200757463712473
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: Pindutin ang bagong key. Kinakansela ng Esc at inaalis ng Delete ang key.
+    - rid: 7277200757463712474
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Ginagamit na ang {key} at inalis ito sa pagkilos na: {action}.'
+    - rid: 7277200757463712475
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: Ibalik ang mga default na key
+    - rid: 7277200757463712476
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: Ibalik lahat? Pindutin ulit
+    - rid: 7277200757463712477
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: Space
+    - rid: 7277200757463712478
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: Piliin ang tile sa itaas
+    - rid: 7277200757463712479
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: Piliin ang tile sa ibaba
+    - rid: 7277200757463712480
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: Piliin ang tile sa kaliwa
+    - rid: 7277200757463712481
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: Piliin ang tile sa kanan
+    - rid: 7277200757463712482
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: Iikot pakanan
+    - rid: 7277200757463712483
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: Iikot pakaliwa
+    - rid: 7277200757463712484
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: I-lock at i-unlock
+    - rid: 7277200757463712485
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: I-pause
+    - rid: 7277200757463712486
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: Buksan ang menu
+    - rid: 7277200757699380095
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: Iba pang laro ng XUTI
+    - rid: 7277200757699380096
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Ginawa gamit ang Unity engine, na hindi open source.
+
+          Ang pangalan at logo ng XUTI.NET ay pag-aari ng mga may-ari nito.'

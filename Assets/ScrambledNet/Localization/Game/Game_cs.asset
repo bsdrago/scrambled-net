@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757409186535
   - rid: 7277200757409186536
   - rid: 7277200757409186537
+  - rid: 7277200757699380071
+  - rid: 7277200757699380072
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Otev\u0159\xEDt nab\xEDdku"
+    - rid: 7277200757699380071
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dal\u0161\xED hry od XUTI"
+    - rid: 7277200757699380072
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vytvo\u0159eno v enginu Unity, kter\xFD nen\xED open source.\nN\xE1zev a logo XUTI.NET pat\u0159\xED jejich vlastn\xEDk\u016Fm."

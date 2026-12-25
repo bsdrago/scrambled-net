@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200742937002338
   - rid: 7277200742937002339
   - rid: 7277200742937002340
+  - rid: 7277200757699380059
+  - rid: 7277200757699380060
   references:
     version: 2
     RefIds:
@@ -1037,3 +1039,19 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Open the menu
+    - rid: 7277200757699380059
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: More games by XUTI
+    - rid: 7277200757699380060
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Made with the Unity engine, which is not open source.
+
+          The XUTI.NET name and logo belong to their owners.'

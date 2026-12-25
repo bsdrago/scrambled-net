@@ -40,6 +40,20 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 607f8f78d6d2596429db138bb8d6a940, type: 2}
   - {fileID: 11400000, guid: 782a7f469f3ef1e488d8c465489acb27, type: 2}
   - {fileID: 11400000, guid: 2e1e9e7fc0603dc4bb55a547851ee2c8, type: 2}
+  - {fileID: 11400000, guid: ae99167ef93d5314dae4c9c9abde5c0a, type: 2}
+  - {fileID: 11400000, guid: df6277adf18fff04faac06e3041d251c, type: 2}
+  - {fileID: 11400000, guid: 5d331e36a009f5446aa7671768dc6fb8, type: 2}
+  - {fileID: 11400000, guid: f67c45d7b3882f94aa4a46597ddb0b0f, type: 2}
+  - {fileID: 11400000, guid: e76f85eae80f4434e998dbea28d38aef, type: 2}
+  - {fileID: 11400000, guid: b25a2fd742e25bf49ba7c93812c24cf4, type: 2}
+  - {fileID: 11400000, guid: 22844a14b9c5870459af1fa9a4dfaf93, type: 2}
+  - {fileID: 11400000, guid: 9c7c346dcf8e89143bb4c992d4dbf50d, type: 2}
+  - {fileID: 11400000, guid: 50d3af7e8c052db4896132f470ff420b, type: 2}
+  - {fileID: 11400000, guid: 7bc532db265e60c4a8ad6aa7f3b7e518, type: 2}
+  - {fileID: 11400000, guid: e25aff7a0f8ffa0499c2a76515ab737e, type: 2}
+  - {fileID: 11400000, guid: eb7e94b1fa682aa4493d8e0a1a73da74, type: 2}
+  - {fileID: 11400000, guid: eb50cc291ddca144fb2d4e1aa9ff7553, type: 2}
+  - {fileID: 11400000, guid: 97dc053b6298c0e459b05aa5de143719, type: 2}
   m_ProviderId: Unity.Localization.Providers.ReferencedAssetProvider
   m_Extensions: []
   references:

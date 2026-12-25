@@ -24,7 +24,7 @@ namespace ScrambledNet.View
         const float SaveDelayAfterMove = 0.5f;
 
         // Phones would stay at 30 frames per second. The other platforms follow the screen.
-        const int PhoneFrameRate = 60;
+        public const int PhoneFrameRate = 60;
 
         [SerializeField] BoardView boardView;
         [SerializeField] BoardInput boardInput;
@@ -177,7 +177,7 @@ namespace ScrambledNet.View
         void UpdateSizeLimit()
         {
             boardView.BarShare = statusBar.ScreenShare;
-            boardView.SideShare = PhoneLayout.SideShare;
+            boardView.SideShare = ScreenLayout.SideShare;
             screens.SetSizeLimit(boardView.GetLargestSize());
         }
 

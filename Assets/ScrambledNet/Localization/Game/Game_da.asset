@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757463450075
   - rid: 7277200757463450076
   - rid: 7277200757463450077
+  - rid: 7277200757699380093
+  - rid: 7277200757699380094
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\xC5bn menuen"
+    - rid: 7277200757699380093
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: Flere spil fra XUTI
+    - rid: 7277200757699380094
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lavet med Unity-motoren, som ikke er open source.\nNavnet og logoet XUTI.NET tilh\xF8rer deres ejere."

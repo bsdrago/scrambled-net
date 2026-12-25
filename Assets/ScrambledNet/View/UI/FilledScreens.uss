@@ -1,0 +1,416 @@
+/* The screens fill the window or the glass, and the buttons are about 8 mm high on a phone.
+   ScreenLayout adds the classes: "filled" always, and "filled-wide" when there is more width
+   than height. "phone" and "phone-lying" are only for the height of the status bar. */
+.phone .screen {
+    top: 84px;     /* The phone has a higher status bar. */
+}
+
+.filled .box {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    justify-content: center;
+}
+
+.filled .menu-box {
+    justify-content: space-between;
+}
+
+.filled .group {
+    flex-grow: 1;
+    justify-content: space-around;
+}
+
+.filled .title {
+    margin-bottom: 28px;
+    font-size: 48px;
+}
+
+.filled .text {
+    margin-bottom: 28px;
+    font-size: 30px;
+}
+
+.filled .caption {
+    font-size: 27px;
+}
+
+.filled .button {
+    min-height: 84px;
+    font-size: 30px;
+}
+
+.filled .main {
+    min-height: 96px;
+}
+
+/* A whole line for the most used button. */
+.filled #menu-continue {
+    flex-basis: 90%;     /* The margins need the rest. It grows to fill the line. */
+}
+
+.filled .row > .level {
+    flex-basis: 0;
+    padding: 0;
+    font-size: 22px;
+}
+
+.filled .option {
+    min-height: 64px;
+}
+
+.filled .option .unity-toggle__label {
+    font-size: 27px;
+}
+
+.filled .option .unity-toggle__input {
+    flex-basis: 48px;
+}
+
+.filled .option .unity-toggle__checkmark {
+    width: 48px;
+    height: 48px;
+}
+
+.filled .row > .choice {
+    min-width: 140px;
+    min-height: 72px;
+    font-size: 24px;
+}
+
+.filled .row > .step {
+    width: 110px;
+    min-height: 72px;
+}
+
+.filled .row > .language {
+    min-width: 340px;
+    font-size: 27px;
+}
+
+.filled .record-row {
+    padding: 14px 8px;
+}
+
+.filled .record-cell {
+    font-size: 26px;
+}
+
+.filled #records-table {
+    flex-grow: 1;
+}
+
+.filled .tile {
+    width: 76px;
+    height: 76px;
+}
+
+/* Upright, everything goes in one column. */
+.filled .about-box {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.filled #about-list {
+    flex-grow: 0;
+    flex-basis: auto;
+    margin-right: 0;
+}
+
+.filled .about-side {
+    width: 100%;
+}
+
+.filled .about-side-logo {
+    display: none;
+}
+
+.filled .about-top-logo {
+    display: flex;
+}
+
+.filled .logo {
+    height: 240px;
+    margin-bottom: 28px;
+}
+
+.filled .theme {
+    width: 48.8%;
+}
+
+.filled #languages-list .unity-scroll-view__content-container {
+    padding-right: 32px;
+}
+
+.filled .language-choice {
+    width: 48.8%;
+    min-height: 92px;
+}
+
+.filled .theme-strip > .tile {
+    width: 56px;
+    height: 56px;
+}
+
+.filled .theme-name {
+    font-size: 25px;
+}
+
+.filled .help-row {
+    padding: 8px 28px 8px 0;
+}
+
+.filled .help-text {
+    margin-left: 16px;
+    font-size: 29px;
+}
+
+/* The victory leaves the board in sight. */
+.filled .screen-clear {
+    justify-content: flex-end;
+}
+
+.filled .screen-clear > .box {
+    height: auto;
+}
+
+.filled .screen-clear .title,
+.filled .screen-clear .text {
+    margin-bottom: 14px;
+}
+
+/* A screen wider than tall has little height, so the two groups go side by side. */
+.filled-wide .menu-box {
+    flex-direction: row;
+}
+
+.filled-wide .menu-box > .group {
+    flex-basis: 0;
+    margin: 0 10px;
+}
+
+.phone-lying .screen {
+    top: 72px;
+}
+
+.filled-wide .title {
+    margin-bottom: 12px;
+    font-size: 38px;
+}
+
+.filled-wide .text {
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.filled-wide .button,
+.filled-wide .main {
+    min-height: 76px;
+}
+
+.filled-wide .row > .choice,
+.filled-wide .row > .step {
+    min-height: 64px;
+}
+
+/* The rows of the help go in two columns. */
+.filled-wide #help-list .unity-scroll-view__content-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.filled-wide .help-row {
+    width: 50%;
+}
+
+.filled-wide .help-strip {
+    display: none;
+}
+
+.filled-wide .help-text {
+    font-size: 22px;
+}
+
+.filled-wide .theme {
+    width: 32%;
+}
+
+.filled-wide .language-choice {
+    width: 32%;
+    min-height: 76px;
+}
+
+.filled-wide #theme-list {
+    min-height: 0;
+    flex-basis: 0;
+    flex-grow: 1;
+}
+
+.filled-wide .about-box {
+    flex-direction: row;
+    align-items: center;
+}
+
+.filled-wide #about-list {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin-right: 28px;
+}
+
+.filled-wide .about-side {
+    width: 42%;
+}
+
+.filled-wide .about-top-logo {
+    display: none;
+}
+
+.filled-wide .about-side-logo {
+    display: flex;
+}
+
+.filled-wide .logo {
+    height: 180px;
+    margin-bottom: 12px;
+}
+
+/* Upright, the colors go one below the other: the sample, the sliders and the parts. */
+.filled .colors-body {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.filled .colors-panel {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 12px;
+}
+
+.filled .colors-preview {
+    width: 432px;
+}
+
+.filled .colors-preview > .tile {
+    width: 84px;
+    height: 84px;
+}
+
+.filled .start-name {
+    font-size: 27px;
+}
+
+.filled .color-slider {
+    height: 64px;
+}
+
+.filled .color-slider > .unity-label {
+    min-width: 170px;
+    font-size: 27px;
+}
+
+.filled .color-slider .unity-base-slider__tracker {
+    top: 16px;
+    height: 32px;
+}
+
+.filled .color-slider .unity-base-slider__dragger {
+    top: 4px;
+    width: 30px;
+    height: 56px;
+}
+
+.filled .part {
+    min-height: 72px;
+}
+
+.filled .swatch {
+    width: 48px;
+    height: 48px;
+}
+
+.filled .part-name {
+    font-size: 25px;
+}
+
+.filled-wide .colors-body {
+    flex-direction: row;
+}
+
+.filled-wide .colors-panel {
+    width: 52%;
+    margin-right: 16px;
+}
+
+/* One line of cells, so that the sliders fit. */
+.filled-wide .colors-preview {
+    width: 512px;
+}
+
+.filled-wide .colors-preview > .tile {
+    width: 50px;
+    height: 50px;
+}
+
+.filled-wide .color-slider {
+    height: 50px;
+    margin: 2px 4px;
+}
+
+.filled-wide .part-name {
+    font-size: 22px;
+}
+
+.filled-wide .color-slider .unity-base-slider__tracker {
+    top: 11px;
+    height: 28px;
+}
+
+.filled-wide .color-slider .unity-base-slider__dragger {
+    top: 2px;
+    height: 46px;
+}
+
+/* The names of the keys stay near their buttons. */
+.filled #keys-list {
+    align-self: center;
+    width: 100%;
+    max-width: 900px;
+}
+
+.filled .key-action {
+    font-size: 24px;
+}
+
+.filled .key {
+    width: 154px;
+    min-height: 52px;
+    font-size: 21px;
+}
+
+.filled .keys-message {
+    height: 64px;
+    font-size: 23px;
+}
+
+/* Side by side, the two groups of the menu are narrower than the upright screen. */
+.filled-wide .menu-box .button {
+    min-height: 70px;
+    font-size: 28px;
+}
+
+.filled-wide .menu-box .row > .level {
+    font-size: 19px;
+}
+
+.filled-wide .menu-box .row > .choice {
+    min-height: 64px;
+    font-size: 24px;
+}
+
+.filled-wide .option .unity-toggle__label {
+    font-size: 25px;
+}
+
+.filled #about-list .text {
+    flex-shrink: 0;
+}

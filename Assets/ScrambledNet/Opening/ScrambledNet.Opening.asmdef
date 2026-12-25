@@ -1,0 +1,9 @@
+{
+    "name": "ScrambledNet.Opening",
+    "rootNamespace": "ScrambledNet.Opening",
+    "references": [
+        "ScrambledNet.View",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": false
+}

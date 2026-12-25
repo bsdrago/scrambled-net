@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757409186409
   - rid: 7277200757409186410
   - rid: 7277200757409186411
+  - rid: 7277200757699380067
+  - rid: 7277200757699380068
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Men\xFC megnyit\xE1sa"
+    - rid: 7277200757699380067
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tov\xE1bbi XUTI-j\xE1t\xE9kok"
+    - rid: 7277200757699380068
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "A Unity motorral k\xE9sz\xFClt, amely nem ny\xEDlt forr\xE1sk\xF3d\xFA.\nAz XUTI.NET n\xE9v \xE9s log\xF3 a tulajdonosaik\xE9."

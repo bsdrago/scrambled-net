@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757463449823
   - rid: 7277200757463449824
   - rid: 7277200757463449825
+  - rid: 7277200757699380087
+  - rid: 7277200757699380088
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Avaa valikko
+    - rid: 7277200757699380087
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lis\xE4\xE4 XUTI-pelej\xE4"
+    - rid: 7277200757699380088
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tehty Unity-pelimoottorilla, joka ei ole avointa l\xE4hdekoodia.\nXUTI.NET-nimi ja -logo kuuluvat omistajilleen."

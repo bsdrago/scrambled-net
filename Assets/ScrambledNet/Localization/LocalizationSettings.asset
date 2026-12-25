@@ -39,6 +39,20 @@ MonoBehaviour:
   - rid: 7277200757463450466
   - rid: 7277200757463450467
   - rid: 7277200757463450468
+  - rid: 7277200757463711843
+  - rid: 7277200757463711970
+  - rid: 7277200757463711971
+  - rid: 7277200757463711972
+  - rid: 7277200757463711973
+  - rid: 7277200757463711974
+  - rid: 7277200757463711975
+  - rid: 7277200757463711976
+  - rid: 7277200757463711977
+  - rid: 7277200757463711978
+  - rid: 7277200757463711979
+  - rid: 7277200757463711980
+  - rid: 7277200757463711981
+  - rid: 7277200757463711982
   m_ProjectLocaleCode: en
   m_ResourceDatabase:
     rid: 7277200742937002032
@@ -424,6 +438,12 @@ MonoBehaviour:
       type: {class: ReferencedAssetProvider, ns: Unity.Localization.Providers, asm: UnityEngine.LocalizationRuntimeModule}
       data:
         m_ByAddress:
+        - key: Game_af
+          value: {fileID: 11400000, guid: 97dc053b6298c0e459b05aa5de143719, type: 2}
+        - key: Game_bg
+          value: {fileID: 11400000, guid: e76f85eae80f4434e998dbea28d38aef, type: 2}
+        - key: Game_ca
+          value: {fileID: 11400000, guid: 22844a14b9c5870459af1fa9a4dfaf93, type: 2}
         - key: Game_cs
           value: {fileID: 11400000, guid: a00dcb2ac29d9354ebfdab02f4964cfb, type: 2}
         - key: Game_da
@@ -436,12 +456,20 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
         - key: Game_es
           value: {fileID: 11400000, guid: 8591c7577e61f754f8c475ed6824d1f3, type: 2}
+        - key: Game_et
+          value: {fileID: 11400000, guid: e25aff7a0f8ffa0499c2a76515ab737e, type: 2}
         - key: Game_fi
           value: {fileID: 11400000, guid: 2e1e9e7fc0603dc4bb55a547851ee2c8, type: 2}
+        - key: Game_fil
+          value: {fileID: 11400000, guid: eb50cc291ddca144fb2d4e1aa9ff7553, type: 2}
         - key: Game_fr
           value: {fileID: 11400000, guid: 981cc69ad296d964392c68b89fb130e4, type: 2}
+        - key: Game_gl
+          value: {fileID: 11400000, guid: 9c7c346dcf8e89143bb4c992d4dbf50d, type: 2}
         - key: Game_hi
           value: {fileID: 11400000, guid: fbe6dc2409bfbee4f84f3be0b53d7e12, type: 2}
+        - key: Game_hr
+          value: {fileID: 11400000, guid: df6277adf18fff04faac06e3041d251c, type: 2}
         - key: Game_hu
           value: {fileID: 11400000, guid: 901f5241eccc82a439c480cdac660bfd, type: 2}
         - key: Game_id
@@ -452,6 +480,14 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: 4ed874e05b0ab6e40bce7a8cee3bea66, type: 2}
         - key: Game_ko
           value: {fileID: 11400000, guid: 15c5ff52621769149b53b3a02f7005f2, type: 2}
+        - key: Game_lt
+          value: {fileID: 11400000, guid: 50d3af7e8c052db4896132f470ff420b, type: 2}
+        - key: Game_lv
+          value: {fileID: 11400000, guid: 7bc532db265e60c4a8ad6aa7f3b7e518, type: 2}
+        - key: Game_mk
+          value: {fileID: 11400000, guid: b25a2fd742e25bf49ba7c93812c24cf4, type: 2}
+        - key: Game_ms
+          value: {fileID: 11400000, guid: eb7e94b1fa682aa4493d8e0a1a73da74, type: 2}
         - key: Game_nb
           value: {fileID: 11400000, guid: effedab2551aa3244a4723ba865e30c6, type: 2}
         - key: Game_nl
@@ -464,6 +500,12 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: 99dae356df49d754894752cbd3416811, type: 2}
         - key: Game_ru
           value: {fileID: 11400000, guid: 722cf8b8757281749b2143e6c4105654, type: 2}
+        - key: Game_sk
+          value: {fileID: 11400000, guid: ae99167ef93d5314dae4c9c9abde5c0a, type: 2}
+        - key: Game_sl
+          value: {fileID: 11400000, guid: 5d331e36a009f5446aa7671768dc6fb8, type: 2}
+        - key: Game_sr
+          value: {fileID: 11400000, guid: f67c45d7b3882f94aa4a46597ddb0b0f, type: 2}
         - key: Game_sv
           value: {fileID: 11400000, guid: c9f6f0c852831a64a81ce882729e222a, type: 2}
         - key: Game_tr
@@ -476,6 +518,12 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: f0323b2b34c52b8439a32300b14bf8de, type: 2}
         - key: Game_zh-Hant
           value: {fileID: 11400000, guid: de953ac10cea4b84dbb322a321942f6d, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_af
+          value: {fileID: 11400000, guid: 97dc053b6298c0e459b05aa5de143719, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_bg
+          value: {fileID: 11400000, guid: e76f85eae80f4434e998dbea28d38aef, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_ca
+          value: {fileID: 11400000, guid: 22844a14b9c5870459af1fa9a4dfaf93, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_cs
           value: {fileID: 11400000, guid: a00dcb2ac29d9354ebfdab02f4964cfb, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_da
@@ -488,12 +536,20 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_es
           value: {fileID: 11400000, guid: 8591c7577e61f754f8c475ed6824d1f3, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_et
+          value: {fileID: 11400000, guid: e25aff7a0f8ffa0499c2a76515ab737e, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_fi
           value: {fileID: 11400000, guid: 2e1e9e7fc0603dc4bb55a547851ee2c8, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_fil
+          value: {fileID: 11400000, guid: eb50cc291ddca144fb2d4e1aa9ff7553, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_fr
           value: {fileID: 11400000, guid: 981cc69ad296d964392c68b89fb130e4, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_gl
+          value: {fileID: 11400000, guid: 9c7c346dcf8e89143bb4c992d4dbf50d, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_hi
           value: {fileID: 11400000, guid: fbe6dc2409bfbee4f84f3be0b53d7e12, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_hr
+          value: {fileID: 11400000, guid: df6277adf18fff04faac06e3041d251c, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_hu
           value: {fileID: 11400000, guid: 901f5241eccc82a439c480cdac660bfd, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_id
@@ -504,6 +560,14 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: 4ed874e05b0ab6e40bce7a8cee3bea66, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_ko
           value: {fileID: 11400000, guid: 15c5ff52621769149b53b3a02f7005f2, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_lt
+          value: {fileID: 11400000, guid: 50d3af7e8c052db4896132f470ff420b, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_lv
+          value: {fileID: 11400000, guid: 7bc532db265e60c4a8ad6aa7f3b7e518, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_mk
+          value: {fileID: 11400000, guid: b25a2fd742e25bf49ba7c93812c24cf4, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_ms
+          value: {fileID: 11400000, guid: eb7e94b1fa682aa4493d8e0a1a73da74, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_nb
           value: {fileID: 11400000, guid: effedab2551aa3244a4723ba865e30c6, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_nl
@@ -516,6 +580,12 @@ MonoBehaviour:
           value: {fileID: 11400000, guid: 99dae356df49d754894752cbd3416811, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_ru
           value: {fileID: 11400000, guid: 722cf8b8757281749b2143e6c4105654, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_sk
+          value: {fileID: 11400000, guid: ae99167ef93d5314dae4c9c9abde5c0a, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_sl
+          value: {fileID: 11400000, guid: 5d331e36a009f5446aa7671768dc6fb8, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_sr
+          value: {fileID: 11400000, guid: f67c45d7b3882f94aa4a46597ddb0b0f, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_sv
           value: {fileID: 11400000, guid: c9f6f0c852831a64a81ce882729e222a, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_tr
@@ -529,52 +599,80 @@ MonoBehaviour:
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_zh-Hant
           value: {fileID: 11400000, guid: de953ac10cea4b84dbb322a321942f6d, type: 2}
         m_OwnedAddresses:
+        - Game_af
+        - Game_bg
+        - Game_ca
         - Game_cs
         - Game_da
         - Game_de
         - Game_el
         - Game_en
         - Game_es
+        - Game_et
         - Game_fi
+        - Game_fil
         - Game_fr
+        - Game_gl
         - Game_hi
+        - Game_hr
         - Game_hu
         - Game_id
         - Game_it
         - Game_ja
         - Game_ko
+        - Game_lt
+        - Game_lv
+        - Game_mk
+        - Game_ms
         - Game_nb
         - Game_nl
         - Game_pl
         - Game_pt
         - Game_ro
         - Game_ru
+        - Game_sk
+        - Game_sl
+        - Game_sr
         - Game_sv
         - Game_tr
         - Game_uk
         - Game_vi
         - Game_zh-Hans
         - Game_zh-Hant
+        - d8ec139d5c2a7a74590d8e5bef92cd81_af
+        - d8ec139d5c2a7a74590d8e5bef92cd81_bg
+        - d8ec139d5c2a7a74590d8e5bef92cd81_ca
         - d8ec139d5c2a7a74590d8e5bef92cd81_cs
         - d8ec139d5c2a7a74590d8e5bef92cd81_da
         - d8ec139d5c2a7a74590d8e5bef92cd81_de
         - d8ec139d5c2a7a74590d8e5bef92cd81_el
         - d8ec139d5c2a7a74590d8e5bef92cd81_en
         - d8ec139d5c2a7a74590d8e5bef92cd81_es
+        - d8ec139d5c2a7a74590d8e5bef92cd81_et
         - d8ec139d5c2a7a74590d8e5bef92cd81_fi
+        - d8ec139d5c2a7a74590d8e5bef92cd81_fil
         - d8ec139d5c2a7a74590d8e5bef92cd81_fr
+        - d8ec139d5c2a7a74590d8e5bef92cd81_gl
         - d8ec139d5c2a7a74590d8e5bef92cd81_hi
+        - d8ec139d5c2a7a74590d8e5bef92cd81_hr
         - d8ec139d5c2a7a74590d8e5bef92cd81_hu
         - d8ec139d5c2a7a74590d8e5bef92cd81_id
         - d8ec139d5c2a7a74590d8e5bef92cd81_it
         - d8ec139d5c2a7a74590d8e5bef92cd81_ja
         - d8ec139d5c2a7a74590d8e5bef92cd81_ko
+        - d8ec139d5c2a7a74590d8e5bef92cd81_lt
+        - d8ec139d5c2a7a74590d8e5bef92cd81_lv
+        - d8ec139d5c2a7a74590d8e5bef92cd81_mk
+        - d8ec139d5c2a7a74590d8e5bef92cd81_ms
         - d8ec139d5c2a7a74590d8e5bef92cd81_nb
         - d8ec139d5c2a7a74590d8e5bef92cd81_nl
         - d8ec139d5c2a7a74590d8e5bef92cd81_pl
         - d8ec139d5c2a7a74590d8e5bef92cd81_pt
         - d8ec139d5c2a7a74590d8e5bef92cd81_ro
         - d8ec139d5c2a7a74590d8e5bef92cd81_ru
+        - d8ec139d5c2a7a74590d8e5bef92cd81_sk
+        - d8ec139d5c2a7a74590d8e5bef92cd81_sl
+        - d8ec139d5c2a7a74590d8e5bef92cd81_sr
         - d8ec139d5c2a7a74590d8e5bef92cd81_sv
         - d8ec139d5c2a7a74590d8e5bef92cd81_tr
         - d8ec139d5c2a7a74590d8e5bef92cd81_uk
@@ -747,5 +845,103 @@ MonoBehaviour:
       data:
         m_Code: fi
         m_LocaleName: Suomi
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711843
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: sk
+        m_LocaleName: "Sloven\u010Dina"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711970
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: hr
+        m_LocaleName: Hrvatski
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711971
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: sl
+        m_LocaleName: "Sloven\u0161\u010Dina"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711972
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: sr
+        m_LocaleName: "\u0421\u0440\u043F\u0441\u043A\u0438"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711973
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: bg
+        m_LocaleName: "\u0411\u044A\u043B\u0433\u0430\u0440\u0441\u043A\u0438"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711974
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: mk
+        m_LocaleName: "\u041C\u0430\u043A\u0435\u0434\u043E\u043D\u0441\u043A\u0438"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711975
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: ca
+        m_LocaleName: "Catal\xE0"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711976
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: gl
+        m_LocaleName: Galego
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711977
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: lt
+        m_LocaleName: "Lietuvi\u0173"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711978
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: lv
+        m_LocaleName: "Latvie\u0161u"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711979
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: et
+        m_LocaleName: Eesti
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711980
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: ms
+        m_LocaleName: Bahasa Melayu
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711981
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: fil
+        m_LocaleName: Filipino
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757463711982
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: af
+        m_LocaleName: Afrikaans
         m_FallbackCode: 
         m_Enabled: 1

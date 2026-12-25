@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757013348710
   - rid: 7277200757013348711
   - rid: 7277200757013348712
+  - rid: 7277200757699380103
+  - rid: 7277200757699380104
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\u6253\u5F00\u83DC\u5355"
+    - rid: 7277200757699380103
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "XUTI \u7684\u5176\u4ED6\u6E38\u620F"
+    - rid: 7277200757699380104
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u4F7F\u7528 Unity \u5F15\u64CE\u5236\u4F5C\uFF0C\u8BE5\u5F15\u64CE\u5E76\u975E\u5F00\u6E90\u8F6F\u4EF6\u3002\nXUTI.NET \u7684\u540D\u79F0\u548C\u6807\u5FD7\u5F52\u5176\u6240\u6709\u8005\u6240\u6709\u3002"

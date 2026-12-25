@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200742937002484
   - rid: 7277200742937002485
   - rid: 7277200742937002486
+  - rid: 7277200757699380069
+  - rid: 7277200757699380070
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Abrir el men\xFA"
+    - rid: 7277200757699380069
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: Otros juegos de XUTI
+    - rid: 7277200757699380070
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hecho con el motor Unity, que no es de c\xF3digo abierto.\nEl nombre y el logotipo XUTI.NET pertenecen a sus due\xF1os."

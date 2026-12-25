@@ -38,6 +38,8 @@ namespace ScrambledNet.View
         const string CurrentClass = "current";
         const string SourceCodeUrl = "https://github.com/bsdrago/scrambled-net";
         const string PublisherUrl = "https://www.xuti.net";
+        const string GamesUrl = "https://xuti.itch.io/";
+        const string PhoneGamesUrl = "https://play.google.com/store/apps/developer?id=XuTi+Game+Development";
 
         public event Action<SkillLevel> NewGameRequested;
         public event Action SolveRequested;
@@ -80,7 +82,7 @@ namespace ScrambledNet.View
         ScreenId afterThemes = ScreenId.Menu;
         ScreenId afterLanguages = ScreenId.Menu;
         bool isFirstTime;
-        Rect phoneArea;
+        Rect safeArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
         public ScreenId Current { get; private set; }
@@ -154,7 +156,7 @@ namespace ScrambledNet.View
                 return;
             uiVersion = version;
             root = newRoot;
-            phoneArea = Rect.zero;
+            safeArea = Rect.zero;
 
             SetUpTapToClose("welcome");
             SetUpTapToClose("paused");
@@ -165,6 +167,8 @@ namespace ScrambledNet.View
             OnClick("rules-ok", Close);
             OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
             OnClick("victory-continue", Close);
+            OnClick("about-games", () => Application.OpenURL(
+                Application.platform == RuntimePlatform.Android ? PhoneGamesUrl : GamesUrl));
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
             OnClick("about-publisher", () => Application.OpenURL(PublisherUrl));
             OnClick("records-back", () => Show(ScreenId.Menu));
@@ -239,7 +243,7 @@ namespace ScrambledNet.View
         void Update()
         {
             if (root?.panel != null)
-                RefreshPhoneLayout();
+                RefreshLayout();
 
             if (focusFrame >= 0 && Time.frameCount >= focusFrame)
                 FocusMainButton();
@@ -249,14 +253,14 @@ namespace ScrambledNet.View
                 RefreshDisplayButtons();
         }
 
-        // The usable area changes when the phone turns.
-        void RefreshPhoneLayout()
+        // The usable area changes when the phone turns or the window gets another shape.
+        void RefreshLayout()
         {
             Rect area = UnityEngine.Device.Screen.safeArea;
-            if (phoneArea == area || !(root.panel.visualTree.layout.width > 0f))
+            if (safeArea == area || !(root.panel.visualTree.layout.width > 0f))
                 return;
-            phoneArea = area;
-            PhoneLayout.Apply(root, PhoneLayout.IsPhone, area);
+            safeArea = area;
+            ScreenLayout.Apply(panel, root, ScreenLayout.IsPhone, area);
         }
 
         public void Close()

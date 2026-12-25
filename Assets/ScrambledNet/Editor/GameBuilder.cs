@@ -8,6 +8,8 @@
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
 using System;
+using System.IO;
+using System.Linq;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 
@@ -44,7 +46,9 @@ namespace ScrambledNet.Editor
         {
             var options = new BuildPlayerOptions
             {
-                scenes = EditorBuildSettingsScene.GetActiveSceneList(EditorBuildSettings.scenes),
+                // The opening scene may have been deleted: see README.md.
+                scenes = EditorBuildSettingsScene.GetActiveSceneList(EditorBuildSettings.scenes)
+                    .Where(File.Exists).ToArray(),
                 locationPathName = path,
                 target = target,
                 targetGroup = BuildPipeline.GetBuildTargetGroup(target)

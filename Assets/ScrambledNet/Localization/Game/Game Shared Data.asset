@@ -647,6 +647,16 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924410912354762752
+    m_Key: about.games
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924410912354762753
+    m_Key: about.notice
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

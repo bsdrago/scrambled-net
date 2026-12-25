@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757463450201
   - rid: 7277200757463450202
   - rid: 7277200757463450203
+  - rid: 7277200757699380099
+  - rid: 7277200757699380100
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Deschide meniul
+    - rid: 7277200757699380099
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: Alte jocuri XUTI
+    - rid: 7277200757699380100
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Creat cu motorul Unity, care nu este open source.\nNumele \u0219i logoul XUTI.NET apar\u021Bin proprietarilor lor."

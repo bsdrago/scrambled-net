@@ -143,6 +143,8 @@ MonoBehaviour:
   - rid: 7277200757463449697
   - rid: 7277200757463449698
   - rid: 7277200757463449699
+  - rid: 7277200757699380085
+  - rid: 7277200757699380086
   references:
     version: 2
     RefIds:
@@ -1028,3 +1030,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "M\u1EDF menu"
+    - rid: 7277200757699380085
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tr\xF2 ch\u01A1i kh\xE1c c\u1EE7a XUTI"
+    - rid: 7277200757699380086
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE0m b\u1EB1ng engine Unity, kh\xF4ng ph\u1EA3i m\xE3 ngu\u1ED3n m\u1EDF.\nT\xEAn v\xE0 logo XUTI.NET thu\u1ED9c v\u1EC1 ch\u1EE7 s\u1EDF h\u1EEFu c\u1EE7a ch\xFAng."

@@ -1,0 +1,1046 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_sk
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: sk
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463711983
+  - rid: 7277200757463711984
+  - rid: 7277200757463711985
+  - rid: 7277200757463711986
+  - rid: 7277200757463711987
+  - rid: 7277200757463711988
+  - rid: 7277200757463711989
+  - rid: 7277200757463711990
+  - rid: 7277200757463711991
+  - rid: 7277200757463711992
+  - rid: 7277200757463711993
+  - rid: 7277200757463711994
+  - rid: 7277200757463711995
+  - rid: 7277200757463711996
+  - rid: 7277200757463711997
+  - rid: 7277200757463711998
+  - rid: 7277200757463711999
+  - rid: 7277200757463712000
+  - rid: 7277200757463712001
+  - rid: 7277200757463712002
+  - rid: 7277200757463712003
+  - rid: 7277200757463712004
+  - rid: 7277200757463712005
+  - rid: 7277200757463712006
+  - rid: 7277200757463712007
+  - rid: 7277200757463712008
+  - rid: 7277200757463712009
+  - rid: 7277200757463712010
+  - rid: 7277200757463712011
+  - rid: 7277200757463712012
+  - rid: 7277200757463712013
+  - rid: 7277200757463712014
+  - rid: 7277200757463712015
+  - rid: 7277200757463712016
+  - rid: 7277200757463712017
+  - rid: 7277200757463712018
+  - rid: 7277200757463712019
+  - rid: 7277200757463712020
+  - rid: 7277200757463712021
+  - rid: 7277200757463712022
+  - rid: 7277200757463712023
+  - rid: 7277200757463712024
+  - rid: 7277200757463712025
+  - rid: 7277200757463712026
+  - rid: 7277200757463712027
+  - rid: 7277200757463712028
+  - rid: 7277200757463712029
+  - rid: 7277200757463712030
+  - rid: 7277200757463712031
+  - rid: 7277200757463712032
+  - rid: 7277200757463712033
+  - rid: 7277200757463712034
+  - rid: 7277200757463712035
+  - rid: 7277200757463712036
+  - rid: 7277200757463712037
+  - rid: 7277200757463712038
+  - rid: 7277200757463712039
+  - rid: 7277200757463712040
+  - rid: 7277200757463712041
+  - rid: 7277200757463712042
+  - rid: 7277200757463712043
+  - rid: 7277200757463712044
+  - rid: 7277200757463712045
+  - rid: 7277200757463712046
+  - rid: 7277200757463712047
+  - rid: 7277200757463712048
+  - rid: 7277200757463712049
+  - rid: 7277200757463712050
+  - rid: 7277200757463712051
+  - rid: 7277200757463712052
+  - rid: 7277200757463712053
+  - rid: 7277200757463712054
+  - rid: 7277200757463712055
+  - rid: 7277200757463712056
+  - rid: 7277200757463712057
+  - rid: 7277200757463712058
+  - rid: 7277200757463712059
+  - rid: 7277200757463712060
+  - rid: 7277200757463712061
+  - rid: 7277200757463712062
+  - rid: 7277200757463712063
+  - rid: 7277200757463712064
+  - rid: 7277200757463712065
+  - rid: 7277200757463712066
+  - rid: 7277200757463712067
+  - rid: 7277200757463712068
+  - rid: 7277200757463712069
+  - rid: 7277200757463712070
+  - rid: 7277200757463712071
+  - rid: 7277200757463712072
+  - rid: 7277200757463712073
+  - rid: 7277200757463712074
+  - rid: 7277200757463712075
+  - rid: 7277200757463712076
+  - rid: 7277200757463712077
+  - rid: 7277200757463712078
+  - rid: 7277200757463712079
+  - rid: 7277200757463712080
+  - rid: 7277200757463712081
+  - rid: 7277200757463712082
+  - rid: 7277200757463712083
+  - rid: 7277200757463712084
+  - rid: 7277200757463712085
+  - rid: 7277200757463712086
+  - rid: 7277200757463712087
+  - rid: 7277200757463712088
+  - rid: 7277200757463712089
+  - rid: 7277200757463712090
+  - rid: 7277200757463712091
+  - rid: 7277200757463712092
+  - rid: 7277200757463712093
+  - rid: 7277200757463712094
+  - rid: 7277200757463712095
+  - rid: 7277200757463712096
+  - rid: 7277200757463712097
+  - rid: 7277200757463712098
+  - rid: 7277200757463712099
+  - rid: 7277200757463712100
+  - rid: 7277200757463712101
+  - rid: 7277200757463712102
+  - rid: 7277200757463712103
+  - rid: 7277200757463712104
+  - rid: 7277200757463712105
+  - rid: 7277200757463712106
+  - rid: 7277200757463712107
+  - rid: 7277200757463712108
+  - rid: 7277200757699380131
+  - rid: 7277200757699380132
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463711983
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: "{clicks:plural:{} kliknutie|{} kliknutia|{} kliknut\xED}"
+    - rid: 7277200757463711984
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nov\xE1\u010Dik"
+    - rid: 7277200757463711985
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: "Norm\xE1lna"
+    - rid: 7277200757463711986
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Expert
+    - rid: 7277200757463711987
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Majster
+    - rid: 7277200757463711988
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0160ialenstvo"
+    - rid: 7277200757463711989
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Ponuka
+    - rid: 7277200757463711990
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pokra\u010Dova\u0165"
+    - rid: 7277200757463711991
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nov\xE1 hra"
+    - rid: 7277200757463711992
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDArove\u0148 (spust\xED nov\xFA hru)"
+    - rid: 7277200757463711993
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Jazyk
+    - rid: 7277200757463711994
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: "Animova\u0165 d\xE1ta v k\xE1bloch a po\u010D\xEDta\u010Doch"
+    - rid: 7277200757463711995
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hra\u0165 v okne"
+    - rid: 7277200757463711996
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hra\u0165 na cel\xFA obrazovku"
+    - rid: 7277200757463711997
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: O hre
+    - rid: 7277200757463711998
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ukon\u010Di\u0165"
+    - rid: 7277200757463711999
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ot\xE1\u010Dan\xEDm dielikov pripojte v\u0161etky termin\xE1ly k serveru.\n\n\u0164uknut\xEDm dielik oto\u010D\xEDte. Podr\u017Ean\xEDm ho zamknete, ke\u010F si mysl\xEDte, \u017Ee je spr\xE1vne."
+    - rid: 7277200757463712000
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0164uknut\xEDm za\u010Dnete"
+    - rid: 7277200757463712001
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hra je pozastaven\xE1"
+    - rid: 7277200757463712002
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0164uknut\xEDm budete pokra\u010Dova\u0165"
+    - rid: 7277200757463712003
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nov\xE9 pravidl\xE1"
+    - rid: 7277200757463712004
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Na \xFArovni Majster s\xFA okraje dosky prepojen\xE9: k\xE1ble z prav\xE9ho okraja pokra\u010Duj\xFA na \u013Eavom a z horn\xE9ho na dolnom.\n\nS\xFA tu aj dieliky so \u0161tyrmi k\xE1blami."
+    - rid: 7277200757463712005
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "Na \xFArovni \u0160ialenstvo s\xFA okraje dosky prepojen\xE9 rovnako ako na \xFArovni Majster. K\xE1ble dielikov s tromi alebo \u0161tyrmi spojmi navy\u0161e nevidno.\n\nVe\u013Ea \u0161\u0165astia!"
+    - rid: 7277200757463712006
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: "Za\u010Da\u0165"
+    - rid: 7277200757463712007
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: Vyhrali ste!
+    - rid: 7277200757463712008
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cel\xFA sie\u0165 ste prepojili za {time}. V\xFDsledok: {clicks:plural:{} kliknutie|{} kliknutia|{} kliknut\xED}."
+    - rid: 7277200757463712009
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: '{spares:plural:Zostal {} dielik|Zostali {} dieliky|Zostalo {} dielikov}!'
+    - rid: 7277200757463712010
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Za\u010Dnite nov\xFA hru alebo pokra\u010Dujte a experimentujte s touto doskou."
+    - rid: 7277200757463712011
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nVerzia pre Unity: Bruno Drago\n\nZalo\u017Een\xE9 na hre Scrambled Net pre Android\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nIn\u0161pirovan\xE9 hrou KNetWalk, autori: Andi Peredri, Thomas Nagy a Reinhold Kainhofer\n\nSlobodn\xFD softv\xE9r pod licenciou GNU GPL verzie 2. Bez z\xE1ruky."
+    - rid: 7277200757463712012
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zdrojov\xFD k\xF3d"
+    - rid: 7277200757463712013
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: Web XUTI
+    - rid: 7277200757463712014
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sp\xE4\u0165"
+    - rid: 7277200757463712015
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zamkn\xFA\u0165 ot\xE1\u010Danie obrazovky"
+    - rid: 7277200757463712016
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vlastn\xE1 ve\u013Ekos\u0165 (\u010Fal\u0161ia hra)"
+    - rid: 7277200757463712017
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: "St\u013Apce: {columns} (max. {max})"
+    - rid: 7277200757463712018
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Riadky: {rows} (max. {max})'
+    - rid: 7277200757463712019
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Zvuk
+    - rid: 7277200757463712020
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Vyp.
+    - rid: 7277200757463712021
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tich\xFD"
+    - rid: 7277200757463712022
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: "Norm\xE1lny"
+    - rid: 7277200757463712023
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekordy
+    - rid: 7277200757463712024
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zatia\u013E \u017Eiadne rekordy. Vyrie\u0161te dosku bez automatick\xE9ho rie\u0161enia a dostanete sa do zoznamu."
+    - rid: 7277200757463712025
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ve\u013Ekos\u0165"
+    - rid: 7277200757463712026
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Kliknutia
+    - rid: 7277200757463712027
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u010Cas"
+    - rid: 7277200757463712028
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekord pre {size}: {clicks:plural:{} kliknutie|{} kliknutia|{} kliknut\xED} a {time}"
+    - rid: 7277200757463712029
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nov\xE9 rekordy pre {size}: {clicks:plural:{} kliknutie|{} kliknutia|{} kliknut\xED} a {time}!"
+    - rid: 7277200757463712030
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nov\xFD rekord pre {size}: {clicks:plural:{} kliknutie|{} kliknutia|{} kliknut\xED}!"
+    - rid: 7277200757463712031
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nov\xFD rekord pre {size}: {time}!"
+    - rid: 7277200757463712032
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDArove\u0148"
+    - rid: 7277200757463712033
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vyrie\u0161i\u0165 (bez rekordu)"
+    - rid: 7277200757463712034
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zastavi\u0165 rie\u0161enie"
+    - rid: 7277200757463712035
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Stop
+    - rid: 7277200757463712036
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ako hra\u0165"
+    - rid: 7277200757463712037
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ot\xE1\u010Dajte dieliky, k\xFDm nebud\xFA v\u0161etky termin\xE1ly pripojen\xE9 k serveru."
+    - rid: 7277200757463712038
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kliknut\xEDm dielik oto\u010D\xEDte. Nieko\u013Eko oto\u010Den\xED toho ist\xE9ho dielika za sebou sa po\u010D\xEDta ako jedno kliknutie."
+    - rid: 7277200757463712039
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0164uknut\xEDm dielik oto\u010D\xEDte. Nieko\u013Eko oto\u010Den\xED toho ist\xE9ho dielika za sebou sa po\u010D\xEDta ako jedno kliknutie."
+    - rid: 7277200757463712040
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Prav\xFDm tla\u010Didlom alebo podr\u017Ean\xEDm \u013Eav\xE9ho zamknete dielik, ktor\xFD je u\u017E spr\xE1vne. Rovnako ho aj odomknete."
+    - rid: 7277200757463712041
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Podr\u017Ean\xEDm zamknete dielik, ktor\xFD je u\u017E spr\xE1vne. \u010Eal\u0161\xEDm podr\u017Ean\xEDm ho odomknete."
+    - rid: 7277200757463712042
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kl\xE1vesnica: {move} \u2013 v\xFDber dielika. Oto\u010Di\u0165 do\u013Eava: {back}. Oto\u010Di\u0165 doprava: {turn}. Zamkn\xFA\u0165: {lock}. Pauza: {pause}. Ponuka: {menu}. Zmena: Ponuka > Kl\xE1vesy."
+    - rid: 7277200757463712043
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Za\u010Dnite od okrajov: na \xFArovniach Nov\xE1\u010Dik a\u017E Expert \u017Eiadny k\xE1bel nevedie mimo dosky. A dva termin\xE1ly nikdy nie s\xFA prepojen\xE9 priamo."
+    - rid: 7277200757463712044
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Na \xFArovniach Majster a \u0160ialenstvo m\xF4\u017Ee k\xE1bel jedn\xFDm okrajom vyjs\u0165 a proti\u013Eahl\xFDm vojs\u0165. \u0160ialenstvo skr\xFDva aj dieliky s tromi a viac k\xE1blami."
+    - rid: 7277200757463712045
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hru m\xF4\u017Eete kedyko\u013Evek zavrie\u0165. Ke\u010F sa vr\xE1tite, bude pokra\u010Dova\u0165 od rovnak\xE9ho miesta."
+    - rid: 7277200757463712046
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ve\u013Ekos\u0165 dosky si zvol\xEDte v ponuke. Ka\u017Ed\xE1 \xFArove\u0148 a ve\u013Ekos\u0165 m\xE1 vlastn\xE9 rekordy."
+    - rid: 7277200757463712047
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vybra\u0165 mot\xEDv"
+    - rid: 7277200757463712048
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pou\u017Ei\u0165 tento mot\xEDv"
+    - rid: 7277200757463712049
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klasick\xFD"
+    - rid: 7277200757463712050
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Modern\xFD, klasick\xE9 farby"
+    - rid: 7277200757463712051
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zelen\xFD, tmav\xFD"
+    - rid: 7277200757463712052
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zelen\xFD, svetl\xFD"
+    - rid: 7277200757463712053
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oran\u017Eovo-modr\xFD"
+    - rid: 7277200757463712054
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vysok\xFD kontrast, tmav\xFD"
+    - rid: 7277200757463712055
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vysok\xFD kontrast, svetl\xFD"
+    - rid: 7277200757463712056
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jant\xE1rov\xFD monitor"
+    - rid: 7277200757463712057
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zelen\xFD fosfor"
+    - rid: 7277200757463712058
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: "Upravi\u0165 farby"
+    - rid: 7277200757463712059
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vlastn\xFD"
+    - rid: 7277200757463712060
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: "Upravi\u0165 farby"
+    - rid: 7277200757463712061
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xFDchodiskov\xFD mot\xEDv"
+    - rid: 7277200757463712062
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Farba
+    - rid: 7277200757463712063
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\xFDtos\u0165"
+    - rid: 7277200757463712064
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: Jas
+    - rid: 7277200757463712065
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obnovi\u0165 t\xFAto farbu"
+    - rid: 7277200757463712066
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obnovi\u0165 v\u0161etko"
+    - rid: 7277200757463712067
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obnovi\u0165 v\u0161etko? Stla\u010Dte znova"
+    - rid: 7277200757463712068
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Hotovo
+    - rid: 7277200757463712069
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Pozadie
+    - rid: 7277200757463712070
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: Dielik
+    - rid: 7277200757463712071
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u010Ciary medzi dielikmi"
+    - rid: 7277200757463712072
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zamknut\xFD dielik"
+    - rid: 7277200757463712073
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pr\xE1zdny dielik"
+    - rid: 7277200757463712074
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: "Z\xE1mok"
+    - rid: 7277200757463712075
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: "R\xE1m\u010Dek kl\xE1vesnice"
+    - rid: 7277200757463712076
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "Z\xE1blesk zamknut\xE9ho dielika"
+    - rid: 7277200757463712077
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE1bel so sign\xE1lom"
+    - rid: 7277200757463712078
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE1bel bez sign\xE1lu"
+    - rid: 7277200757463712079
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\xE1ta"
+    - rid: 7277200757463712080
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obrys d\xE1t"
+    - rid: 7277200757463712081
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: Iskry
+    - rid: 7277200757463712082
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Diara po\u010D\xEDta\u010Da"
+    - rid: 7277200757463712083
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pripojen\xFD po\u010D\xEDta\u010D"
+    - rid: 7277200757463712084
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: "Odpojen\xFD po\u010D\xEDta\u010D"
+    - rid: 7277200757463712085
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zapnut\xE1 obrazovka"
+    - rid: 7277200757463712086
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vypnut\xE1 obrazovka"
+    - rid: 7277200757463712087
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: Pruhy na obrazovke
+    - rid: 7277200757463712088
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Server
+    - rid: 7277200757463712089
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vn\xFAtro servera"
+    - rid: 7277200757463712090
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kontrolka servera, pripojen\xE9"
+    - rid: 7277200757463712091
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kontrolka servera, \u010Dakanie"
+    - rid: 7277200757463712092
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: Grafika ASCII
+    - rid: 7277200757463712093
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kl\xE1vesy"
+    - rid: 7277200757463712094
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kliknut\xEDm na tla\u010Didlo vyberiete jeho kl\xE1ves. Ka\u017Ed\xFD kl\xE1ves rob\xED len jednu vec."
+    - rid: 7277200757463712095
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Stla\u010Dte nov\xFD kl\xE1ves. Esc ru\u0161\xED, Delete kl\xE1ves odoberie."
+    - rid: 7277200757463712096
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kl\xE1ves {key} sa u\u017E pou\u017E\xEDval a bol odobrat\xFD z akcie: {action}."
+    - rid: 7277200757463712097
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obnovi\u0165 predvolen\xE9 kl\xE1vesy"
+    - rid: 7277200757463712098
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obnovi\u0165 v\u0161etko? Stla\u010Dte znova"
+    - rid: 7277200757463712099
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: "Medzern\xEDk"
+    - rid: 7277200757463712100
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vybra\u0165 dielik hore"
+    - rid: 7277200757463712101
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vybra\u0165 dielik dole"
+    - rid: 7277200757463712102
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vybra\u0165 dielik v\u013Eavo"
+    - rid: 7277200757463712103
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vybra\u0165 dielik vpravo"
+    - rid: 7277200757463712104
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oto\u010Di\u0165 doprava"
+    - rid: 7277200757463712105
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oto\u010Di\u0165 do\u013Eava"
+    - rid: 7277200757463712106
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zamkn\xFA\u0165 a odomkn\xFA\u0165"
+    - rid: 7277200757463712107
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Pauza
+    - rid: 7277200757463712108
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: "Otvori\u0165 ponuku"
+    - rid: 7277200757699380131
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762752
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u010Eal\u0161ie hry od XUTI"
+    - rid: 7277200757699380132
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924410912354762753
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vytvoren\xE9 v engine Unity, ktor\xFD nie je open source.\nN\xE1zov a logo XUTI.NET patria ich vlastn\xEDkom."

@@ -6,7 +6,7 @@
 
 A Unity port of the puzzle game **Scrambled Net**, targeting Android, Windows, Linux and WebGL. The player rotates the tiles of a scrambled network until every terminal is connected to the server.
 
-Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, in 26 languages, with sounds, ten visual themes, and keys and a board size of your choice. The game in progress, the settings and the records of each level and board size are saved. The automatic solver can finish a board for you, and a *How to play* screen explains the rules. On phones the menus fill the screen and stay clear of the front camera. The Windows, web and Android versions have been tested; the Linux version is built but nobody has tried it on Linux yet.
+Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, in 40 languages, with sounds, ten visual themes, and keys and a board size of your choice. The game in progress, the settings and the records of each level and board size are saved. The automatic solver can finish a board for you, and a *How to play* screen explains the rules. The menus fill the screen or window and, on phones, stay clear of the front camera. The Windows, web and Android versions have been tested; the Linux version is built but nobody has tried it on Linux yet.
 
 What is different from the original game: [CHANGES.md](CHANGES.md#english).
 
@@ -23,7 +23,11 @@ Unity port, in C#: © 2026 Bruno Drago. Work started on 24 December 2026.
 
 The cable, computer and server images are rendered at a higher resolution from the original SVG files, kept in `ArtSource/svg`. The tile backgrounds and the pulses were redrawn in the same style by `ArtSource/make_art.py`. The modern themes and the logo are new drawings, made by `ArtSource/make_modern_art.py` and `ArtSource/make_ascii_art.py`. The scene `Assets/ScrambledNet/Showcase/Showcase.unity` shows all the themes side by side, without Play. The sounds are the original files. The Liberation Sans and Noto Sans fonts have their own license, the SIL Open Font License, kept beside them. The Noto Sans ones only hold the characters that the game uses, and are made by `ArtSource/make_fonts.py`.
 
-Languages: English, Portuguese, Spanish, French, Italian, German, Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Czech, Hungarian, Romanian, Greek, Russian, Ukrainian, Turkish, Indonesian, Vietnamese, Hindi, Japanese, Korean, and Simplified and Traditional Chinese. Only the Portuguese texts were reviewed by a native speaker, so corrections are welcome: the texts are in `Assets/ScrambledNet/Localization`.
+Languages: English, Portuguese, Spanish, French, Italian, German, Dutch, Swedish, Danish, Norwegian, Finnish, Estonian, Latvian, Lithuanian, Polish, Czech, Slovak, Slovenian, Croatian, Serbian, Macedonian, Bulgarian, Hungarian, Romanian, Greek, Russian, Ukrainian, Turkish, Catalan, Galician, Afrikaans, Indonesian, Malay, Filipino, Vietnamese, Hindi, Japanese, Korean, and Simplified and Traditional Chinese. Only the Portuguese texts were reviewed by a native speaker, so corrections are welcome: the texts are in `Assets/ScrambledNet/Localization`.
+
+The game is made with the Unity engine, which is not open source.
+
+**The XUTI.NET name and logo belong to their owners and are not covered by the license of this project.** If you build your own version of the game, please delete the opening scene, which shows the logo: remove the folder `Assets/ScrambledNet/Opening` and the script `ArtSource/make_opening_art.py`. Nothing else depends on them, and the game then starts at the board.
 
 This port is unofficial and is not affiliated with the original authors.
 
@@ -43,7 +47,7 @@ Unity `7000.0.0b2`, with the Android, Linux and Web modules to build for those p
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows, Linux e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
 
-Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, em 26 idiomas, com sons, dez temas visuais, e as teclas e o tamanho de tabuleiro que você escolher. A partida, as opções e os recordes de cada nível e tamanho ficam salvos. O resolvedor automático termina um tabuleiro para você, e a tela *Como jogar* explica as regras. No celular, os menus ocupam a tela toda e ficam longe da câmera frontal. As versões Windows, web e Android foram testadas; a versão Linux é gerada, mas ainda não foi experimentada em um Linux.
+Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, em 40 idiomas, com sons, dez temas visuais, e as teclas e o tamanho de tabuleiro que você escolher. A partida, as opções e os recordes de cada nível e tamanho ficam salvos. O resolvedor automático termina um tabuleiro para você, e a tela *Como jogar* explica as regras. Os menus ocupam a tela ou a janela toda e, no celular, ficam longe da câmera frontal. As versões Windows, web e Android foram testadas; a versão Linux é gerada, mas ainda não foi experimentada em um Linux.
 
 O que mudou em relação ao jogo original: [CHANGES.md](CHANGES.md#português).
 
@@ -60,7 +64,11 @@ Port para Unity, em C#: © 2026 Bruno Drago. Trabalho iniciado em 24/12/2026.
 
 As imagens dos cabos, computadores e servidor são geradas em resolução maior a partir dos SVGs originais, guardados em `ArtSource/svg`. Os fundos das peças e os pulsos foram redesenhados no mesmo estilo por `ArtSource/make_art.py`. Os temas modernos e o logotipo são desenhos novos, feitos por `ArtSource/make_modern_art.py` e `ArtSource/make_ascii_art.py`. A cena `Assets/ScrambledNet/Showcase/Showcase.unity` mostra todos os temas lado a lado, sem Play. Os sons são os arquivos originais. As fontes Liberation Sans e Noto Sans têm licença própria, a SIL Open Font License, guardada ao lado delas. As Noto Sans só têm os caracteres que o jogo usa e são feitas por `ArtSource/make_fonts.py`.
 
-Idiomas: inglês, português, espanhol, francês, italiano, alemão, holandês, sueco, dinamarquês, norueguês, finlandês, polonês, tcheco, húngaro, romeno, grego, russo, ucraniano, turco, indonésio, vietnamita, hindi, japonês, coreano e chinês simplificado e tradicional. Só os textos em português foram revisados por um falante nativo, então correções são bem-vindas: os textos ficam em `Assets/ScrambledNet/Localization`.
+Idiomas: inglês, português, espanhol, francês, italiano, alemão, holandês, sueco, dinamarquês, norueguês, finlandês, estoniano, letão, lituano, polonês, tcheco, eslovaco, esloveno, croata, sérvio, macedônio, búlgaro, húngaro, romeno, grego, russo, ucraniano, turco, catalão, galego, africâner, indonésio, malaio, filipino, vietnamita, hindi, japonês, coreano e chinês simplificado e tradicional. Só os textos em português foram revisados por um falante nativo, então correções são bem-vindas: os textos ficam em `Assets/ScrambledNet/Localization`.
+
+O jogo é feito com o motor Unity, que não é de código aberto.
+
+**O nome e o logotipo XUTI.NET são propriedade de seus donos e não são cobertos pela licença deste projeto.** Se você gerar a sua própria versão do jogo, por favor apague a cena de abertura, que mostra o logotipo: remova a pasta `Assets/ScrambledNet/Opening` e o script `ArtSource/make_opening_art.py`. Nada mais depende deles, e o jogo passa a começar no tabuleiro.
 
 Este port não é oficial e não tem ligação com os autores originais.
 
