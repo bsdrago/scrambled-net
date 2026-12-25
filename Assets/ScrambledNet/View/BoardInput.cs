@@ -1,0 +1,163 @@
+// Scrambled Net - Unity port
+// Copyright (C) 2007-2010 Ian Cameron Smith
+// Copyright (C) 2014 Michael Mueller
+// Copyright (C) 2026 Bruno Drago
+//
+// Ported to C# and modified in 2026-12 from BoardView.java:
+// https://github.com/SilentServices/Scrambled-Net
+//
+// This program is free software; you can redistribute it and/or modify
+// it under the terms of the GNU General Public License version 2
+// as published by the Free Software Foundation (see LICENSE).
+//
+// This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
+
+using System;
+using ScrambledNet.Core;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace ScrambledNet.View
+{
+    /// <summary>
+    /// Translates the finger, the mouse and the keyboard into the same two requests:
+    /// turn a cell or lock it. It does not know the rules.
+    /// </summary>
+    public sealed class BoardInput : MonoBehaviour
+    {
+        const float LongPressTime = 0.65f;
+
+        [SerializeField] BoardView boardView;
+        [SerializeField] InputActionAsset actions;
+
+        public event Action<Cell, int> TurnRequested;
+        public event Action<Cell> LockRequested;
+
+        InputActionMap keys;
+        InputAction focusUp;
+        InputAction focusDown;
+        InputAction focusLeft;
+        InputAction focusRight;
+        InputAction turnClockwise;
+        InputAction turnCounterclockwise;
+        InputAction toggleLock;
+
+        Board board;
+        Cell pressedCell;
+        Cell focusedCell;
+        float pressedTime;
+
+        void Awake()
+        {
+            // The keys are in the asset, and not here, so they can be changed without code.
+            keys = actions.FindActionMap("Board", true);
+            focusUp = keys.FindAction("FocusUp", true);
+            focusDown = keys.FindAction("FocusDown", true);
+            focusLeft = keys.FindAction("FocusLeft", true);
+            focusRight = keys.FindAction("FocusRight", true);
+            turnClockwise = keys.FindAction("TurnClockwise", true);
+            turnCounterclockwise = keys.FindAction("TurnCounterclockwise", true);
+            toggleLock = keys.FindAction("ToggleLock", true);
+        }
+
+        void OnEnable()
+        {
+            keys.Enable();
+        }
+
+        void OnDisable()
+        {
+            keys.Disable();
+        }
+
+        void Update()
+        {
+            if (board != boardView.Board)
+                ForgetOldBoard();
+            if (board == null)
+                return;
+
+            // Pointer is the mouse on a computer and the finger on a phone.
+            if (Pointer.current != null)
+                ReadPointer(Pointer.current);
+            ReadKeys();
+        }
+
+        void ForgetOldBoard()
+        {
+            board = boardView.Board;
+            pressedCell = null;
+            focusedCell = null;
+            boardView.ShowFocus(null);
+        }
+
+        void ReadPointer(Pointer pointer)
+        {
+            if (pointer.press.wasPressedThisFrame
+                && boardView.TryGetCell(pointer.position.ReadValue(), out Cell cell))
+            {
+                pressedCell = cell;
+                pressedTime = 0f;
+
+                // The frame is only for the keyboard, but it continues from the last touch.
+                focusedCell = cell;
+                boardView.ShowFocus(null);
+            }
+
+            if (pressedCell == null)
+                return;
+
+            pressedTime += Time.unscaledDeltaTime;
+            if (pointer.press.wasReleasedThisFrame)
+            {
+                TurnRequested?.Invoke(pressedCell, 1);
+                pressedCell = null;
+            }
+            else if (!pointer.press.isPressed)
+            {
+                pressedCell = null;     // The release was lost, as when the window loses the focus.
+            }
+            else if (pressedTime >= LongPressTime)
+            {
+                LockRequested?.Invoke(pressedCell);
+                pressedCell = null;     // Lifting the finger no longer counts as a tap.
+            }
+        }
+
+        void ReadKeys()
+        {
+            if (focusUp.WasPressedThisFrame())
+                MoveFocus(0, -1);
+            else if (focusDown.WasPressedThisFrame())
+                MoveFocus(0, 1);
+            else if (focusLeft.WasPressedThisFrame())
+                MoveFocus(-1, 0);
+            else if (focusRight.WasPressedThisFrame())
+                MoveFocus(1, 0);
+            else if (turnClockwise.WasPressedThisFrame())
+                TurnRequested?.Invoke(ShowFocusedCell(), 1);
+            else if (turnCounterclockwise.WasPressedThisFrame())
+                TurnRequested?.Invoke(ShowFocusedCell(), -1);
+            else if (toggleLock.WasPressedThisFrame())
+                LockRequested?.Invoke(ShowFocusedCell());
+        }
+
+        // Leaving by one side enters by the other, at every level.
+        void MoveFocus(int dx, int dy)
+        {
+            Cell from = ShowFocusedCell();
+            focusedCell = board[
+                (from.X + dx + board.Width) % board.Width,
+                (from.Y + dy + board.Height) % board.Height];
+            ShowFocusedCell();
+        }
+
+        // The keyboard starts at the server.
+        Cell ShowFocusedCell()
+        {
+            focusedCell ??= board.Server;
+            boardView.ShowFocus(focusedCell);
+            return focusedCell;
+        }
+    }
+}

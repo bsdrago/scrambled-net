@@ -140,11 +140,21 @@ def make_glow():
     return Image.fromarray(np.dstack([color, alpha]).astype(np.uint8), "RGBA")
 
 
+def make_frame():
+    """The red frame that shows the cell chosen with the keyboard."""
+    y, x = np.mgrid[0:SIZE, 0:SIZE]
+    border = np.minimum(np.minimum(x, y), SIZE - 1 - np.maximum(x, y)) < 20
+    alpha = np.where(border, 190, 0)
+    red = np.ones((SIZE, SIZE, 3)) * (230, 30, 30)
+    return Image.fromarray(np.dstack([red, alpha]).astype(np.uint8), "RGBA")
+
+
 def main():
     render_svgs(sys.argv[1])
     save(make_paper((214, 216, 241), 26), "Tiles", "tile")
     save(make_paper((186, 192, 232), 34), "Tiles", "tile_locked")
     save(make_metal((158, 158, 158)), "Tiles", "tile_empty")
+    save(make_frame(), "Tiles", "focus")
     save(make_ball((74, 216, 81), (74, 216, 81), 20), "Pulses", "pulse")
     save(make_ball((150, 150, 150), (56, 56, 56), 20), "Pulses", "pulse_grey")
     save(make_glow(), "Pulses", "glow")

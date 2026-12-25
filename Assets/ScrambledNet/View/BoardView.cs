@@ -26,9 +26,12 @@ namespace ScrambledNet.View
         [SerializeField] CellView cellPrefab;
         [SerializeField] TileSprites tiles;
         [SerializeField] Camera boardCamera;
+        [SerializeField] SpriteRenderer focusFrame;
 
         readonly List<CellView> views = new List<CellView>();
         Board board;
+
+        public Board Board => board;
 
         public void Build(Board newBoard)
         {
@@ -53,6 +56,14 @@ namespace ScrambledNet.View
             int index = 0;
             foreach (Cell cell in board.Cells)
                 views[index++].Render(cell, tiles, isSolved);
+        }
+
+        // Puts the red frame of the keyboard around a cell. Null hides it.
+        public void ShowFocus(Cell cell)
+        {
+            focusFrame.enabled = cell != null;
+            if (cell != null)
+                focusFrame.transform.localPosition = GridToWorld(cell.X, cell.Y);
         }
 
         // Converts a point of the screen into the cell under it.

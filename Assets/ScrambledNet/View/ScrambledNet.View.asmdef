@@ -2,7 +2,8 @@
     "name": "ScrambledNet.View",
     "rootNamespace": "ScrambledNet.View",
     "references": [
-        "ScrambledNet.Core"
+        "ScrambledNet.Core",
+        "Unity.InputSystem"
     ],
     "autoReferenced": false
 }

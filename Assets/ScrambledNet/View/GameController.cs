@@ -16,6 +16,7 @@ namespace ScrambledNet.View
     public sealed class GameController : MonoBehaviour
     {
         [SerializeField] BoardView boardView;
+        [SerializeField] BoardInput boardInput;
 
         [Header("For testing, until the menu exists")]
         [SerializeField] SkillLevel level = SkillLevel.Novice;
@@ -23,6 +24,18 @@ namespace ScrambledNet.View
         [SerializeField] int seed;
 
         readonly GameSession session = new GameSession();
+
+        void OnEnable()
+        {
+            boardInput.TurnRequested += OnTurnRequested;
+            boardInput.LockRequested += OnLockRequested;
+        }
+
+        void OnDisable()
+        {
+            boardInput.TurnRequested -= OnTurnRequested;
+            boardInput.LockRequested -= OnLockRequested;
+        }
 
         void Start()
         {
@@ -41,6 +54,16 @@ namespace ScrambledNet.View
         {
             session.Tick(Time.deltaTime);
             boardView.Render(session.IsSolved);
+        }
+
+        void OnTurnRequested(Cell cell, int quarterTurn)
+        {
+            session.TurnCell(cell, quarterTurn);
+        }
+
+        void OnLockRequested(Cell cell)
+        {
+            session.ToggleLock(cell);
         }
     }
 }
