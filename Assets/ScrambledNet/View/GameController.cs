@@ -41,6 +41,8 @@ namespace ScrambledNet.View
         InputActionMap keys;
         InputAction pauseKey;
         InputAction menuKey;
+        HighScores highScores;
+        NewRecord newRecord;
         Cell lastTurnedCell;
         bool isStartPending;
         bool isVictoryPending;
@@ -52,6 +54,8 @@ namespace ScrambledNet.View
             keys = actions.FindActionMap("Game", true);
             pauseKey = keys.FindAction("Pause", true);
             menuKey = keys.FindAction("Menu", true);
+            highScores = SaveStore.ReadHighScores();
+            screens.HighScores = highScores;
         }
 
         void OnEnable()
@@ -169,7 +173,8 @@ namespace ScrambledNet.View
         // The Menu button and Esc open the menu, or leave the screen that is open.
         void ToggleMenu()
         {
-            if (!screens.IsOpen || screens.Current == ScreenId.About)
+            if (!screens.IsOpen || screens.Current == ScreenId.About
+                || screens.Current == ScreenId.Records)
                 screens.Show(ScreenId.Menu);
             else
                 screens.Close();
@@ -194,7 +199,7 @@ namespace ScrambledNet.View
             if (victoryTimer <= 0f)
             {
                 isVictoryPending = false;
-                screens.ShowVictory(session);
+                screens.ShowVictory(session, newRecord);
             }
         }
 
@@ -312,6 +317,13 @@ namespace ScrambledNet.View
                 sounds.Play(sounds.connect);
         }
 
+        void SaveRecord()
+        {
+            newRecord = highScores.Add(session);
+            if (newRecord != NewRecord.None)
+                SaveStore.WriteHighScores(highScores);
+        }
+
         // Shows the cell that completed the network. It may have been the scramble itself.
         void OnSolved()
         {
@@ -320,6 +332,7 @@ namespace ScrambledNet.View
 
             sounds.Play(sounds.win);
             SaveGame();
+            SaveRecord();
             isVictoryPending = !session.SolverUsed;
             victoryTimer = VictoryDelay;
         }

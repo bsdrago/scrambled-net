@@ -217,6 +217,56 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924328891242676224
+    m_Key: menu.records
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676225
+    m_Key: records.empty
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676226
+    m_Key: records.size
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676227
+    m_Key: records.clicks
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676228
+    m_Key: records.time
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676229
+    m_Key: win.best
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676230
+    m_Key: win.record.both
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676231
+    m_Key: win.record.clicks
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924328891242676232
+    m_Key: win.record.time
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924329002291068928
+    m_Key: records.level
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

@@ -57,6 +57,16 @@ MonoBehaviour:
   - rid: 7277200742937002139
   - rid: 7277200742937002140
   - rid: 7277200742937002141
+  - rid: 7277200742937002159
+  - rid: 7277200742937002160
+  - rid: 7277200742937002161
+  - rid: 7277200742937002162
+  - rid: 7277200742937002163
+  - rid: 7277200742937002164
+  - rid: 7277200742937002165
+  - rid: 7277200742937002166
+  - rid: 7277200742937002167
+  - rid: 7277200742937002169
   references:
     version: 2
     RefIds:
@@ -340,3 +350,73 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Normal
+    - rid: 7277200742937002159
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Recordes
+    - rid: 7277200742937002160
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ainda n\xE3o h\xE1 recordes. Resolva um tabuleiro sem o resolvedor autom\xE1tico para entrar na lista."
+    - rid: 7277200742937002161
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Tamanho
+    - rid: 7277200742937002162
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Cliques
+    - rid: 7277200742937002163
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Tempo
+    - rid: 7277200742937002164
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Recorde em {size}: {clicks:plural:{} clique|{} cliques} e {time}'
+    - rid: 7277200742937002165
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Novos recordes em {size}: {clicks:plural:{} clique|{} cliques} e {time}!'
+    - rid: 7277200742937002166
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Novo recorde em {size}: {clicks:plural:{} clique|{} cliques}!'
+    - rid: 7277200742937002167
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Novo recorde em {size}: {time}!'
+    - rid: 7277200742937002169
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xEDvel"

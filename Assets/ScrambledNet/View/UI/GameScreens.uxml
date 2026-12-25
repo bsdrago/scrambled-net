@@ -131,6 +131,11 @@
                         <loc:LocalizedString property="text" table="Game" entry="menu.fullscreen" />
                     </Bindings>
                 </ui:Button>
+                <ui:Button name="menu-records" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.records" />
+                    </Bindings>
+                </ui:Button>
                 <ui:Button name="menu-about" class="button">
                     <Bindings>
                         <loc:LocalizedString property="text" table="Game" entry="menu.about" />
@@ -194,6 +199,7 @@
             </ui:Label>
             <ui:Label name="victory-text" class="text" />
             <ui:Label name="victory-spares" class="text" />
+            <ui:Label name="victory-record" class="text" />
             <ui:Label class="text">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="win.finish" />
@@ -211,6 +217,51 @@
                     </Bindings>
                 </ui:Button>
             </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="records" class="screen hidden">
+        <ui:VisualElement class="box records-box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.records" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="records-empty" class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="records.empty" />
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement name="records-table">
+                <ui:VisualElement class="record-row record-header">
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.level" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.size" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.clicks" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.time" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:ScrollView name="records-list" horizontal-scroller-visibility="Hidden" />
+            </ui:VisualElement>
+            <ui:Button name="records-back" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                </Bindings>
+            </ui:Button>
         </ui:VisualElement>
     </ui:VisualElement>
 

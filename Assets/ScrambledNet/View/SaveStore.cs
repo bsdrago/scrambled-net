@@ -20,12 +20,13 @@ using UnityEngine;
 namespace ScrambledNet.View
 {
     /// <summary>
-    /// Keeps the game in progress and the settings between two openings, as JSON in PlayerPrefs.
+    /// Keeps the game in progress, the settings and the records between two openings, as JSON in PlayerPrefs.
     /// </summary>
     public static class SaveStore
     {
         const string GameKey = "saved-game";
         const string SettingsKey = "settings";
+        const string HighScoresKey = "high-scores";
 
         public static void WriteGame(SavedGame game) => Write(GameKey, game);
 
@@ -47,6 +48,15 @@ namespace ScrambledNet.View
             Settings settings = Read<Settings>(SettingsKey) ?? new Settings();
             settings.Repair();
             return settings;
+        }
+
+        public static void WriteHighScores(HighScores highScores) => Write(HighScoresKey, highScores);
+
+        public static HighScores ReadHighScores()
+        {
+            HighScores highScores = Read<HighScores>(HighScoresKey) ?? new HighScores();
+            highScores.Repair();
+            return highScores;
         }
 
         static void Write(string key, object data)

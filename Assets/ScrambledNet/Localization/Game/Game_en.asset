@@ -57,6 +57,16 @@ MonoBehaviour:
   - rid: 7277200742937002135
   - rid: 7277200742937002136
   - rid: 7277200742937002137
+  - rid: 7277200742937002150
+  - rid: 7277200742937002151
+  - rid: 7277200742937002152
+  - rid: 7277200742937002153
+  - rid: 7277200742937002154
+  - rid: 7277200742937002155
+  - rid: 7277200742937002156
+  - rid: 7277200742937002157
+  - rid: 7277200742937002158
+  - rid: 7277200742937002168
   references:
     version: 2
     RefIds:
@@ -349,3 +359,73 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Full
+    - rid: 7277200742937002150
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Records
+    - rid: 7277200742937002151
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: No records yet. Solve a board without the automatic solver to enter the list.
+    - rid: 7277200742937002152
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Size
+    - rid: 7277200742937002153
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Clicks
+    - rid: 7277200742937002154
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Time
+    - rid: 7277200742937002155
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Record for {size}: {clicks:plural:{} click|{} clicks} and {time}'
+    - rid: 7277200742937002156
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: 'New records for {size}: {clicks:plural:{} click|{} clicks} and {time}!'
+    - rid: 7277200742937002157
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: 'New record for {size}: {clicks:plural:{} click|{} clicks}!'
+    - rid: 7277200742937002158
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'New record for {size}: {time}!'
+    - rid: 7277200742937002168
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Level

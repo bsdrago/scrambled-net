@@ -174,3 +174,79 @@
 .language .unity-base-popup-field__arrow {
     -unity-background-image-tint-color: rgb(235, 238, 245);
 }
+
+.new-record {
+    -unity-font-style: bold;
+    color: rgb(255, 214, 90);
+}
+
+.records-box {
+    max-height: 100%;
+}
+
+/* The list shrinks and scrolls when it does not fit. */
+#records-table {
+    flex-shrink: 1;
+    margin-bottom: 10px;
+}
+
+#records-list {
+    flex-shrink: 1;
+}
+
+.record-row {
+    flex-direction: row;
+    flex-shrink: 0;
+    padding: 7px 14px;
+}
+
+.record-header {
+    border-bottom-width: 2px;
+    border-color: rgb(70, 80, 100);
+}
+
+.record-cell {
+    flex-basis: 0;
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    -unity-text-align: middle-center;
+    color: rgb(215, 220, 232);
+}
+
+/* The sizes of the levels stand out from the chosen ones. */
+.record-classic > .record-cell {
+    -unity-font-style: bold;
+    color: rgb(80, 220, 120);
+}
+
+/* Over the list, so that the columns stay under their titles. */
+#records-list .unity-scroll-view__vertical-scroller {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+#records-list .unity-scroller__low-button,
+#records-list .unity-scroller__high-button {
+    display: none;
+}
+
+#records-list .unity-scroller__slider {
+    margin: 0;
+}
+
+#records-list .unity-base-slider__tracker {
+    border-width: 0;
+    background-color: rgb(32, 39, 56);
+}
+
+#records-list .unity-base-slider__dragger {
+    border-width: 0;
+    border-radius: 6px;
+    background-color: rgb(90, 102, 128);
+}

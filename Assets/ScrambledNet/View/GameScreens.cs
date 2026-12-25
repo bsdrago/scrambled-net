@@ -21,7 +21,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, About }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, About }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -44,11 +44,15 @@ namespace ScrambledNet.View
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
+        readonly LocalizedString recordText = new LocalizedString();
         readonly LocalizedString columnsText = new LocalizedString();
         readonly LocalizedString rowsText = new LocalizedString();
         readonly StringVariable time = new StringVariable();
         readonly IntVariable clicks = new IntVariable();
         readonly IntVariable spares = new IntVariable();
+        readonly StringVariable bestTime = new StringVariable();
+        readonly IntVariable bestClicks = new IntVariable();
+        readonly StringVariable boardSize = new StringVariable();
         readonly IntVariable columns = new IntVariable();
         readonly IntVariable rows = new IntVariable();
         readonly IntVariable maxColumns = new IntVariable();
@@ -57,10 +61,13 @@ namespace ScrambledNet.View
         PanelRenderer panel;
         VisualElement root;
         int uiVersion;
+        bool hasRecord;
+        bool isNewRecord;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
         public ScreenId Current { get; private set; }
         public Settings Settings { get; private set; }
+        public HighScores HighScores { get; set; }
 
         // The size for the next game, in columns and rows. Null means the size of the level.
         public Vector2Int? CustomSize => Settings.isSizeCustom ? LimitedSize : (Vector2Int?)null;
@@ -82,6 +89,10 @@ namespace ScrambledNet.View
             victoryText.SetReference(Table, "win.text");
             sparesText.LocalVariables.Add(spares, "spares");
             sparesText.SetReference(Table, "win.spares");
+            recordText.LocalVariables.Add(bestTime, "time");
+            recordText.LocalVariables.Add(bestClicks, "clicks");
+            recordText.LocalVariables.Add(boardSize, "size");
+            recordText.SetReference(Table, "win.best");
             columnsText.LocalVariables.Add(columns, "columns");
             columnsText.LocalVariables.Add(maxColumns, "max");
             columnsText.SetReference(Table, "menu.columns");
@@ -119,10 +130,12 @@ namespace ScrambledNet.View
             OnClick("victory-continue", Close);
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
             OnClick("about-publisher", () => Application.OpenURL(PublisherUrl));
+            OnClick("records-back", () => Show(ScreenId.Menu));
             OnClick("about-back", () => Show(ScreenId.Menu));
 
             root.Q<Label>("victory-text").SetBinding("text", victoryText);
             root.Q<Label>("victory-spares").SetBinding("text", sparesText);
+            root.Q<Label>("victory-record").SetBinding("text", recordText);
             root.Q<Label>("size-columns").SetBinding("text", columnsText);
             root.Q<Label>("size-rows").SetBinding("text", rowsText);
 
@@ -173,6 +186,7 @@ namespace ScrambledNet.View
 
             OnClick("menu-window", DisplayMode.UseWindow);
             OnClick("menu-fullscreen", DisplayMode.UseFullScreen);
+            OnClick("menu-records", ShowRecords);
             OnClick("menu-about", () => Show(ScreenId.About));
             OnClick("menu-quit", Application.Quit);
         }
@@ -195,15 +209,82 @@ namespace ScrambledNet.View
             Show(ScreenId.Rules);
         }
 
-        public void ShowVictory(GameSession session)
+        public void ShowVictory(GameSession session, NewRecord newRecord)
         {
-            int seconds = (int)session.ElapsedTime;
-            time.Value = $"{seconds / 60}:{seconds % 60:00}";
+            time.Value = FormatTime(session.ElapsedTime);
             clicks.Value = session.Clicks;
             spares.Value = NetworkTracer.CountUnusedCells(session.Board);
             victoryText.RefreshString();
             sparesText.RefreshString();
+            ShowRecord(session, newRecord);
             Show(ScreenId.Victory);
+        }
+
+        // Congratulates a new record, or tells the one to beat.
+        void ShowRecord(GameSession session, NewRecord newRecord)
+        {
+            HighScore score = HighScores.Find(session.Level, session.Board.Width, session.Board.Height);
+            hasRecord = score != null;
+            isNewRecord = newRecord != NewRecord.None;
+            if (!hasRecord)
+                return;
+
+            bestTime.Value = FormatTime(score.time);
+            bestClicks.Value = score.clicks;
+            boardSize.Value = FormatSize(score);
+            recordText.SetReference(Table, GetRecordKey(newRecord));
+            recordText.RefreshString();
+        }
+
+        static string GetRecordKey(NewRecord newRecord) => newRecord switch
+        {
+            NewRecord.Both => "win.record.both",
+            NewRecord.Clicks => "win.record.clicks",
+            NewRecord.Time => "win.record.time",
+            _ => "win.best"
+        };
+
+        void ShowRecords()
+        {
+            var list = root.Q("records-list");
+            list.Clear();
+            foreach (HighScore score in HighScores.GetSorted())
+                list.Add(CreateRecordRow(score));
+            root.Q("records-empty").EnableInClassList(HiddenClass, list.childCount > 0);
+            root.Q("records-table").EnableInClassList(HiddenClass, list.childCount == 0);
+            Show(ScreenId.Records);
+        }
+
+        static VisualElement CreateRecordRow(HighScore score)
+        {
+            var row = new VisualElement();
+            row.AddToClassList("record-row");
+            row.EnableInClassList("record-classic", score.IsLevelSize);
+
+            Label level = AddRecordCell(row, "");
+            var levelText = new LocalizedString();
+            levelText.SetReference(Table, GetLevelKey(score.Level));
+            level.SetBinding("text", levelText);
+            AddRecordCell(row, FormatSize(score));
+            AddRecordCell(row, score.clicks.ToString());
+            AddRecordCell(row, FormatTime(score.time));
+            return row;
+        }
+
+        static Label AddRecordCell(VisualElement row, string text)
+        {
+            var label = new Label(text);
+            label.AddToClassList("record-cell");
+            row.Add(label);
+            return label;
+        }
+
+        static string FormatSize(HighScore score) => $"{score.shortSide} × {score.longSide}";
+
+        static string FormatTime(float elapsedTime)
+        {
+            int seconds = (int)elapsedTime;
+            return $"{seconds / 60}:{seconds % 60:00}";
         }
 
         void ChangeSound(SoundMode mode)
@@ -283,6 +364,8 @@ namespace ScrambledNet.View
             SetVisible("rules-master", Settings.level == SkillLevel.Master);
             SetVisible("rules-insane", Settings.level == SkillLevel.Insane);
             SetVisible("victory-spares", spares.Value > 0);
+            SetVisible("victory-record", hasRecord);
+            root.Q("victory-record").EnableInClassList("new-record", isNewRecord);
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
             SetVisible("size-choice", Settings.isSizeCustom);
@@ -331,6 +414,11 @@ namespace ScrambledNet.View
         static string GetSoundButton(SoundMode mode)
         {
             return "sound-" + mode.ToString().ToLowerInvariant();
+        }
+
+        static string GetLevelKey(SkillLevel choice)
+        {
+            return "level." + choice.ToString().ToLowerInvariant();
         }
 
         static string GetLevelButton(SkillLevel choice)
