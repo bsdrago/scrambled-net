@@ -129,6 +129,21 @@
     border-color: rgb(255, 255, 255);
 }
 
+.size-text {
+    flex-grow: 1;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.row > .step {
+    flex-grow: 0;
+    width: 56px;
+    min-height: 40px;
+    margin: 0 0 0 8px;
+    padding: 0;
+    -unity-font-style: bold;
+}
+
 .language {
     width: 260px;
     margin: 0;

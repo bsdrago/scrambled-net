@@ -182,6 +182,21 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924195058908299264
+    m_Key: menu.size
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924195058908299265
+    m_Key: menu.columns
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924195058908299266
+    m_Key: menu.rows
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

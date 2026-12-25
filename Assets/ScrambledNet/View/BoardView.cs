@@ -21,7 +21,10 @@ namespace ScrambledNet.View
     /// <summary>Creates one CellView for each cell and frames the board in the camera.</summary>
     public sealed class BoardView : MonoBehaviour
     {
-        const float Margin = 1f;   // Room for the status bar.
+        const float Margin = 1f;   // In cells, above and below the board.
+        const float SmallestCellForMouse = 0.4f;    // In inches, about 10 mm.
+        const float SmallestCellForFinger = 0.28f;  // About 7 mm: phones are held closer.
+        const float DefaultDpi = 96f;
         const float TurnDuration = 0.3f;
         const float ClearGain = 0.95f;
 
@@ -32,10 +35,14 @@ namespace ScrambledNet.View
 
         readonly Dictionary<Cell, CellView> views = new Dictionary<Cell, CellView>();
         Board board;
+        bool wasWindowWide;
         bool isTurned;
         float turnProgress;
 
         public Board Board => board;
+
+        // The part of the screen height that the status bar covers, from 0 to 1.
+        public float BarShare { get; set; }
 
         public void Build(Board newBoard)
         {
@@ -44,7 +51,8 @@ namespace ScrambledNet.View
             views.Clear();
 
             board = newBoard;
-            isTurned = false;     // A new board is already made for the shape of the window.
+            wasWindowWide = IsWindowWide;
+            isTurned = false;     // A new board already has the shape that the player wants.
             turnProgress = 0f;
             foreach (Cell cell in board.Cells)
             {
@@ -111,11 +119,15 @@ namespace ScrambledNet.View
             float straightSize = GetCameraSize(board.Width, board.Height);
             float turnedSize = GetCameraSize(board.Height, board.Width);
 
+            // The player may choose a tall board in a wide window. It stays as chosen until
+            // the window itself changes its shape.
+            bool hasNewShape = IsWindowWide != wasWindowWide;
+
             // It only changes for a clear gain, or an almost square window would make it hesitate.
             if (isTurned)
-                isTurned = straightSize > turnedSize * ClearGain;
+                isTurned = hasNewShape && straightSize > turnedSize * ClearGain;
             else
-                isTurned = turnedSize < straightSize * ClearGain;
+                isTurned = hasNewShape && turnedSize < straightSize * ClearGain;
 
             turnProgress = Mathf.MoveTowards(
                 turnProgress, isTurned ? 1f : 0f, Time.deltaTime / TurnDuration);
@@ -123,13 +135,33 @@ namespace ScrambledNet.View
             boardCamera.orthographicSize = Mathf.Lerp(straightSize, turnedSize, turnProgress);
         }
 
+        bool IsWindowWide => boardCamera.aspect > 1f;
+
         // In these directions, a phone turned to the left keeps each cell where it was.
         float TurnedAngle => board.Width > board.Height ? -90f : 90f;
 
         // The zoom in which a board of this size fits the screen.
         float GetCameraSize(int width, int height)
         {
-            return Mathf.Max(height * 0.5f + Margin, width * 0.5f / boardCamera.aspect);
+            float halfHeight = height * 0.5f;
+            float besideMargin = halfHeight + Margin;
+            float belowBar = halfHeight / (1f - 2f * BarShare);   // The bar may be taller than a cell.
+            float besideEdges = width * 0.5f / boardCamera.aspect;
+            return Mathf.Max(besideMargin, belowBar, besideEdges);
+        }
+
+        // The largest board, in columns and rows, whose cells are still easy to hit now.
+        public Vector2Int GetLargestSize()
+        {
+            float dpi = Screen.dpi > 0f ? Screen.dpi : DefaultDpi;
+            float cell = dpi * (Application.isMobilePlatform ? SmallestCellForFinger : SmallestCellForMouse);
+            float margin = Mathf.Max(cell * Margin, boardCamera.pixelHeight * BarShare);
+
+            int columns = (int)(boardCamera.pixelWidth / cell);
+            int rows = (int)((boardCamera.pixelHeight - 2f * margin) / cell);
+            return new Vector2Int(
+                Mathf.Clamp(columns, BoardSize.Minimum, BoardSize.Maximum),
+                Mathf.Clamp(rows, BoardSize.Minimum, BoardSize.Maximum));
         }
     }
 }

@@ -29,12 +29,25 @@ namespace ScrambledNet.View
         readonly IntVariable clicks = new IntVariable();
 
         PanelRenderer panel;
+        VisualElement bar;
         Label clicksLabel;
         Label levelLabel;
         Label timeLabel;
         SkillLevel? shownLevel;
         int shownSeconds;
         int uiVersion;
+
+        // The part of the screen height that the bar covers. Zero until the first layout.
+        public float ScreenShare
+        {
+            get
+            {
+                if (bar?.panel == null)
+                    return 0f;
+                float share = bar.layout.height / bar.panel.visualTree.layout.height;
+                return share > 0f && share < 0.5f ? share : 0f;     // It may still be NaN.
+            }
+        }
 
         void Awake()
         {
@@ -61,6 +74,7 @@ namespace ScrambledNet.View
                 return;
             uiVersion = version;
 
+            bar = root.Q(null, "status-bar");
             clicksLabel = root.Q<Label>("clicks");
             levelLabel = root.Q<Label>("level");
             timeLabel = root.Q<Label>("time");

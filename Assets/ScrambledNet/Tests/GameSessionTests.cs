@@ -174,5 +174,20 @@ namespace ScrambledNet.Tests
             Assert.That(session.Clicks, Is.Zero);
             Assert.That(session.ElapsedTime, Is.Zero);
         }
+
+        [TestCase(BoardSize.Minimum, BoardSize.Minimum)]
+        [TestCase(BoardSize.Minimum, 12)]
+        [TestCase(BoardSize.Maximum, BoardSize.Maximum)]
+        public void StartGame_WithAnySize_KeepsTheRulesOfTheLevel(int width, int height)
+        {
+            var session = new GameSession();
+            session.StartGame(SkillLevel.Insane, width, height, new Random(5));
+
+            Assert.AreEqual(width, session.Board.Width);
+            Assert.AreEqual(height, session.Board.Height);
+            Assert.AreEqual(SkillLevel.Insane, session.Level);
+            Assert.IsNotNull(session.Board.GetNeighbor(session.Board[0, 0], Direction.Left));
+            Assert.AreEqual(GameState.Running, session.State);
+        }
     }
 }

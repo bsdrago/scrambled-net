@@ -78,7 +78,11 @@ namespace ScrambledNet.View
         {
             bool isPortrait = Screen.height >= Screen.width;
             var random = seed == 0 ? new System.Random() : new System.Random(seed);
-            session.StartGame(newLevel, isPortrait, random);
+            UpdateSizeLimit();
+            if (screens.CustomSize is Vector2Int size)
+                session.StartGame(newLevel, size.x, size.y, random);
+            else
+                session.StartGame(newLevel, isPortrait, random);
             boardView.Build(session.Board);
             signalView.Build(boardView);
             lastTurnedCell = null;
@@ -90,6 +94,7 @@ namespace ScrambledNet.View
         void Update()
         {
             ReadKeys();
+            UpdateSizeLimit();
 
             // One rule for every screen: while the board is covered, the game is paused.
             if (screens.CoversBoard)
@@ -103,6 +108,13 @@ namespace ScrambledNet.View
             boardView.Render(session.IsSolved);
             statusBar.Render(session);
             signalView.Render(session.State == GameState.Running ? Time.deltaTime : 0f);
+        }
+
+        // The window may change at any moment, and with it the largest board that fits.
+        void UpdateSizeLimit()
+        {
+            boardView.BarShare = statusBar.ScreenShare;
+            screens.SetSizeLimit(boardView.GetLargestSize());
         }
 
         void ReadKeys()

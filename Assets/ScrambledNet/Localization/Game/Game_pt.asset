@@ -50,6 +50,9 @@ MonoBehaviour:
   - rid: 7277200742937002115
   - rid: 7277200742937002116
   - rid: 7277200742937002122
+  - rid: 7277200742937002128
+  - rid: 7277200742937002129
+  - rid: 7277200742937002130
   references:
     version: 2
     RefIds:
@@ -284,3 +287,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Travar a rota\xE7\xE3o da tela"
+    - rid: 7277200742937002128
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tamanho personalizado (pr\xF3ximo jogo)"
+    - rid: 7277200742937002129
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: "Colunas: {columns} (at\xE9 {max})"
+    - rid: 7277200742937002130
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: "Linhas: {rows} (at\xE9 {max})"

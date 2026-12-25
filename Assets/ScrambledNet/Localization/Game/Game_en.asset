@@ -50,6 +50,9 @@ MonoBehaviour:
   - rid: 7277200742937002089
   - rid: 7277200742937002090
   - rid: 7277200742937002121
+  - rid: 7277200742937002125
+  - rid: 7277200742937002126
+  - rid: 7277200742937002127
   references:
     version: 2
     RefIds:
@@ -293,3 +296,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Lock the screen rotation
+    - rid: 7277200742937002125
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: Custom board size (next game)
+    - rid: 7277200742937002126
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Columns: {columns} (up to {max})'
+    - rid: 7277200742937002127
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Rows: {rows} (up to {max})'

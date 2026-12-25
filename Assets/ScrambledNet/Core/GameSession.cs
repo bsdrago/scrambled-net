@@ -36,13 +36,20 @@ namespace ScrambledNet.Core
         public bool IsSolved { get; private set; }
         public bool SolverUsed { get; set; }
 
+        // Starts a game with the size of the level.
         public void StartGame(SkillLevel level, bool portrait, Random random)
         {
-            LevelRules rules = LevelRules.For(level);
             BoardSize size = BoardSize.For(level);
-            int width = portrait ? size.Minor : size.Major;
-            int height = portrait ? size.Major : size.Minor;
+            if (portrait)
+                StartGame(level, size.Minor, size.Major, random);
+            else
+                StartGame(level, size.Major, size.Minor, random);
+        }
 
+        // Starts a game with any size. The level still decides the rules.
+        public void StartGame(SkillLevel level, int width, int height, Random random)
+        {
+            LevelRules rules = LevelRules.For(level);
             Level = level;
             Board = new Board(width, height, rules.Wraps);
             var generator = new BoardGenerator(random);

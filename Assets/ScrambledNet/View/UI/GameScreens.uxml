@@ -61,6 +61,23 @@
                     </Bindings>
                 </ui:Button>
             </ui:VisualElement>
+            <ui:Toggle name="menu-size" class="option">
+                <Bindings>
+                    <loc:LocalizedString property="label" table="Game" entry="menu.size" />
+                </Bindings>
+            </ui:Toggle>
+            <ui:VisualElement name="size-choice" class="hidden">
+                <ui:VisualElement class="row option">
+                    <ui:Label name="size-columns" class="caption size-text" />
+                    <ui:Button name="columns-less" text="−" class="button step" />
+                    <ui:Button name="columns-more" text="+" class="button step" />
+                </ui:VisualElement>
+                <ui:VisualElement class="row option">
+                    <ui:Label name="size-rows" class="caption size-text" />
+                    <ui:Button name="rows-less" text="−" class="button step" />
+                    <ui:Button name="rows-more" text="+" class="button step" />
+                </ui:VisualElement>
+            </ui:VisualElement>
             <ui:VisualElement class="row option">
                 <ui:Label class="caption">
                     <Bindings>

@@ -15,11 +15,14 @@
 namespace ScrambledNet.Core
 {
     /// <summary>
-    /// The board size of each level. This is the only place that knows the sizes.
+    /// The board size of each level, and the limits of the sizes that the player may choose.
     /// These come from the largest screen of the original game and suit phones.
     /// </summary>
     public readonly struct BoardSize
     {
+        public const int Minimum = 4;    // Cells on each side.
+        public const int Maximum = 40;
+
         static readonly BoardSize[] Table =
         {
             new BoardSize( 7,  6),   // Novice

@@ -31,6 +31,8 @@ namespace ScrambledNet.View
     public sealed class GameScreens : MonoBehaviour
     {
         const string Table = "Game";
+        const int HoldDelay = 400;       // Milliseconds until a held button starts to repeat.
+        const int HoldInterval = 80;
         const string HiddenClass = "hidden";
         const string CurrentLevelClass = "level-current";
         const string SourceCodeUrl = "https://github.com/bsdrago/scrambled-net";
@@ -41,9 +43,15 @@ namespace ScrambledNet.View
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
+        readonly LocalizedString columnsText = new LocalizedString();
+        readonly LocalizedString rowsText = new LocalizedString();
         readonly StringVariable time = new StringVariable();
         readonly IntVariable clicks = new IntVariable();
         readonly IntVariable spares = new IntVariable();
+        readonly IntVariable columns = new IntVariable();
+        readonly IntVariable rows = new IntVariable();
+        readonly IntVariable maxColumns = new IntVariable();
+        readonly IntVariable maxRows = new IntVariable();
 
         PanelRenderer panel;
         VisualElement root;
@@ -51,8 +59,16 @@ namespace ScrambledNet.View
         SkillLevel level;
         bool isAnimated = true;
         bool isRotationLocked = true;
+        bool isSizeCustom;
+        Vector2Int chosenSize;     // It may be larger than the limit of the window now.
+        Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
         public ScreenId Current { get; private set; }
+
+        // The size for the next game, in columns and rows. Null means the size of the level.
+        public Vector2Int? CustomSize => isSizeCustom ? LimitedSize : (Vector2Int?)null;
+
+        Vector2Int LimitedSize => Vector2Int.Min(chosenSize, sizeLimit);
 
         public bool IsOpen => Current != ScreenId.None;
 
@@ -67,6 +83,12 @@ namespace ScrambledNet.View
             victoryText.SetReference(Table, "win.text");
             sparesText.LocalVariables.Add(spares, "spares");
             sparesText.SetReference(Table, "win.spares");
+            columnsText.LocalVariables.Add(columns, "columns");
+            columnsText.LocalVariables.Add(maxColumns, "max");
+            columnsText.SetReference(Table, "menu.columns");
+            rowsText.LocalVariables.Add(rows, "rows");
+            rowsText.LocalVariables.Add(maxRows, "max");
+            rowsText.SetReference(Table, "menu.rows");
 
             panel = GetComponent<PanelRenderer>();
             panel.RegisterUIReloadCallback(OnUIReload);
@@ -102,6 +124,8 @@ namespace ScrambledNet.View
 
             root.Q<Label>("victory-text").SetBinding("text", victoryText);
             root.Q<Label>("victory-spares").SetBinding("text", sparesText);
+            root.Q<Label>("size-columns").SetBinding("text", columnsText);
+            root.Q<Label>("size-rows").SetBinding("text", rowsText);
 
             Refresh();
         }
@@ -129,6 +153,18 @@ namespace ScrambledNet.View
                 isRotationLocked = value;
                 ScreenRotation.SetLocked(value);
             });
+
+            OnToggle("menu-size", isSizeCustom, value =>
+            {
+                isSizeCustom = value;
+                if (chosenSize == Vector2Int.zero)
+                    chosenSize = GetLevelSize();
+                Refresh();
+            });
+            OnHold("columns-less", () => ChangeSize(-1, 0));
+            OnHold("columns-more", () => ChangeSize(1, 0));
+            OnHold("rows-less", () => ChangeSize(0, -1));
+            OnHold("rows-more", () => ChangeSize(0, 1));
 
             OnClick("menu-window", DisplayMode.UseWindow);
             OnClick("menu-fullscreen", DisplayMode.UseFullScreen);
@@ -165,6 +201,41 @@ namespace ScrambledNet.View
             Show(ScreenId.Victory);
         }
 
+        public void SetSizeLimit(Vector2Int limit)
+        {
+            if (sizeLimit == limit)
+                return;
+            sizeLimit = limit;
+            RefreshSize();
+        }
+
+        // The size of the level, lying down or standing up like the window.
+        Vector2Int GetLevelSize()
+        {
+            BoardSize size = BoardSize.For(level);
+            return Screen.height >= Screen.width
+                ? new Vector2Int(size.Minor, size.Major)
+                : new Vector2Int(size.Major, size.Minor);
+        }
+
+        void ChangeSize(int columnStep, int rowStep)
+        {
+            Vector2Int size = LimitedSize + new Vector2Int(columnStep, rowStep);
+            size.Clamp(new Vector2Int(BoardSize.Minimum, BoardSize.Minimum), sizeLimit);
+            chosenSize = size;
+            RefreshSize();
+        }
+
+        void RefreshSize()
+        {
+            columns.Value = LimitedSize.x;
+            rows.Value = LimitedSize.y;
+            maxColumns.Value = sizeLimit.x;
+            maxRows.Value = sizeLimit.y;
+            columnsText.RefreshString();
+            rowsText.RefreshString();
+        }
+
         public void SetLevel(SkillLevel newLevel)
         {
             level = newLevel;
@@ -197,6 +268,8 @@ namespace ScrambledNet.View
             SetVisible("victory-spares", spares.Value > 0);
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
+            SetVisible("size-choice", isSizeCustom);
+            RefreshSize();
             RefreshDisplayButtons();
             FocusMainButton();
         }
@@ -223,6 +296,12 @@ namespace ScrambledNet.View
         void OnClick(string buttonName, Action action)
         {
             root.Q<Button>(buttonName).clicked += action;
+        }
+
+        // Acts once, and keeps repeating while the button is held.
+        void OnHold(string buttonName, Action action)
+        {
+            root.Q<Button>(buttonName).clickable = new Clickable(action, HoldDelay, HoldInterval);
         }
 
         void OnToggle(string toggleName, bool value, Action<bool> action)
