@@ -6,7 +6,7 @@
 
 A Unity port of the puzzle game **Scrambled Net**, targeting Android, Windows, Linux and WebGL. The player rotates the tiles of a scrambled network until every terminal is connected to the server.
 
-Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese, sounds and a board size of your choice. The game in progress, the settings and the records of each level and board size are saved. The automatic solver can finish a board for you. On phones the menus fill the screen and stay clear of the front camera. The Windows, web and Android versions have been tested; the Linux version is built but nobody has tried it on Linux yet.
+Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese, sounds and a board size of your choice. The game in progress, the settings and the records of each level and board size are saved. The automatic solver can finish a board for you, and a *How to play* screen explains the rules. On phones the menus fill the screen and stay clear of the front camera. The Windows, web and Android versions have been tested; the Linux version is built but nobody has tried it on Linux yet.
 
 What is different from the original game: [CHANGES.md](CHANGES.md#english).
 
@@ -41,7 +41,7 @@ Unity `7000.0.0b2`, with the Android, Linux and Web modules to build for those p
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows, Linux e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
 
-Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português, sons e o tamanho de tabuleiro que você escolher. A partida, as opções e os recordes de cada nível e tamanho ficam salvos. O resolvedor automático termina um tabuleiro para você. No celular, os menus ocupam a tela toda e ficam longe da câmera frontal. As versões Windows, web e Android foram testadas; a versão Linux é gerada, mas ainda não foi experimentada em um Linux.
+Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português, sons e o tamanho de tabuleiro que você escolher. A partida, as opções e os recordes de cada nível e tamanho ficam salvos. O resolvedor automático termina um tabuleiro para você, e a tela *Como jogar* explica as regras. No celular, os menus ocupam a tela toda e ficam longe da câmera frontal. As versões Windows, web e Android foram testadas; a versão Linux é gerada, mas ainda não foi experimentada em um Linux.
 
 O que mudou em relação ao jogo original: [CHANGES.md](CHANGES.md#português).
 

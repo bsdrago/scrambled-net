@@ -110,16 +110,20 @@ namespace ScrambledNet.View
 
         void ReadPointer(Pointer pointer)
         {
-            if (pointer.press.wasPressedThisFrame
-                && !IsOverScreens(pointer.position.ReadValue())
-                && boardView.TryGetCell(pointer.position.ReadValue(), out Cell cell))
+            // A shortcut for whoever has a mouse. Holding also locks, there and on a phone.
+            if (pointer is Mouse mouse
+                && mouse.rightButton.wasPressedThisFrame
+                && TryPress(mouse, out Cell lockedCell))
+            {
+                pressedCell = null;     // With both buttons down, the left one no longer turns.
+                LockRequested?.Invoke(lockedCell);
+                return;
+            }
+
+            if (pointer.press.wasPressedThisFrame && TryPress(pointer, out Cell cell))
             {
                 pressedCell = cell;
                 pressedTime = 0f;
-
-                // The frame is only for the keyboard, but it continues from the last touch.
-                focusedCell = cell;
-                boardView.ShowFocus(null);
             }
 
             if (pressedCell == null)
@@ -140,6 +144,23 @@ namespace ScrambledNet.View
                 LockRequested?.Invoke(pressedCell);
                 pressedCell = null;     // Lifting the finger no longer counts as a tap.
             }
+        }
+
+        bool TryPress(Pointer pointer, out Cell cell)
+        {
+            Vector2 position = pointer.position.ReadValue();
+            if (IsOverScreens(position))
+            {
+                cell = null;
+                return false;
+            }
+            if (!boardView.TryGetCell(position, out cell))
+                return false;
+
+            // The frame is only for the keyboard, but it continues from the last touch.
+            focusedCell = cell;
+            boardView.ShowFocus(null);
+            return true;
         }
 
         // Without this, choosing an item of a menu would also turn the cell behind it.

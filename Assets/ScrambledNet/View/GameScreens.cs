@@ -21,7 +21,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, About }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -137,6 +137,7 @@ namespace ScrambledNet.View
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
             OnClick("about-publisher", () => Application.OpenURL(PublisherUrl));
             OnClick("records-back", () => Show(ScreenId.Menu));
+            OnClick("help-back", () => Show(ScreenId.Menu));
             OnClick("about-back", () => Show(ScreenId.Menu));
 
             root.Q<Label>("victory-text").SetBinding("text", victoryText);
@@ -195,6 +196,7 @@ namespace ScrambledNet.View
             OnClick("menu-window", DisplayMode.UseWindow);
             OnClick("menu-fullscreen", DisplayMode.UseFullScreen);
             OnClick("menu-records", ShowRecords);
+            OnClick("menu-help", ShowHelp);
             OnClick("menu-about", () => Show(ScreenId.About));
             OnClick("menu-quit", Application.Quit);
         }
@@ -264,6 +266,16 @@ namespace ScrambledNet.View
             NewRecord.Time => "win.record.time",
             _ => "win.best"
         };
+
+        // Each device reads only about the controls that it has.
+        void ShowHelp()
+        {
+            bool isTouch = UnityEngine.Device.Application.isMobilePlatform;
+            root.Query(null, "help-touch").ForEach(row => row.EnableInClassList(HiddenClass, !isTouch));
+            root.Query(null, "help-desktop").ForEach(row => row.EnableInClassList(HiddenClass, isTouch));
+            root.Q<ScrollView>("help-list").scrollOffset = Vector2.zero;
+            Show(ScreenId.Help);
+        }
 
         void ShowRecords()
         {

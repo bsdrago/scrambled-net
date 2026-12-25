@@ -19,7 +19,7 @@ using UnityEngine;
 namespace ScrambledNet.Editor
 {
     /// <summary>
-    /// Records the Game view to Videos/date-lesson-name.mp4, which git ignores.
+    /// Records the Game view to Videos/date-name.mp4, which git ignores.
     /// The recording must survive while Play mode runs, so its static state is kept.
     /// </summary>
     [NoAutoStaticsCleanup]

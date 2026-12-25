@@ -192,6 +192,7 @@ namespace ScrambledNet.View
         void ToggleMenu()
         {
             if (!screens.IsOpen || screens.Current == ScreenId.About
+                || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Records)
                 screens.Show(ScreenId.Menu);
             else

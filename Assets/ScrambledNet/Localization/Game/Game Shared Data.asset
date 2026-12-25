@@ -282,6 +282,61 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924366293281701888
+    m_Key: menu.help
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701889
+    m_Key: help.goal
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701890
+    m_Key: help.turn.mouse
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701891
+    m_Key: help.turn.touch
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701892
+    m_Key: help.lock.mouse
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701893
+    m_Key: help.lock.touch
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701894
+    m_Key: help.keys
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701895
+    m_Key: help.tip
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701896
+    m_Key: help.levels
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701897
+    m_Key: help.saved
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924366293281701898
+    m_Key: help.records
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

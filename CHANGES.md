@@ -24,6 +24,8 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 | Game in progress | Kept only while Android keeps the state of the app | Saved on the device, and reopened paused after the app is closed |
 | Rotating the screen | The board turns with the device | The same, plus a lock in the menu. On a computer the board follows the shape of the window |
 | Solver | One turn every 0.8 s | The same, but faster on huge boards, so they take about a minute and a half |
+| Mouse | None | The right button also locks a tile |
+| Instructions | A long user's manual (*Help*) | One screen, *How to play*, with drawings made of the tiles. It shows only the controls that the device has |
 | Keyboard | Arrows and the keys above | Also WASD, and Esc for the menu. The number keys 0, 4, 6 and 9 were left out |
 | Languages | English and Chinese (Simplified and Traditional), following the device | English and Portuguese, with a choice in the menu |
 | Images | Tiles of 64 x 64 pixels | 256 x 256, rendered from the original SVG files. Tile backgrounds and pulses were redrawn |
@@ -31,7 +33,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 
 ### Not ported
 
-- The user's manual (*Help*) and its hints for each level.
+- The full user's manual (*Help*). Two of its hints are in *How to play*.
 - The Chinese translations.
 - The date of each record, and the command that resets all records.
 
@@ -64,6 +66,8 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 | Partida em andamento | Guardada só enquanto o Android mantém o estado do app | Salva no aparelho e reaberta em pausa depois de fechar o app |
 | Girar a tela | O tabuleiro gira com o aparelho | Igual, com uma trava no menu. No computador, o tabuleiro acompanha a forma da janela |
 | Resolvedor | Um giro a cada 0,8 s | Igual, porém mais rápido em tabuleiros enormes, que levam cerca de um minuto e meio |
+| Mouse | Não havia | O botão direito também trava uma peça |
+| Instruções | Um manual longo (*Help*) | Uma tela, *Como jogar*, com desenhos feitos das peças. Ela mostra só os controles que o aparelho tem |
 | Teclado | Setas e as teclas acima | Também WASD, e Esc para o menu. As teclas 0, 4, 6 e 9 ficaram de fora |
 | Idiomas | Inglês e chinês (simplificado e tradicional), conforme o aparelho | Inglês e português, com escolha no menu |
 | Imagens | Peças de 64 x 64 pixels | 256 x 256, geradas dos SVGs originais. Fundos das peças e pulsos foram redesenhados |
@@ -71,7 +75,7 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 
 ### Não trazido
 
-- O manual do usuário (*Help*), com as dicas de cada nível.
+- O manual completo do usuário (*Help*). Duas das dicas dele estão em *Como jogar*.
 - As traduções para o chinês.
 - A data de cada recorde e o comando que apaga todos os recordes.
 

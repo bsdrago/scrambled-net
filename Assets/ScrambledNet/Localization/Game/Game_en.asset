@@ -70,6 +70,17 @@ MonoBehaviour:
   - rid: 7277200742937002173
   - rid: 7277200742937002174
   - rid: 7277200742937002175
+  - rid: 7277200742937002191
+  - rid: 7277200742937002192
+  - rid: 7277200742937002193
+  - rid: 7277200742937002194
+  - rid: 7277200742937002195
+  - rid: 7277200742937002196
+  - rid: 7277200742937002197
+  - rid: 7277200742937002198
+  - rid: 7277200742937002199
+  - rid: 7277200742937002200
+  - rid: 7277200742937002201
   references:
     version: 2
     RefIds:
@@ -453,3 +464,80 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Stop
+    - rid: 7277200742937002191
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: How to play
+    - rid: 7277200742937002192
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: Turn the tiles until every terminal is connected to the server.
+    - rid: 7277200742937002193
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: Click a tile to turn it. Turns in a row on the same tile count as one click.
+    - rid: 7277200742937002194
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: Tap a tile to turn it. Turns in a row on the same tile count as one click.
+    - rid: 7277200742937002195
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: Use the right button, or hold the left one, to lock a tile that is already right. Do it again to unlock it.
+    - rid: 7277200742937002196
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: Hold a tile to lock it when it is already right. Hold it again to unlock it.
+    - rid: 7277200742937002197
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Keyboard: arrows or WASD choose a tile, Z and X turn it, Space locks it, P pauses and Esc opens the menu.'
+    - rid: 7277200742937002198
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Start at the edges: from Novice to Expert, no cable leaves the board. And two terminals never connect directly to each other.'
+    - rid: 7277200742937002199
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: In Master and Insane, a cable can leave by one edge and enter by the opposite one. Insane also hides the tiles with three or more cables.
+    - rid: 7277200742937002200
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: You can close the game at any time. When you return, it continues from the same point.
+    - rid: 7277200742937002201
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose the size of the board in the menu. Each level and size has its own records.

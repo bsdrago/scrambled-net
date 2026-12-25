@@ -146,6 +146,11 @@
                             <loc:LocalizedString property="text" table="Game" entry="menu.fullscreen" />
                         </Bindings>
                     </ui:Button>
+                    <ui:Button name="menu-help" class="button">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="menu.help" />
+                        </Bindings>
+                    </ui:Button>
                     <ui:Button name="menu-records" class="button">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="menu.records" />
@@ -274,6 +279,109 @@
                 <ui:ScrollView name="records-list" horizontal-scroller-visibility="Hidden" />
             </ui:VisualElement>
             <ui:Button name="records-back" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <!-- The rows of help-desktop and help-touch are chosen by GameScreens.ShowHelp. -->
+    <ui:VisualElement name="help" class="screen hidden">
+        <ui:VisualElement class="box help-box">
+            <ui:Label class="title">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="menu.help" />
+                        </Bindings>
+                    </ui:Label>
+            <ui:VisualElement class="help-strip">
+                <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-right" /><ui:VisualElement class="tile-part server" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part grey-vertical" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part grey-left" /><ui:VisualElement class="tile-part terminal-off" /></ui:VisualElement>
+                <ui:VisualElement class="help-arrow" />
+                <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-right" /><ui:VisualElement class="tile-part server" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-horizontal" /></ui:VisualElement><ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-left" /><ui:VisualElement class="tile-part terminal-on" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:ScrollView name="help-list" horizontal-scroller-visibility="Hidden">
+                <ui:VisualElement class="help-row">
+                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-left" /><ui:VisualElement class="tile-part terminal-on" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.goal" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row help-desktop">
+                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.turn.mouse" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row help-touch">
+                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.turn.touch" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row help-desktop">
+                    <ui:VisualElement class="tile tile-locked"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.lock.mouse" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row help-touch">
+                    <ui:VisualElement class="tile tile-locked"><ui:VisualElement class="tile-part cable-corner" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.lock.touch" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row help-desktop">
+                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-corner" /><ui:VisualElement class="tile-part tile-focus" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.keys" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row">
+                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part cable-right" /><ui:VisualElement class="tile-part server" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.saved" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row">
+                    <ui:VisualElement class="tile"><ui:VisualElement class="tile-part grey-tee" /></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.tip" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row">
+                    <ui:VisualElement class="tile"></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.levels" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:VisualElement class="help-row">
+                    <ui:VisualElement class="tile tile-empty"></ui:VisualElement>
+                    <ui:Label class="help-text">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="help.records" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:Button name="help-back" class="button main">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="about.back" />
                 </Bindings>

@@ -104,6 +104,20 @@
     flex-grow: 1;
 }
 
+.phone .tile {
+    width: 76px;
+    height: 76px;
+}
+
+.phone .help-row {
+    padding: 8px 10px 8px 0;
+}
+
+.phone .help-text {
+    margin-left: 16px;
+    font-size: 29px;
+}
+
 /* The victory leaves the board in sight. */
 .phone .screen-clear {
     justify-content: flex-end;
@@ -154,4 +168,22 @@
 
 .phone-lying .language .unity-base-popup-field__input {
     height: 64px;
+}
+
+/* The rows of the help go in two columns. */
+.phone-lying #help-list .unity-scroll-view__content-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.phone-lying .help-row {
+    width: 50%;
+}
+
+.phone-lying .help-strip {
+    display: none;
+}
+
+.phone-lying .help-text {
+    font-size: 22px;
 }

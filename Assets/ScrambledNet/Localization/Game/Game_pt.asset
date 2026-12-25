@@ -70,6 +70,17 @@ MonoBehaviour:
   - rid: 7277200742937002176
   - rid: 7277200742937002177
   - rid: 7277200742937002178
+  - rid: 7277200742937002202
+  - rid: 7277200742937002203
+  - rid: 7277200742937002204
+  - rid: 7277200742937002205
+  - rid: 7277200742937002206
+  - rid: 7277200742937002207
+  - rid: 7277200742937002208
+  - rid: 7277200742937002209
+  - rid: 7277200742937002210
+  - rid: 7277200742937002211
+  - rid: 7277200742937002212
   references:
     version: 2
     RefIds:
@@ -444,3 +455,80 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Parar
+    - rid: 7277200742937002202
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: Como jogar
+    - rid: 7277200742937002203
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gire as pe\xE7as at\xE9 ligar todos os terminais ao servidor."
+    - rid: 7277200742937002204
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Clique em uma pe\xE7a para gir\xE1-la. Giros seguidos na mesma pe\xE7a valem um clique."
+    - rid: 7277200742937002205
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "Toque em uma pe\xE7a para gir\xE1-la. Giros seguidos na mesma pe\xE7a valem um clique."
+    - rid: 7277200742937002206
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Use o bot\xE3o direito, ou segure o esquerdo, para travar uma pe\xE7a que j\xE1 est\xE1 certa. Repita para destravar."
+    - rid: 7277200742937002207
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Segure uma pe\xE7a para trav\xE1-la quando ela j\xE1 estiver certa. Segure de novo para destravar."
+    - rid: 7277200742937002208
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Teclado: setas ou WASD escolhem a pe\xE7a, Z e X giram, Espa\xE7o trava, P pausa e Esc abre o menu."
+    - rid: 7277200742937002209
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Comece pelas bordas: do Novato ao Experiente, nenhum cabo sai do tabuleiro. E dois terminais nunca se ligam direto um ao outro.'
+    - rid: 7277200742937002210
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "No Mestre e no Insano, um cabo pode sair por uma borda e entrar pela oposta. O Insano tamb\xE9m esconde as pe\xE7as com tr\xEAs ou mais cabos."
+    - rid: 7277200742937002211
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "Voc\xEA pode fechar o jogo a qualquer momento. Quando voltar, ele continua do mesmo ponto."
+    - rid: 7277200742937002212
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Escolha o tamanho do tabuleiro no menu. Cada n\xEDvel e tamanho tem os seus pr\xF3prios recordes."

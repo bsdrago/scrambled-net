@@ -222,7 +222,8 @@
 }
 
 /* Over the list, so that the columns stay under their titles. */
-#records-list .unity-scroll-view__vertical-scroller {
+#records-list .unity-scroll-view__vertical-scroller,
+#help-list .unity-scroll-view__vertical-scroller {
     position: absolute;
     top: 0;
     right: 0;
@@ -232,21 +233,142 @@
 }
 
 #records-list .unity-scroller__low-button,
-#records-list .unity-scroller__high-button {
+#help-list .unity-scroller__low-button,
+#records-list .unity-scroller__high-button,
+#help-list .unity-scroller__high-button {
     display: none;
 }
 
-#records-list .unity-scroller__slider {
+#records-list .unity-scroller__slider,
+#help-list .unity-scroller__slider {
     margin: 0;
 }
 
-#records-list .unity-base-slider__tracker {
+#records-list .unity-base-slider__tracker,
+#help-list .unity-base-slider__tracker {
     border-width: 0;
     background-color: rgb(32, 39, 56);
 }
 
-#records-list .unity-base-slider__dragger {
+#records-list .unity-base-slider__dragger,
+#help-list .unity-base-slider__dragger {
     border-width: 0;
     border-radius: 6px;
     background-color: rgb(90, 102, 128);
+}
+
+.help-box {
+    width: 900px;
+    max-height: 100%;
+}
+
+.help-strip {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.help-arrow {
+    width: 16px;
+    height: 16px;
+    margin: 0 28px 0 18px;
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-color: rgb(80, 220, 120);
+    rotate: 45deg;
+}
+
+/* The list shrinks and scrolls when it does not fit. */
+#help-list {
+    flex-shrink: 1;
+    margin-bottom: 10px;
+}
+
+.help-row {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    padding: 3px 14px 3px 4px;
+}
+
+.help-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    margin: 0 0 0 12px;
+    font-size: 18px;
+    white-space: normal;
+    color: rgb(215, 220, 232);
+}
+
+.tile {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+}
+
+.tile-part {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.tile {
+    background-image: url("../Art/Tiles/tile.png");
+}
+
+.tile-locked {
+    background-image: url("../Art/Tiles/tile_locked.png");
+}
+
+.tile-empty {
+    background-image: url("../Art/Tiles/tile_empty.png");
+}
+
+.tile-focus {
+    background-image: url("../Art/Tiles/focus.png");
+}
+
+.cable-right {
+    background-image: url("../Art/Cables/cable0100.png");
+}
+
+.cable-left {
+    background-image: url("../Art/Cables/cable0001.png");
+}
+
+.cable-horizontal {
+    background-image: url("../Art/Cables/cable0101.png");
+}
+
+.cable-corner {
+    background-image: url("../Art/Cables/cable1100.png");
+}
+
+.grey-vertical {
+    background-image: url("../Art/CablesGrey/cable1010.png");
+}
+
+.grey-left {
+    background-image: url("../Art/CablesGrey/cable0001.png");
+}
+
+.grey-tee {
+    background-image: url("../Art/CablesGrey/cable0111.png");
+}
+
+.server {
+    background-image: url("../Art/Devices/server.png");
+}
+
+.terminal-off {
+    background-image: url("../Art/Devices/computer1.png");
+}
+
+.terminal-on {
+    background-image: url("../Art/Devices/computer2.png");
 }
