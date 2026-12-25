@@ -1,0 +1,1030 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_nb
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: nb
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463450595
+  - rid: 7277200757463450596
+  - rid: 7277200757463450597
+  - rid: 7277200757463450598
+  - rid: 7277200757463450599
+  - rid: 7277200757463450600
+  - rid: 7277200757463450601
+  - rid: 7277200757463450602
+  - rid: 7277200757463450603
+  - rid: 7277200757463450604
+  - rid: 7277200757463450605
+  - rid: 7277200757463450606
+  - rid: 7277200757463450607
+  - rid: 7277200757463450608
+  - rid: 7277200757463450609
+  - rid: 7277200757463450610
+  - rid: 7277200757463450611
+  - rid: 7277200757463450612
+  - rid: 7277200757463450613
+  - rid: 7277200757463450614
+  - rid: 7277200757463450615
+  - rid: 7277200757463450616
+  - rid: 7277200757463450617
+  - rid: 7277200757463450618
+  - rid: 7277200757463450619
+  - rid: 7277200757463450620
+  - rid: 7277200757463450621
+  - rid: 7277200757463450622
+  - rid: 7277200757463450623
+  - rid: 7277200757463711744
+  - rid: 7277200757463711745
+  - rid: 7277200757463711746
+  - rid: 7277200757463711747
+  - rid: 7277200757463711748
+  - rid: 7277200757463711749
+  - rid: 7277200757463711750
+  - rid: 7277200757463711751
+  - rid: 7277200757463711752
+  - rid: 7277200757463711753
+  - rid: 7277200757463711754
+  - rid: 7277200757463711755
+  - rid: 7277200757463711756
+  - rid: 7277200757463711757
+  - rid: 7277200757463711758
+  - rid: 7277200757463711759
+  - rid: 7277200757463711760
+  - rid: 7277200757463711761
+  - rid: 7277200757463711762
+  - rid: 7277200757463711763
+  - rid: 7277200757463711764
+  - rid: 7277200757463711765
+  - rid: 7277200757463711766
+  - rid: 7277200757463711767
+  - rid: 7277200757463711768
+  - rid: 7277200757463711769
+  - rid: 7277200757463711770
+  - rid: 7277200757463711771
+  - rid: 7277200757463711772
+  - rid: 7277200757463711773
+  - rid: 7277200757463711774
+  - rid: 7277200757463711775
+  - rid: 7277200757463711776
+  - rid: 7277200757463711777
+  - rid: 7277200757463711778
+  - rid: 7277200757463711779
+  - rid: 7277200757463711780
+  - rid: 7277200757463711781
+  - rid: 7277200757463711782
+  - rid: 7277200757463711783
+  - rid: 7277200757463711784
+  - rid: 7277200757463711785
+  - rid: 7277200757463711786
+  - rid: 7277200757463711787
+  - rid: 7277200757463711788
+  - rid: 7277200757463711789
+  - rid: 7277200757463711790
+  - rid: 7277200757463711791
+  - rid: 7277200757463711792
+  - rid: 7277200757463711793
+  - rid: 7277200757463711794
+  - rid: 7277200757463711795
+  - rid: 7277200757463711796
+  - rid: 7277200757463711797
+  - rid: 7277200757463711798
+  - rid: 7277200757463711799
+  - rid: 7277200757463711800
+  - rid: 7277200757463711801
+  - rid: 7277200757463711802
+  - rid: 7277200757463711803
+  - rid: 7277200757463711804
+  - rid: 7277200757463711805
+  - rid: 7277200757463711806
+  - rid: 7277200757463711807
+  - rid: 7277200757463711808
+  - rid: 7277200757463711809
+  - rid: 7277200757463711810
+  - rid: 7277200757463711811
+  - rid: 7277200757463711812
+  - rid: 7277200757463711813
+  - rid: 7277200757463711814
+  - rid: 7277200757463711815
+  - rid: 7277200757463711816
+  - rid: 7277200757463711817
+  - rid: 7277200757463711818
+  - rid: 7277200757463711819
+  - rid: 7277200757463711820
+  - rid: 7277200757463711821
+  - rid: 7277200757463711822
+  - rid: 7277200757463711823
+  - rid: 7277200757463711824
+  - rid: 7277200757463711825
+  - rid: 7277200757463711826
+  - rid: 7277200757463711827
+  - rid: 7277200757463711828
+  - rid: 7277200757463711829
+  - rid: 7277200757463711830
+  - rid: 7277200757463711831
+  - rid: 7277200757463711832
+  - rid: 7277200757463711833
+  - rid: 7277200757463711834
+  - rid: 7277200757463711835
+  - rid: 7277200757463711836
+  - rid: 7277200757463711837
+  - rid: 7277200757463711838
+  - rid: 7277200757463711839
+  - rid: 7277200757463711840
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463450595
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: '{clicks:plural:{} klikk|{} klikk}'
+    - rid: 7277200757463450596
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Nybegynner
+    - rid: 7277200757463450597
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal
+    - rid: 7277200757463450598
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Ekspert
+    - rid: 7277200757463450599
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Mester
+    - rid: 7277200757463450600
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: Galskap
+    - rid: 7277200757463450601
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Meny
+    - rid: 7277200757463450602
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Fortsett
+    - rid: 7277200757463450603
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Nytt spill
+    - rid: 7277200757463450604
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "Niv\xE5 (starter et nytt spill)"
+    - rid: 7277200757463450605
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: "Spr\xE5k"
+    - rid: 7277200757463450606
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Animer data i kabler og datamaskiner
+    - rid: 7277200757463450607
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Spill i et vindu
+    - rid: 7277200757463450608
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: Spill i fullskjerm
+    - rid: 7277200757463450609
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: Om spillet
+    - rid: 7277200757463450610
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: Avslutt
+    - rid: 7277200757463450611
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Koble alle terminalene til serveren ved \xE5 vri brikkene.\n\nTrykk p\xE5 en brikke for \xE5 vri den. Hold den inne for \xE5 l\xE5se den n\xE5r du tror den ligger riktig."
+    - rid: 7277200757463450612
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: "Trykk for \xE5 starte"
+    - rid: 7277200757463450613
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: "Spillet er satt p\xE5 pause"
+    - rid: 7277200757463450614
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: "Trykk for \xE5 fortsette"
+    - rid: 7277200757463450615
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: Nye regler
+    - rid: 7277200757463450616
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5 niv\xE5et Mester henger kantene p\xE5 brettet sammen: kablene i h\xF8yre kant fortsetter i venstre, og de \xF8verst fortsetter nederst.\n\nDet finnes ogs\xE5 brikker med fire kabler."
+    - rid: 7277200757463450617
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5 niv\xE5et Galskap henger kantene p\xE5 brettet sammen, akkurat som p\xE5 Mester. I tillegg er kablene usynlige p\xE5 brikker med tre eller fire tilkoblinger.\n\nLykke til!"
+    - rid: 7277200757463450618
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Start
+    - rid: 7277200757463450619
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: Du vant!
+    - rid: 7277200757463450620
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "Du koblet sammen hele nettverket p\xE5 {time}, med {clicks:plural:{} klikk|{} klikk}."
+    - rid: 7277200757463450621
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: '{spares:plural:{} brikke|{} brikker} ble til overs!'
+    - rid: 7277200757463450622
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Start et nytt spill, eller fortsett for \xE5 eksperimentere med dette brettet."
+    - rid: 7277200757463450623
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nUnity-versjon av Bruno Drago\n\nBasert p\xE5 Scrambled Net for Android\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nInspirert av KNetWalk, av Andi Peredri, Thomas Nagy og Reinhold Kainhofer\n\nFri programvare under GNU GPL, versjon 2. Ingen garanti."
+    - rid: 7277200757463711744
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: Kildekode
+    - rid: 7277200757463711745
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: Nettstedet til XUTI
+    - rid: 7277200757463711746
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Tilbake
+    - rid: 7277200757463711747
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE5s skjermrotasjonen"
+    - rid: 7277200757463711748
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "Egen st\xF8rrelse (neste spill)"
+    - rid: 7277200757463711749
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Kolonner: {columns} (maks. {max})'
+    - rid: 7277200757463711750
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Rader: {rows} (maks. {max})'
+    - rid: 7277200757463711751
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Lyd
+    - rid: 7277200757463711752
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Av
+    - rid: 7277200757463711753
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Lav
+    - rid: 7277200757463711754
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal
+    - rid: 7277200757463711755
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekorder
+    - rid: 7277200757463711756
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ingen rekorder enn\xE5. L\xF8s et brett uten den automatiske l\xF8seren for \xE5 komme p\xE5 listen."
+    - rid: 7277200757463711757
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: "St\xF8rrelse"
+    - rid: 7277200757463711758
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Klikk
+    - rid: 7277200757463711759
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Tid
+    - rid: 7277200757463711760
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Rekord for {size}: {clicks:plural:{} klikk|{} klikk} og {time}'
+    - rid: 7277200757463711761
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Nye rekorder for {size}: {clicks:plural:{} klikk|{} klikk} og {time}!'
+    - rid: 7277200757463711762
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Ny rekord for {size}: {clicks:plural:{} klikk|{} klikk}!'
+    - rid: 7277200757463711763
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Ny rekord for {size}: {time}!'
+    - rid: 7277200757463711764
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: "Niv\xE5"
+    - rid: 7277200757463711765
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xF8s (ingen rekord)"
+    - rid: 7277200757463711766
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: "Stopp l\xF8singen"
+    - rid: 7277200757463711767
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Stopp
+    - rid: 7277200757463711768
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: Slik spiller du
+    - rid: 7277200757463711769
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: Vri brikkene til alle terminalene er koblet til serveren.
+    - rid: 7277200757463711770
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klikk p\xE5 en brikke for \xE5 vri den. Flere vridninger p\xE5 rad p\xE5 samme brikke teller som ett klikk."
+    - rid: 7277200757463711771
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "Trykk p\xE5 en brikke for \xE5 vri den. Flere vridninger p\xE5 rad p\xE5 samme brikke teller som ett klikk."
+    - rid: 7277200757463711772
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bruk h\xF8yre knapp, eller hold inne venstre, for \xE5 l\xE5se en brikke som allerede ligger riktig. Gj\xF8r det igjen for \xE5 l\xE5se den opp."
+    - rid: 7277200757463711773
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hold inne en brikke som allerede ligger riktig, for \xE5 l\xE5se den. Gj\xF8r det igjen for \xE5 l\xE5se den opp."
+    - rid: 7277200757463711774
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tastatur: {move} velger brikke. Vri til venstre: {back}. Vri til h\xF8yre: {turn}. L\xE5s: {lock}. Pause: {pause}. Meny: {menu}. Endre dem under Meny > Taster."
+    - rid: 7277200757463711775
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Begynn ved kantene: fra Nybegynner til Ekspert g\xE5r ingen kabel ut av brettet. Og to terminaler er aldri koblet direkte til hverandre."
+    - rid: 7277200757463711776
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5 Mester og Galskap kan en kabel g\xE5 ut \xE9n kant og inn den motsatte. Galskap skjuler ogs\xE5 brikker med tre eller flere kabler."
+    - rid: 7277200757463711777
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "Du kan lukke spillet n\xE5r som helst. N\xE5r du kommer tilbake, fortsetter det fra samme sted."
+    - rid: 7277200757463711778
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Velg st\xF8rrelsen p\xE5 brettet i menyen. Hvert niv\xE5 og hver st\xF8rrelse har egne rekorder."
+    - rid: 7277200757463711779
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Velg tema
+    - rid: 7277200757463711780
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: Bruk dette temaet
+    - rid: 7277200757463711781
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klassisk
+    - rid: 7277200757463711782
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: Moderne, klassiske farger
+    - rid: 7277200757463711783
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gr\xF8nt, m\xF8rkt"
+    - rid: 7277200757463711784
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gr\xF8nt, lyst"
+    - rid: 7277200757463711785
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oransje og bl\xE5tt"
+    - rid: 7277200757463711786
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: "H\xF8y kontrast, m\xF8rkt"
+    - rid: 7277200757463711787
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: "H\xF8y kontrast, lyst"
+    - rid: 7277200757463711788
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Ravgul skjerm
+    - rid: 7277200757463711789
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gr\xF8nn fosfor"
+    - rid: 7277200757463711790
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: Tilpass farger
+    - rid: 7277200757463711791
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: Eget
+    - rid: 7277200757463711792
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: Tilpass farger
+    - rid: 7277200757463711793
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xE5 ut fra"
+    - rid: 7277200757463711794
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Farge
+    - rid: 7277200757463711795
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: Intensitet
+    - rid: 7277200757463711796
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: Lysstyrke
+    - rid: 7277200757463711797
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: Gjenopprett fargen
+    - rid: 7277200757463711798
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: Gjenopprett alle
+    - rid: 7277200757463711799
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: Gjenopprette alle? Trykk igjen
+    - rid: 7277200757463711800
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Ferdig
+    - rid: 7277200757463711801
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Bakgrunn
+    - rid: 7277200757463711802
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: Brikke
+    - rid: 7277200757463711803
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: Linjer mellom brikkene
+    - rid: 7277200757463711804
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE5st brikke"
+    - rid: 7277200757463711805
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: Tom brikke
+    - rid: 7277200757463711806
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hengel\xE5s"
+    - rid: 7277200757463711807
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: Tastaturets ramme
+    - rid: 7277200757463711808
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "Blink fra l\xE5st brikke"
+    - rid: 7277200757463711809
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Kabel med signal
+    - rid: 7277200757463711810
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Kabel uten signal
+    - rid: 7277200757463711811
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Data
+    - rid: 7277200757463711812
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: Omriss av dataene
+    - rid: 7277200757463711813
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: Gnister
+    - rid: 7277200757463711814
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gl\xF8den fra datamaskinen"
+    - rid: 7277200757463711815
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: Tilkoblet datamaskin
+    - rid: 7277200757463711816
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: Frakoblet datamaskin
+    - rid: 7277200757463711817
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: "Skjerm p\xE5"
+    - rid: 7277200757463711818
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: Skjerm av
+    - rid: 7277200757463711819
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: "Stolper p\xE5 skjermen"
+    - rid: 7277200757463711820
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Server
+    - rid: 7277200757463711821
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: Innsiden av serveren
+    - rid: 7277200757463711822
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: Serverlampe, tilkoblet
+    - rid: 7277200757463711823
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: Serverlampe, venter
+    - rid: 7277200757463711824
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII-grafikk
+    - rid: 7277200757463711825
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Taster
+    - rid: 7277200757463711826
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klikk p\xE5 en knapp for \xE5 velge tasten. Hver tast gj\xF8r bare \xE9n ting."
+    - rid: 7277200757463711827
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Trykk p\xE5 den nye tasten. Esc avbryter, og Delete fjerner tasten."
+    - rid: 7277200757463711828
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: '{key} var allerede i bruk og ble fjernet fra denne handlingen: {action}.'
+    - rid: 7277200757463711829
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: Gjenopprett standardtastene
+    - rid: 7277200757463711830
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: Gjenopprette alle? Trykk igjen
+    - rid: 7277200757463711831
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: Mellomrom
+    - rid: 7277200757463711832
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: Velg brikken over
+    - rid: 7277200757463711833
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: Velg brikken under
+    - rid: 7277200757463711834
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: Velg brikken til venstre
+    - rid: 7277200757463711835
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Velg brikken til h\xF8yre"
+    - rid: 7277200757463711836
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vri til h\xF8yre"
+    - rid: 7277200757463711837
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: Vri til venstre
+    - rid: 7277200757463711838
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE5s og l\xE5s opp"
+    - rid: 7277200757463711839
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Pause
+    - rid: 7277200757463711840
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC5pne menyen"

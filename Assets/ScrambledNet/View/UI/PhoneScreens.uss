@@ -114,6 +114,10 @@
     width: 48.8%;
 }
 
+.phone #languages-list .unity-scroll-view__content-container {
+    padding-right: 32px;
+}
+
 .phone .language-choice {
     width: 48.8%;
     min-height: 92px;

@@ -326,6 +326,19 @@ namespace ScrambledNet.View
         {
             afterLanguages = Current;
             Show(ScreenId.Languages);
+
+            // The list has no size until the screen is laid out, so wait before scrolling.
+            var list = root.Q<ScrollView>("languages-list");
+            list.schedule.Execute(() => ScrollToCurrentLanguage(list)).StartingIn(50);
+        }
+
+        static void ScrollToCurrentLanguage(ScrollView list)
+        {
+            VisualElement current = list.Query(null, "language-choice")
+                .Where(button => button.userData as Locale == LocalizationSettings.SelectedLocale)
+                .First();
+            if (current != null)
+                list.ScrollTo(current);
         }
 
         void ChooseLanguage(Locale locale)

@@ -1,0 +1,1030 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_tr
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: tr
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463450330
+  - rid: 7277200757463450331
+  - rid: 7277200757463450332
+  - rid: 7277200757463450333
+  - rid: 7277200757463450334
+  - rid: 7277200757463450335
+  - rid: 7277200757463450336
+  - rid: 7277200757463450337
+  - rid: 7277200757463450338
+  - rid: 7277200757463450339
+  - rid: 7277200757463450340
+  - rid: 7277200757463450341
+  - rid: 7277200757463450342
+  - rid: 7277200757463450343
+  - rid: 7277200757463450344
+  - rid: 7277200757463450345
+  - rid: 7277200757463450346
+  - rid: 7277200757463450347
+  - rid: 7277200757463450348
+  - rid: 7277200757463450349
+  - rid: 7277200757463450350
+  - rid: 7277200757463450351
+  - rid: 7277200757463450352
+  - rid: 7277200757463450353
+  - rid: 7277200757463450354
+  - rid: 7277200757463450355
+  - rid: 7277200757463450356
+  - rid: 7277200757463450357
+  - rid: 7277200757463450358
+  - rid: 7277200757463450359
+  - rid: 7277200757463450360
+  - rid: 7277200757463450361
+  - rid: 7277200757463450362
+  - rid: 7277200757463450363
+  - rid: 7277200757463450364
+  - rid: 7277200757463450365
+  - rid: 7277200757463450366
+  - rid: 7277200757463450367
+  - rid: 7277200757463450368
+  - rid: 7277200757463450369
+  - rid: 7277200757463450370
+  - rid: 7277200757463450371
+  - rid: 7277200757463450372
+  - rid: 7277200757463450373
+  - rid: 7277200757463450374
+  - rid: 7277200757463450375
+  - rid: 7277200757463450376
+  - rid: 7277200757463450377
+  - rid: 7277200757463450378
+  - rid: 7277200757463450379
+  - rid: 7277200757463450380
+  - rid: 7277200757463450381
+  - rid: 7277200757463450382
+  - rid: 7277200757463450383
+  - rid: 7277200757463450384
+  - rid: 7277200757463450385
+  - rid: 7277200757463450386
+  - rid: 7277200757463450387
+  - rid: 7277200757463450388
+  - rid: 7277200757463450389
+  - rid: 7277200757463450390
+  - rid: 7277200757463450391
+  - rid: 7277200757463450392
+  - rid: 7277200757463450393
+  - rid: 7277200757463450394
+  - rid: 7277200757463450395
+  - rid: 7277200757463450396
+  - rid: 7277200757463450397
+  - rid: 7277200757463450398
+  - rid: 7277200757463450399
+  - rid: 7277200757463450400
+  - rid: 7277200757463450401
+  - rid: 7277200757463450402
+  - rid: 7277200757463450403
+  - rid: 7277200757463450404
+  - rid: 7277200757463450405
+  - rid: 7277200757463450406
+  - rid: 7277200757463450407
+  - rid: 7277200757463450408
+  - rid: 7277200757463450409
+  - rid: 7277200757463450410
+  - rid: 7277200757463450411
+  - rid: 7277200757463450412
+  - rid: 7277200757463450413
+  - rid: 7277200757463450414
+  - rid: 7277200757463450415
+  - rid: 7277200757463450416
+  - rid: 7277200757463450417
+  - rid: 7277200757463450418
+  - rid: 7277200757463450419
+  - rid: 7277200757463450420
+  - rid: 7277200757463450421
+  - rid: 7277200757463450422
+  - rid: 7277200757463450423
+  - rid: 7277200757463450424
+  - rid: 7277200757463450425
+  - rid: 7277200757463450426
+  - rid: 7277200757463450427
+  - rid: 7277200757463450428
+  - rid: 7277200757463450429
+  - rid: 7277200757463450430
+  - rid: 7277200757463450431
+  - rid: 7277200757463450432
+  - rid: 7277200757463450433
+  - rid: 7277200757463450434
+  - rid: 7277200757463450435
+  - rid: 7277200757463450436
+  - rid: 7277200757463450437
+  - rid: 7277200757463450438
+  - rid: 7277200757463450439
+  - rid: 7277200757463450440
+  - rid: 7277200757463450441
+  - rid: 7277200757463450442
+  - rid: 7277200757463450443
+  - rid: 7277200757463450444
+  - rid: 7277200757463450445
+  - rid: 7277200757463450446
+  - rid: 7277200757463450447
+  - rid: 7277200757463450448
+  - rid: 7277200757463450449
+  - rid: 7277200757463450450
+  - rid: 7277200757463450451
+  - rid: 7277200757463450452
+  - rid: 7277200757463450453
+  - rid: 7277200757463450454
+  - rid: 7277200757463450455
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463450330
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: "{clicks} t\u0131klama"
+    - rid: 7277200757463450331
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Acemi
+    - rid: 7277200757463450332
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal
+    - rid: 7277200757463450333
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Uzman
+    - rid: 7277200757463450334
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Usta
+    - rid: 7277200757463450335
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC7\u0131lg\u0131n"
+    - rid: 7277200757463450336
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: "Men\xFC"
+    - rid: 7277200757463450337
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Devam et
+    - rid: 7277200757463450338
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Yeni oyun
+    - rid: 7277200757463450339
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "Seviye (yeni oyun ba\u015Flat\u0131r)"
+    - rid: 7277200757463450340
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Dil
+    - rid: 7277200757463450341
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kablolarda ve bilgisayarlarda verileri canland\u0131r"
+    - rid: 7277200757463450342
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Pencerede oyna
+    - rid: 7277200757463450343
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: Tam ekranda oyna
+    - rid: 7277200757463450344
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hakk\u0131nda"
+    - rid: 7277200757463450345
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC7\u0131k\u0131\u015F"
+    - rid: 7277200757463450346
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Karolar\u0131 d\xF6nd\xFCrerek t\xFCm terminalleri sunucuya ba\u011Fla.\n\nD\xF6nd\xFCrmek i\xE7in bir karoya dokun. Do\u011Fru oldu\u011Funu d\xFC\u015F\xFCnd\xFC\u011F\xFCnde kilitlemek i\xE7in bas\u0131l\u0131 tut."
+    - rid: 7277200757463450347
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u015Flamak i\xE7in dokun"
+    - rid: 7277200757463450348
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oyun duraklat\u0131ld\u0131"
+    - rid: 7277200757463450349
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: "Devam etmek i\xE7in dokun"
+    - rid: 7277200757463450350
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: Yeni kurallar
+    - rid: 7277200757463450351
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Usta seviyesinde tahtan\u0131n kenarlar\u0131 birbirine ba\u011Fl\u0131d\u0131r: sa\u011F kenardaki kablolar sol kenara, \xFCsttekiler alta ba\u011Flan\u0131r.\n\nD\xF6rt kablolu karolar da vard\u0131r."
+    - rid: 7277200757463450352
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC7\u0131lg\u0131n seviyesinde, Usta seviyesindeki gibi tahtan\u0131n kenarlar\u0131 birbirine ba\u011Fl\u0131d\u0131r. Ayr\u0131ca \xFC\xE7 veya d\xF6rt ba\u011Flant\u0131l\u0131 karolar\u0131n kablolar\u0131 g\xF6r\xFCnmez.\n\nBol \u015Fans!"
+    - rid: 7277200757463450353
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u015Fla"
+    - rid: 7277200757463450354
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kazand\u0131n!"
+    - rid: 7277200757463450355
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFCm a\u011F\u0131 {time} s\xFCrede, {clicks} t\u0131klamayla ba\u011Flad\u0131n."
+    - rid: 7277200757463450356
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares} karo artt\u0131!"
+    - rid: 7277200757463450357
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yeni bir oyun ba\u015Flat ya da bu tahtada denemeler yapmak i\xE7in devam et."
+    - rid: 7277200757463450358
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nUnity s\xFCr\xFCm\xFC: Bruno Drago\n\nAndroid i\xE7in Scrambled Net temel al\u0131nm\u0131\u015Ft\u0131r\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nAndi Peredri, Thomas Nagy ve Reinhold Kainhofer'in KNetWalk oyunundan esinlenilmi\u015Ftir\n\nGNU GPL s\xFCr\xFCm 2 lisansl\u0131 \xF6zg\xFCr yaz\u0131l\u0131m. Garanti verilmez."
+    - rid: 7277200757463450359
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: Kaynak kodu
+    - rid: 7277200757463450360
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: XUTI sitesi
+    - rid: 7277200757463450361
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Geri
+    - rid: 7277200757463450362
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ekran d\xF6nd\xFCrmeyi kilitle"
+    - rid: 7277200757463450363
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xD6zel boyut (sonraki oyun)"
+    - rid: 7277200757463450364
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\xFCtun: {columns} (en \xE7ok {max})"
+    - rid: 7277200757463450365
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sat\u0131r: {rows} (en \xE7ok {max})"
+    - rid: 7277200757463450366
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Ses
+    - rid: 7277200757463450367
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kapal\u0131"
+    - rid: 7277200757463450368
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u0131s\u0131k"
+    - rid: 7277200757463450369
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal
+    - rid: 7277200757463450370
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekorlar
+    - rid: 7277200757463450371
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hen\xFCz rekor yok. Listeye girmek i\xE7in otomatik \xE7\xF6z\xFCc\xFC olmadan bir tahta \xE7\xF6z."
+    - rid: 7277200757463450372
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Boyut
+    - rid: 7277200757463450373
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\u0131klama"
+    - rid: 7277200757463450374
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\xFCre"
+    - rid: 7277200757463450375
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: "{size} rekoru: {clicks} t\u0131klama ve {time}"
+    - rid: 7277200757463450376
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: "{size} i\xE7in yeni rekorlar: {clicks} t\u0131klama ve {time}!"
+    - rid: 7277200757463450377
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: "{size} i\xE7in yeni rekor: {clicks} t\u0131klama!"
+    - rid: 7277200757463450378
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: "{size} i\xE7in yeni rekor: {time}!"
+    - rid: 7277200757463450379
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Seviye
+    - rid: 7277200757463450380
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC7\xF6z (rekor say\u0131lmaz)"
+    - rid: 7277200757463450381
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC7\xF6zmeyi durdur"
+    - rid: 7277200757463450382
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Durdur
+    - rid: 7277200757463450383
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nas\u0131l oynan\u0131r"
+    - rid: 7277200757463450384
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFCm terminaller sunucuya ba\u011Flanana kadar karolar\u0131 d\xF6nd\xFCr."
+    - rid: 7277200757463450385
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\xF6nd\xFCrmek i\xE7in bir karoya t\u0131kla. Ayn\u0131 karoyu art arda d\xF6nd\xFCrmek tek t\u0131klama say\u0131l\u0131r."
+    - rid: 7277200757463450386
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\xF6nd\xFCrmek i\xE7in bir karoya dokun. Ayn\u0131 karoyu art arda d\xF6nd\xFCrmek tek t\u0131klama say\u0131l\u0131r."
+    - rid: 7277200757463450387
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Do\u011Fru duran bir karoyu kilitlemek i\xE7in sa\u011F d\xFC\u011Fmeye bas ya da sol d\xFC\u011Fmeyi bas\u0131l\u0131 tut. Kilidi a\xE7mak i\xE7in tekrarla."
+    - rid: 7277200757463450388
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Do\u011Fru duran bir karoyu kilitlemek i\xE7in bas\u0131l\u0131 tut. Kilidi a\xE7mak i\xE7in yeniden bas\u0131l\u0131 tut."
+    - rid: 7277200757463450389
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klavye: {move} karo se\xE7er. Sola d\xF6nd\xFCr: {back}. Sa\u011Fa d\xF6nd\xFCr: {turn}. Kilitle: {lock}. Duraklat: {pause}. Men\xFC: {menu}. De\u011Fi\u015Ftirmek i\xE7in Men\xFC > Tu\u015Flar b\xF6l\xFCm\xFCn\xFC a\xE7."
+    - rid: 7277200757463450390
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kenarlardan ba\u015Fla: Acemi'den Uzman'a kadar hi\xE7bir kablo tahtan\u0131n d\u0131\u015F\u0131na \xE7\u0131kmaz. Ayr\u0131ca iki terminal asla do\u011Frudan birbirine ba\u011Flanmaz."
+    - rid: 7277200757463450391
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Usta ve \xC7\u0131lg\u0131n seviyelerinde bir kablo bir kenardan \xE7\u0131k\u0131p kar\u015F\u0131 kenardan girebilir. \xC7\u0131lg\u0131n, \xFC\xE7 veya daha fazla kablolu karolar\u0131 da gizler."
+    - rid: 7277200757463450392
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oyunu istedi\u011Fin zaman kapatabilirsin. D\xF6nd\xFC\u011F\xFCnde ayn\u0131 yerden devam eder."
+    - rid: 7277200757463450393
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tahtan\u0131n boyutunu men\xFCden se\xE7. Her seviye ve boyutun kendi rekorlar\u0131 vard\u0131r."
+    - rid: 7277200757463450394
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tema se\xE7"
+    - rid: 7277200757463450395
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bu temay\u0131 kullan"
+    - rid: 7277200757463450396
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klasik
+    - rid: 7277200757463450397
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: Modern, klasik renkler
+    - rid: 7277200757463450398
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ye\u015Fil, koyu"
+    - rid: 7277200757463450399
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ye\u015Fil, a\xE7\u0131k"
+    - rid: 7277200757463450400
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: Turuncu ve mavi
+    - rid: 7277200757463450401
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: "Y\xFCksek kar\u015F\u0131tl\u0131k, koyu"
+    - rid: 7277200757463450402
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: "Y\xFCksek kar\u015F\u0131tl\u0131k, a\xE7\u0131k"
+    - rid: 7277200757463450403
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kehribar monit\xF6r"
+    - rid: 7277200757463450404
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ye\u015Fil fosfor"
+    - rid: 7277200757463450405
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: "Renkleri \xF6zelle\u015Ftir"
+    - rid: 7277200757463450406
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xD6zel"
+    - rid: 7277200757463450407
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: "Renkleri \xF6zelle\u015Ftir"
+    - rid: 7277200757463450408
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u015Flang\u0131\xE7"
+    - rid: 7277200757463450409
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Renk
+    - rid: 7277200757463450410
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yo\u011Funluk"
+    - rid: 7277200757463450411
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: "Parlakl\u0131k"
+    - rid: 7277200757463450412
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: Bu rengi geri al
+    - rid: 7277200757463450413
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFCm\xFCn\xFC geri al"
+    - rid: 7277200757463450414
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFCm\xFC geri al\u0131ns\u0131n m\u0131? Yeniden bas"
+    - rid: 7277200757463450415
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Bitti
+    - rid: 7277200757463450416
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Arka plan
+    - rid: 7277200757463450417
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: Karo
+    - rid: 7277200757463450418
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: "Karolar aras\u0131 \xE7izgiler"
+    - rid: 7277200757463450419
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: Kilitli karo
+    - rid: 7277200757463450420
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bo\u015F karo"
+    - rid: 7277200757463450421
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: Asma kilit
+    - rid: 7277200757463450422
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klavye \xE7er\xE7evesi"
+    - rid: 7277200757463450423
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kilitli karo parlamas\u0131"
+    - rid: 7277200757463450424
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Sinyalli kablo
+    - rid: 7277200757463450425
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Sinyalsiz kablo
+    - rid: 7277200757463450426
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Veri
+    - rid: 7277200757463450427
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: "Verinin d\u0131\u015F \xE7izgisi"
+    - rid: 7277200757463450428
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u0131v\u0131lc\u0131mlar"
+    - rid: 7277200757463450429
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bilgisayar\u0131n \u0131\u015F\u0131lt\u0131s\u0131"
+    - rid: 7277200757463450430
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u011Fl\u0131 bilgisayar"
+    - rid: 7277200757463450431
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u011Fl\u0131 olmayan bilgisayar"
+    - rid: 7277200757463450432
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: "A\xE7\u0131k ekran"
+    - rid: 7277200757463450433
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kapal\u0131 ekran"
+    - rid: 7277200757463450434
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ekrandaki \xE7ubuklar"
+    - rid: 7277200757463450435
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Sunucu
+    - rid: 7277200757463450436
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sunucunun i\xE7i"
+    - rid: 7277200757463450437
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sunucu \u0131\u015F\u0131\u011F\u0131, ba\u011Fl\u0131"
+    - rid: 7277200757463450438
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sunucu \u0131\u015F\u0131\u011F\u0131, bekliyor"
+    - rid: 7277200757463450439
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII grafikleri
+    - rid: 7277200757463450440
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tu\u015Flar"
+    - rid: 7277200757463450441
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tu\u015Funu se\xE7mek i\xE7in bir d\xFC\u011Fmeye t\u0131kla. Her tu\u015F yaln\u0131zca tek bir i\u015F yapar."
+    - rid: 7277200757463450442
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yeni tu\u015Fa bas. Esc iptal eder, Delete tu\u015Fu kald\u0131r\u0131r."
+    - rid: 7277200757463450443
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: "{key} zaten kullan\u0131l\u0131yordu ve \u015Fu eylemden kald\u0131r\u0131ld\u0131: {action}."
+    - rid: 7277200757463450444
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: "Varsay\u0131lan tu\u015Flara d\xF6n"
+    - rid: 7277200757463450445
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xFCm\xFC geri al\u0131ns\u0131n m\u0131? Yeniden bas"
+    - rid: 7277200757463450446
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bo\u015Fluk"
+    - rid: 7277200757463450447
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDCstteki karoyu se\xE7"
+    - rid: 7277200757463450448
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alttaki karoyu se\xE7"
+    - rid: 7277200757463450449
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: "Soldaki karoyu se\xE7"
+    - rid: 7277200757463450450
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sa\u011Fdaki karoyu se\xE7"
+    - rid: 7277200757463450451
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sa\u011Fa d\xF6nd\xFCr"
+    - rid: 7277200757463450452
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sola d\xF6nd\xFCr"
+    - rid: 7277200757463450453
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kilitle ve kilidi a\xE7"
+    - rid: 7277200757463450454
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Duraklat
+    - rid: 7277200757463450455
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: "Men\xFCy\xFC a\xE7"

@@ -1,0 +1,1030 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_fi
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: fi
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757463449700
+  - rid: 7277200757463449701
+  - rid: 7277200757463449702
+  - rid: 7277200757463449703
+  - rid: 7277200757463449704
+  - rid: 7277200757463449705
+  - rid: 7277200757463449706
+  - rid: 7277200757463449707
+  - rid: 7277200757463449708
+  - rid: 7277200757463449709
+  - rid: 7277200757463449710
+  - rid: 7277200757463449711
+  - rid: 7277200757463449712
+  - rid: 7277200757463449713
+  - rid: 7277200757463449714
+  - rid: 7277200757463449715
+  - rid: 7277200757463449716
+  - rid: 7277200757463449717
+  - rid: 7277200757463449718
+  - rid: 7277200757463449719
+  - rid: 7277200757463449720
+  - rid: 7277200757463449721
+  - rid: 7277200757463449722
+  - rid: 7277200757463449723
+  - rid: 7277200757463449724
+  - rid: 7277200757463449725
+  - rid: 7277200757463449726
+  - rid: 7277200757463449727
+  - rid: 7277200757463449728
+  - rid: 7277200757463449729
+  - rid: 7277200757463449730
+  - rid: 7277200757463449731
+  - rid: 7277200757463449732
+  - rid: 7277200757463449733
+  - rid: 7277200757463449734
+  - rid: 7277200757463449735
+  - rid: 7277200757463449736
+  - rid: 7277200757463449737
+  - rid: 7277200757463449738
+  - rid: 7277200757463449739
+  - rid: 7277200757463449740
+  - rid: 7277200757463449741
+  - rid: 7277200757463449742
+  - rid: 7277200757463449743
+  - rid: 7277200757463449744
+  - rid: 7277200757463449745
+  - rid: 7277200757463449746
+  - rid: 7277200757463449747
+  - rid: 7277200757463449748
+  - rid: 7277200757463449749
+  - rid: 7277200757463449750
+  - rid: 7277200757463449751
+  - rid: 7277200757463449752
+  - rid: 7277200757463449753
+  - rid: 7277200757463449754
+  - rid: 7277200757463449755
+  - rid: 7277200757463449756
+  - rid: 7277200757463449757
+  - rid: 7277200757463449758
+  - rid: 7277200757463449759
+  - rid: 7277200757463449760
+  - rid: 7277200757463449761
+  - rid: 7277200757463449762
+  - rid: 7277200757463449763
+  - rid: 7277200757463449764
+  - rid: 7277200757463449765
+  - rid: 7277200757463449766
+  - rid: 7277200757463449767
+  - rid: 7277200757463449768
+  - rid: 7277200757463449769
+  - rid: 7277200757463449770
+  - rid: 7277200757463449771
+  - rid: 7277200757463449772
+  - rid: 7277200757463449773
+  - rid: 7277200757463449774
+  - rid: 7277200757463449775
+  - rid: 7277200757463449776
+  - rid: 7277200757463449777
+  - rid: 7277200757463449778
+  - rid: 7277200757463449779
+  - rid: 7277200757463449780
+  - rid: 7277200757463449781
+  - rid: 7277200757463449782
+  - rid: 7277200757463449783
+  - rid: 7277200757463449784
+  - rid: 7277200757463449785
+  - rid: 7277200757463449786
+  - rid: 7277200757463449787
+  - rid: 7277200757463449788
+  - rid: 7277200757463449789
+  - rid: 7277200757463449790
+  - rid: 7277200757463449791
+  - rid: 7277200757463449792
+  - rid: 7277200757463449793
+  - rid: 7277200757463449794
+  - rid: 7277200757463449795
+  - rid: 7277200757463449796
+  - rid: 7277200757463449797
+  - rid: 7277200757463449798
+  - rid: 7277200757463449799
+  - rid: 7277200757463449800
+  - rid: 7277200757463449801
+  - rid: 7277200757463449802
+  - rid: 7277200757463449803
+  - rid: 7277200757463449804
+  - rid: 7277200757463449805
+  - rid: 7277200757463449806
+  - rid: 7277200757463449807
+  - rid: 7277200757463449808
+  - rid: 7277200757463449809
+  - rid: 7277200757463449810
+  - rid: 7277200757463449811
+  - rid: 7277200757463449812
+  - rid: 7277200757463449813
+  - rid: 7277200757463449814
+  - rid: 7277200757463449815
+  - rid: 7277200757463449816
+  - rid: 7277200757463449817
+  - rid: 7277200757463449818
+  - rid: 7277200757463449819
+  - rid: 7277200757463449820
+  - rid: 7277200757463449821
+  - rid: 7277200757463449822
+  - rid: 7277200757463449823
+  - rid: 7277200757463449824
+  - rid: 7277200757463449825
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757463449700
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: '{clicks:plural:{} napsautus|{} napsautusta}'
+    - rid: 7277200757463449701
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Aloittelija
+    - rid: 7277200757463449702
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Normaali
+    - rid: 7277200757463449703
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Ekspertti
+    - rid: 7277200757463449704
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Mestari
+    - rid: 7277200757463449705
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: Hulluus
+    - rid: 7277200757463449706
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Valikko
+    - rid: 7277200757463449707
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Jatka
+    - rid: 7277200757463449708
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Uusi peli
+    - rid: 7277200757463449709
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: Taso (aloittaa uuden pelin)
+    - rid: 7277200757463449710
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Kieli
+    - rid: 7277200757463449711
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Animoi data kaapeleissa ja tietokoneissa
+    - rid: 7277200757463449712
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Pelaa ikkunassa
+    - rid: 7277200757463449713
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pelaa koko n\xE4yt\xF6ll\xE4"
+    - rid: 7277200757463449714
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: Tietoja
+    - rid: 7277200757463449715
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: Lopeta
+    - rid: 7277200757463449716
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yhdist\xE4 kaikki p\xE4\xE4tteet palvelimeen k\xE4\xE4nt\xE4m\xE4ll\xE4 laattoja.\n\nK\xE4\xE4nn\xE4 laattaa napauttamalla. Lukitse se pit\xE4m\xE4ll\xE4 sit\xE4 painettuna, kun uskot sen olevan oikein."
+    - rid: 7277200757463449717
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: Aloita napauttamalla
+    - rid: 7277200757463449718
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: Peli on tauolla
+    - rid: 7277200757463449719
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: Jatka napauttamalla
+    - rid: 7277200757463449720
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uudet s\xE4\xE4nn\xF6t"
+    - rid: 7277200757463449721
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mestari-tasolla laudan reunat ovat yhteydess\xE4 toisiinsa: oikean reunan kaapelit jatkuvat vasemmassa reunassa ja yl\xE4reunan kaapelit alareunassa.\n\nMukana on my\xF6s nelj\xE4n kaapelin laattoja."
+    - rid: 7277200757463449722
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hulluus-tasolla laudan reunat ovat yhteydess\xE4 toisiinsa kuten Mestari-tasolla. Lis\xE4ksi kolmen tai nelj\xE4n liit\xE4nn\xE4n laattojen kaapelit ovat n\xE4kym\xE4tt\xF6mi\xE4.\n\nOnnea!"
+    - rid: 7277200757463449723
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Aloita
+    - rid: 7277200757463449724
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: Voitit!
+    - rid: 7277200757463449725
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Yhdistit koko verkon ajassa {time}. Tulos: {clicks:plural:{} napsautus|{} napsautusta}.'
+    - rid: 7277200757463449726
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares:plural:{} laatta|{} laattaa} j\xE4i yli!"
+    - rid: 7277200757463449727
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Aloita uusi peli tai jatka ja kokeile vapaasti t\xE4ll\xE4 laudalla."
+    - rid: 7277200757463449728
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nUnity-versio: Bruno Drago\n\nPerustuu Androidin Scrambled Net -peliin\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nInnoittajana KNetWalk, tekij\xE4t Andi Peredri, Thomas Nagy ja Reinhold Kainhofer\n\nVapaa ohjelmisto, lisenssi GNU GPL, versio 2. Ei takuuta."
+    - rid: 7277200757463449729
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE4hdekoodi"
+    - rid: 7277200757463449730
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: XUTIn sivusto
+    - rid: 7277200757463449731
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Takaisin
+    - rid: 7277200757463449732
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lukitse n\xE4yt\xF6n kierto"
+    - rid: 7277200757463449733
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: Oma koko (seuraava peli)
+    - rid: 7277200757463449734
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sarakkeet: {columns} (enint\xE4\xE4n {max})"
+    - rid: 7277200757463449735
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rivit: {rows} (enint\xE4\xE4n {max})"
+    - rid: 7277200757463449736
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4\xE4ni"
+    - rid: 7277200757463449737
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Ei
+    - rid: 7277200757463449738
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Hiljainen
+    - rid: 7277200757463449739
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normaali
+    - rid: 7277200757463449740
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: "Enn\xE4tykset"
+    - rid: 7277200757463449741
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ei viel\xE4 enn\xE4tyksi\xE4. Ratkaise lauta ilman automaattista ratkaisijaa, niin p\xE4\xE4set listalle."
+    - rid: 7277200757463449742
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Koko
+    - rid: 7277200757463449743
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: Napsautukset
+    - rid: 7277200757463449744
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Aika
+    - rid: 7277200757463449745
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: "Enn\xE4tys, {size}: {clicks:plural:{} napsautus|{} napsautusta} ja {time}"
+    - rid: 7277200757463449746
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uudet enn\xE4tykset, {size}: {clicks:plural:{} napsautus|{} napsautusta} ja {time}!"
+    - rid: 7277200757463449747
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uusi enn\xE4tys, {size}: {clicks:plural:{} napsautus|{} napsautusta}!"
+    - rid: 7277200757463449748
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uusi enn\xE4tys, {size}: {time}!"
+    - rid: 7277200757463449749
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Taso
+    - rid: 7277200757463449750
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ratkaise (ei enn\xE4tyst\xE4)"
+    - rid: 7277200757463449751
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: Lopeta ratkaiseminen
+    - rid: 7277200757463449752
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Seis
+    - rid: 7277200757463449753
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: Peliohje
+    - rid: 7277200757463449754
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE4\xE4nn\xE4 laattoja, kunnes kaikki p\xE4\xE4tteet ovat yhteydess\xE4 palvelimeen."
+    - rid: 7277200757463449755
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE4\xE4nn\xE4 laattaa napsauttamalla. Saman laatan useat per\xE4kk\xE4iset k\xE4\xE4nn\xF6t lasketaan yhdeksi napsautukseksi."
+    - rid: 7277200757463449756
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE4\xE4nn\xE4 laattaa napauttamalla. Saman laatan useat per\xE4kk\xE4iset k\xE4\xE4nn\xF6t lasketaan yhdeksi napsautukseksi."
+    - rid: 7277200757463449757
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lukitse oikein oleva laatta hiiren oikealla painikkeella tai pit\xE4m\xE4ll\xE4 vasenta painettuna. Avaa lukitus samalla tavalla."
+    - rid: 7277200757463449758
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lukitse oikein oleva laatta pit\xE4m\xE4ll\xE4 sit\xE4 painettuna. Avaa lukitus samalla tavalla."
+    - rid: 7277200757463449759
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xE4pp\xE4imist\xF6: {move} valitsee laatan. K\xE4\xE4nn\xE4 vasemmalle: {back}. K\xE4\xE4nn\xE4 oikealle: {turn}. Lukitse: {lock}. Tauko: {pause}. Valikko: {menu}. Vaihda: Valikko > N\xE4pp\xE4imet."
+    - rid: 7277200757463449760
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Aloita reunoista: tasoilla Aloittelija\u2013Ekspertti yksik\xE4\xE4n kaapeli ei mene laudan ulkopuolelle. Kaksi p\xE4\xE4tett\xE4 ei my\xF6sk\xE4\xE4n koskaan ole suoraan yhteydess\xE4 toisiinsa."
+    - rid: 7277200757463449761
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tasoilla Mestari ja Hulluus kaapeli voi menn\xE4 ulos yhdest\xE4 reunasta ja tulla sis\xE4\xE4n vastakkaisesta. Hulluus my\xF6s piilottaa laatat, joissa on v\xE4hint\xE4\xE4n kolme kaapelia."
+    - rid: 7277200757463449762
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: Voit sulkea pelin milloin tahansa. Kun palaat, se jatkuu samasta kohdasta.
+    - rid: 7277200757463449763
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Valitse laudan koko valikosta. Jokaisella tasolla ja koolla on omat enn\xE4tyksens\xE4."
+    - rid: 7277200757463449764
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Valitse teema
+    - rid: 7277200757463449765
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE4yt\xE4 t\xE4t\xE4 teemaa"
+    - rid: 7277200757463449766
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klassinen
+    - rid: 7277200757463449767
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Moderni, klassiset v\xE4rit"
+    - rid: 7277200757463449768
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vihre\xE4, tumma"
+    - rid: 7277200757463449769
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vihre\xE4, vaalea"
+    - rid: 7277200757463449770
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: Oranssi ja sininen
+    - rid: 7277200757463449771
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: Suuri kontrasti, tumma
+    - rid: 7277200757463449772
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: Suuri kontrasti, vaalea
+    - rid: 7277200757463449773
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: "Meripihkan\xE4ytt\xF6"
+    - rid: 7277200757463449774
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vihre\xE4 fosfori"
+    - rid: 7277200757463449775
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: "Muokkaa v\xE4rej\xE4"
+    - rid: 7277200757463449776
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: Oma
+    - rid: 7277200757463449777
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: "Muokkaa v\xE4rej\xE4"
+    - rid: 7277200757463449778
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: Pohjana
+    - rid: 7277200757463449779
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4ri"
+    - rid: 7277200757463449780
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: Voimakkuus
+    - rid: 7277200757463449781
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: Kirkkaus
+    - rid: 7277200757463449782
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palauta t\xE4m\xE4 v\xE4ri"
+    - rid: 7277200757463449783
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: Palauta kaikki
+    - rid: 7277200757463449784
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: Palautetaanko kaikki? Paina uudelleen
+    - rid: 7277200757463449785
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Valmis
+    - rid: 7277200757463449786
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: Tausta
+    - rid: 7277200757463449787
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: Laatta
+    - rid: 7277200757463449788
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: "Laattojen v\xE4liset viivat"
+    - rid: 7277200757463449789
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: Lukittu laatta
+    - rid: 7277200757463449790
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tyhj\xE4 laatta"
+    - rid: 7277200757463449791
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: Lukko
+    - rid: 7277200757463449792
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xE4pp\xE4imist\xF6n kehys"
+    - rid: 7277200757463449793
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lukitun laatan v\xE4l\xE4hdys"
+    - rid: 7277200757463449794
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: Kaapeli, jossa signaali
+    - rid: 7277200757463449795
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: Kaapeli ilman signaalia
+    - rid: 7277200757463449796
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Data
+    - rid: 7277200757463449797
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: "Datan \xE4\xE4riviiva"
+    - rid: 7277200757463449798
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kipin\xE4t"
+    - rid: 7277200757463449799
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: Tietokoneen hehku
+    - rid: 7277200757463449800
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: Yhdistetty tietokone
+    - rid: 7277200757463449801
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yhdist\xE4m\xE4t\xF6n tietokone"
+    - rid: 7277200757463449802
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xE4ytt\xF6 p\xE4\xE4ll\xE4"
+    - rid: 7277200757463449803
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xE4ytt\xF6 pois p\xE4\xE4lt\xE4"
+    - rid: 7277200757463449804
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palkit n\xE4yt\xF6ll\xE4"
+    - rid: 7277200757463449805
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Palvelin
+    - rid: 7277200757463449806
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: Palvelimen sisus
+    - rid: 7277200757463449807
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: Palvelimen valo, yhdistetty
+    - rid: 7277200757463449808
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: Palvelimen valo, odottaa
+    - rid: 7277200757463449809
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII-grafiikka
+    - rid: 7277200757463449810
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xE4pp\xE4imet"
+    - rid: 7277200757463449811
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Valitse n\xE4pp\xE4in napsauttamalla painiketta. Jokainen n\xE4pp\xE4in tekee vain yhden asian."
+    - rid: 7277200757463449812
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Paina uutta n\xE4pp\xE4int\xE4. Esc peruuttaa ja Delete poistaa n\xE4pp\xE4imen."
+    - rid: 7277200757463449813
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: "{key} oli jo k\xE4yt\xF6ss\xE4, ja se poistettiin toiminnosta: {action}."
+    - rid: 7277200757463449814
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: "Palauta oletusn\xE4pp\xE4imet"
+    - rid: 7277200757463449815
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: Palautetaanko kaikki? Paina uudelleen
+    - rid: 7277200757463449816
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4lily\xF6nti"
+    - rid: 7277200757463449817
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Valitse yl\xE4puolinen laatta"
+    - rid: 7277200757463449818
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: Valitse alapuolinen laatta
+    - rid: 7277200757463449819
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: Valitse vasen laatta
+    - rid: 7277200757463449820
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: Valitse oikea laatta
+    - rid: 7277200757463449821
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE4\xE4nn\xE4 oikealle"
+    - rid: 7277200757463449822
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\xE4\xE4nn\xE4 vasemmalle"
+    - rid: 7277200757463449823
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: Lukitse ja avaa lukitus
+    - rid: 7277200757463449824
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Tauko
+    - rid: 7277200757463449825
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: Avaa valikko

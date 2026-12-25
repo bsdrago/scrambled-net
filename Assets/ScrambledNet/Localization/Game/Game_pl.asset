@@ -1,0 +1,1030 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Game_pl
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: pl
+  m_SharedData: {fileID: 11400000, guid: 4ee8947c8272d1243ba1246204ba956c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 7277200757409186538
+  - rid: 7277200757409186539
+  - rid: 7277200757409186540
+  - rid: 7277200757409186541
+  - rid: 7277200757409186542
+  - rid: 7277200757409186543
+  - rid: 7277200757409186544
+  - rid: 7277200757409186545
+  - rid: 7277200757409186546
+  - rid: 7277200757409186547
+  - rid: 7277200757409186548
+  - rid: 7277200757409186549
+  - rid: 7277200757409186550
+  - rid: 7277200757409186551
+  - rid: 7277200757409186552
+  - rid: 7277200757409186553
+  - rid: 7277200757409186554
+  - rid: 7277200757409186555
+  - rid: 7277200757409186556
+  - rid: 7277200757409186557
+  - rid: 7277200757409186558
+  - rid: 7277200757409186559
+  - rid: 7277200757409186560
+  - rid: 7277200757409186561
+  - rid: 7277200757409186562
+  - rid: 7277200757409186563
+  - rid: 7277200757409186564
+  - rid: 7277200757409186565
+  - rid: 7277200757409186566
+  - rid: 7277200757409186567
+  - rid: 7277200757409186568
+  - rid: 7277200757409186569
+  - rid: 7277200757409186570
+  - rid: 7277200757409186571
+  - rid: 7277200757409186572
+  - rid: 7277200757409186573
+  - rid: 7277200757409186574
+  - rid: 7277200757409186575
+  - rid: 7277200757409186576
+  - rid: 7277200757409186577
+  - rid: 7277200757409186578
+  - rid: 7277200757409186579
+  - rid: 7277200757409186580
+  - rid: 7277200757409186581
+  - rid: 7277200757409186582
+  - rid: 7277200757409186583
+  - rid: 7277200757409186584
+  - rid: 7277200757409186585
+  - rid: 7277200757409186586
+  - rid: 7277200757409186587
+  - rid: 7277200757409186588
+  - rid: 7277200757409186589
+  - rid: 7277200757409186590
+  - rid: 7277200757409186591
+  - rid: 7277200757409186592
+  - rid: 7277200757409186593
+  - rid: 7277200757409186594
+  - rid: 7277200757409186595
+  - rid: 7277200757409186596
+  - rid: 7277200757409186597
+  - rid: 7277200757409186598
+  - rid: 7277200757409186599
+  - rid: 7277200757409186600
+  - rid: 7277200757409186601
+  - rid: 7277200757409186602
+  - rid: 7277200757409186603
+  - rid: 7277200757409186604
+  - rid: 7277200757409186605
+  - rid: 7277200757409186606
+  - rid: 7277200757409186607
+  - rid: 7277200757409186608
+  - rid: 7277200757409186609
+  - rid: 7277200757409186610
+  - rid: 7277200757409186611
+  - rid: 7277200757409186612
+  - rid: 7277200757409186613
+  - rid: 7277200757409186614
+  - rid: 7277200757409186615
+  - rid: 7277200757409186616
+  - rid: 7277200757409186617
+  - rid: 7277200757409186618
+  - rid: 7277200757409186619
+  - rid: 7277200757409186620
+  - rid: 7277200757409186621
+  - rid: 7277200757409186622
+  - rid: 7277200757409186623
+  - rid: 7277200757409186624
+  - rid: 7277200757409186625
+  - rid: 7277200757409186626
+  - rid: 7277200757409186627
+  - rid: 7277200757409186628
+  - rid: 7277200757409186629
+  - rid: 7277200757409186630
+  - rid: 7277200757409186631
+  - rid: 7277200757409186632
+  - rid: 7277200757409186633
+  - rid: 7277200757409186634
+  - rid: 7277200757409186635
+  - rid: 7277200757409186636
+  - rid: 7277200757409186637
+  - rid: 7277200757409186638
+  - rid: 7277200757409186639
+  - rid: 7277200757409186640
+  - rid: 7277200757409186641
+  - rid: 7277200757409186642
+  - rid: 7277200757409186643
+  - rid: 7277200757409186644
+  - rid: 7277200757409186645
+  - rid: 7277200757409186646
+  - rid: 7277200757409186647
+  - rid: 7277200757409186648
+  - rid: 7277200757409186649
+  - rid: 7277200757409186650
+  - rid: 7277200757409186651
+  - rid: 7277200757409186652
+  - rid: 7277200757409186653
+  - rid: 7277200757409186654
+  - rid: 7277200757409186655
+  - rid: 7277200757409186656
+  - rid: 7277200757409186657
+  - rid: 7277200757409186658
+  - rid: 7277200757409186659
+  - rid: 7277200757409186660
+  - rid: 7277200757409186661
+  - rid: 7277200757409186662
+  - rid: 7277200757409186663
+  references:
+    version: 2
+    RefIds:
+    - rid: 7277200757409186538
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577908183040
+        m_Metadata:
+          m_Items: []
+        m_Value: "{clicks:plural:{} klikni\u0119cie|{} klikni\u0119cia|{} klikni\u0119\u0107}"
+    - rid: 7277200757409186539
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377344
+        m_Metadata:
+          m_Items: []
+        m_Value: Nowicjusz
+    - rid: 7277200757409186540
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377345
+        m_Metadata:
+          m_Items: []
+        m_Value: Normalny
+    - rid: 7277200757409186541
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377346
+        m_Metadata:
+          m_Items: []
+        m_Value: Ekspert
+    - rid: 7277200757409186542
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377347
+        m_Metadata:
+          m_Items: []
+        m_Value: Mistrz
+    - rid: 7277200757409186543
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924167577912377348
+        m_Metadata:
+          m_Items: []
+        m_Value: "Szale\u0144stwo"
+    - rid: 7277200757409186544
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Menu
+    - rid: 7277200757409186545
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Kontynuuj
+    - rid: 7277200757409186546
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Nowa gra
+    - rid: 7277200757409186547
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "Poziom (rozpoczyna now\u0105 gr\u0119)"
+    - rid: 7277200757409186548
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\u0119zyk"
+    - rid: 7277200757409186549
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Animuj dane w kablach i komputerach
+    - rid: 7277200757409186550
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Graj w oknie
+    - rid: 7277200757409186551
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: "Graj na pe\u0142nym ekranie"
+    - rid: 7277200757409186552
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: O grze
+    - rid: 7277200757409186553
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wyjd\u017A"
+    - rid: 7277200757409186554
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Po\u0142\u0105cz wszystkie terminale z serwerem, obracaj\u0105c p\u0142ytki.\n\nDotknij p\u0142ytki, aby j\u0105 obr\xF3ci\u0107. Przytrzymaj j\u0105, aby j\u0105 zablokowa\u0107, gdy uznasz, \u017Ce jest ustawiona dobrze."
+    - rid: 7277200757409186555
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dotknij, aby zacz\u0105\u0107"
+    - rid: 7277200757409186556
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: Gra wstrzymana
+    - rid: 7277200757409186557
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dotknij, aby kontynuowa\u0107"
+    - rid: 7277200757409186558
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: Nowe zasady
+    - rid: 7277200757409186559
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "Na poziomie Mistrz kraw\u0119dzie planszy s\u0105 po\u0142\u0105czone: kable z prawej kraw\u0119dzi \u0142\u0105cz\u0105 si\u0119 z lew\u0105, a z g\xF3rnej z doln\u0105.\n\nS\u0105 te\u017C p\u0142ytki z czterema kablami."
+    - rid: 7277200757409186560
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "Na poziomie Szale\u0144stwo kraw\u0119dzie planszy s\u0105 po\u0142\u0105czone, tak jak na poziomie Mistrz. Dodatkowo kable p\u0142ytek z trzema lub czterema po\u0142\u0105czeniami s\u0105 niewidoczne.\n\nPowodzenia!"
+    - rid: 7277200757409186561
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Zacznij
+    - rid: 7277200757409186562
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: Wygrana!
+    - rid: 7277200757409186563
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ca\u0142a sie\u0107 po\u0142\u0105czona w czasie {time}. Wynik: {clicks:plural:{} klikni\u0119cie|{} klikni\u0119cia|{} klikni\u0119\u0107}."
+    - rid: 7277200757409186564
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares:plural:Zosta\u0142a {} p\u0142ytka|Zosta\u0142y {} p\u0142ytki|Zosta\u0142o {} p\u0142ytek}!"
+    - rid: 7277200757409186565
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zacznij now\u0105 gr\u0119 albo kontynuuj, aby poeksperymentowa\u0107 z t\u0105 plansz\u0105."
+    - rid: 7277200757409186566
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nWersja na Unity: Bruno Drago\n\nNa podstawie Scrambled Net na Androida\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nInspiracja: KNetWalk, autorzy: Andi Peredri, Thomas Nagy i Reinhold Kainhofer\n\nWolne oprogramowanie na licencji GNU GPL, wersja 2. Bez gwarancji."
+    - rid: 7277200757409186567
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kod \u017Ar\xF3d\u0142owy"
+    - rid: 7277200757409186568
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: Strona XUTI
+    - rid: 7277200757409186569
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wr\xF3\u0107"
+    - rid: 7277200757409186570
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: Zablokuj obracanie ekranu
+    - rid: 7277200757409186571
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299264
+        m_Metadata:
+          m_Items: []
+        m_Value: "W\u0142asny rozmiar (nast\u0119pna gra)"
+    - rid: 7277200757409186572
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299265
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Kolumny: {columns} (do {max})'
+    - rid: 7277200757409186573
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924195058908299266
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Wiersze: {rows} (do {max})'
+    - rid: 7277200757409186574
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\u017Awi\u0119k"
+    - rid: 7277200757409186575
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wy\u0142."
+    - rid: 7277200757409186576
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Cicho
+    - rid: 7277200757409186577
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normalnie
+    - rid: 7277200757409186578
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676224
+        m_Metadata:
+          m_Items: []
+        m_Value: Rekordy
+    - rid: 7277200757409186579
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676225
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nie ma jeszcze rekord\xF3w. Rozwi\u0105\u017C plansz\u0119 bez automatycznego rozwi\u0105zania, aby trafi\u0107 na list\u0119."
+    - rid: 7277200757409186580
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676226
+        m_Metadata:
+          m_Items: []
+        m_Value: Rozmiar
+    - rid: 7277200757409186581
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676227
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klikni\u0119cia"
+    - rid: 7277200757409186582
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676228
+        m_Metadata:
+          m_Items: []
+        m_Value: Czas
+    - rid: 7277200757409186583
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676229
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekord dla {size}: {clicks:plural:{} klikni\u0119cie|{} klikni\u0119cia|{} klikni\u0119\u0107} i {time}"
+    - rid: 7277200757409186584
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676230
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nowe rekordy dla {size}: {clicks:plural:{} klikni\u0119cie|{} klikni\u0119cia|{} klikni\u0119\u0107} i {time}!"
+    - rid: 7277200757409186585
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676231
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nowy rekord dla {size}: {clicks:plural:{} klikni\u0119cie|{} klikni\u0119cia|{} klikni\u0119\u0107}!"
+    - rid: 7277200757409186586
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924328891242676232
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Nowy rekord dla {size}: {time}!'
+    - rid: 7277200757409186587
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924329002291068928
+        m_Metadata:
+          m_Items: []
+        m_Value: Poziom
+    - rid: 7277200757409186588
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148928
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rozwi\u0105\u017C (bez rekordu)"
+    - rid: 7277200757409186589
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148929
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przerwij rozwi\u0105zywanie"
+    - rid: 7277200757409186590
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924333214945148930
+        m_Metadata:
+          m_Items: []
+        m_Value: Stop
+    - rid: 7277200757409186591
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701888
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jak gra\u0107"
+    - rid: 7277200757409186592
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701889
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obracaj p\u0142ytki, a\u017C wszystkie terminale po\u0142\u0105cz\u0105 si\u0119 z serwerem."
+    - rid: 7277200757409186593
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701890
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kliknij p\u0142ytk\u0119, aby j\u0105 obr\xF3ci\u0107. Kilka obrot\xF3w tej samej p\u0142ytki z rz\u0119du liczy si\u0119 jako jedno klikni\u0119cie."
+    - rid: 7277200757409186594
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701891
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dotknij p\u0142ytki, aby j\u0105 obr\xF3ci\u0107. Kilka obrot\xF3w tej samej p\u0142ytki z rz\u0119du liczy si\u0119 jako jedno klikni\u0119cie."
+    - rid: 7277200757409186595
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701892
+        m_Metadata:
+          m_Items: []
+        m_Value: "U\u017Cyj prawego przycisku lub przytrzymaj lewy, aby zablokowa\u0107 p\u0142ytk\u0119, kt\xF3ra jest ju\u017C ustawiona dobrze. Powt\xF3rz, aby j\u0105 odblokowa\u0107."
+    - rid: 7277200757409186596
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701893
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przytrzymaj p\u0142ytk\u0119, kt\xF3ra jest ju\u017C ustawiona dobrze, aby j\u0105 zablokowa\u0107. Przytrzymaj ponownie, aby j\u0105 odblokowa\u0107."
+    - rid: 7277200757409186597
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701894
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klawiatura: {move} \u2013 wyb\xF3r p\u0142ytki. Obr\xF3t w lewo: {back}. Obr\xF3t w prawo: {turn}. Blokada: {lock}. Pauza: {pause}. Menu: {menu}. Zmiana: Menu > Klawisze."
+    - rid: 7277200757409186598
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701895
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zacznij od kraw\u0119dzi: od poziomu Nowicjusz do Ekspert \u017Caden kabel nie wychodzi poza plansz\u0119. A dwa terminale nigdy nie s\u0105 po\u0142\u0105czone bezpo\u015Brednio."
+    - rid: 7277200757409186599
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701896
+        m_Metadata:
+          m_Items: []
+        m_Value: "Na poziomach Mistrz i Szale\u0144stwo kabel mo\u017Ce wyj\u015B\u0107 jedn\u0105 kraw\u0119dzi\u0105 i wej\u015B\u0107 przeciwleg\u0142\u0105. Szale\u0144stwo ukrywa te\u017C p\u0142ytki z trzema lub wi\u0119cej kablami."
+    - rid: 7277200757409186600
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701897
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gr\u0119 mo\u017Cesz zamkn\u0105\u0107 w ka\u017Cdej chwili. Po powrocie zacznie si\u0119 od tego samego miejsca."
+    - rid: 7277200757409186601
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924366293281701898
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wybierz rozmiar planszy w menu. Ka\u017Cdy poziom i rozmiar ma w\u0142asne rekordy."
+    - rid: 7277200757409186602
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872832
+        m_Metadata:
+          m_Items: []
+        m_Value: Wybierz motyw
+    - rid: 7277200757409186603
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872833
+        m_Metadata:
+          m_Items: []
+        m_Value: "U\u017Cyj tego motywu"
+    - rid: 7277200757409186604
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872834
+        m_Metadata:
+          m_Items: []
+        m_Value: Klasyczny
+    - rid: 7277200757409186605
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872835
+        m_Metadata:
+          m_Items: []
+        m_Value: Nowoczesny, klasyczne kolory
+    - rid: 7277200757409186606
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872836
+        m_Metadata:
+          m_Items: []
+        m_Value: Zielony, ciemny
+    - rid: 7277200757409186607
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872837
+        m_Metadata:
+          m_Items: []
+        m_Value: Zielony, jasny
+    - rid: 7277200757409186608
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pomara\u0144czowo-niebieski"
+    - rid: 7277200757409186609
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872839
+        m_Metadata:
+          m_Items: []
+        m_Value: Wysoki kontrast, ciemny
+    - rid: 7277200757409186610
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872840
+        m_Metadata:
+          m_Items: []
+        m_Value: Wysoki kontrast, jasny
+    - rid: 7277200757409186611
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872841
+        m_Metadata:
+          m_Items: []
+        m_Value: Bursztynowy monitor
+    - rid: 7277200757409186612
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924375836522872842
+        m_Metadata:
+          m_Items: []
+        m_Value: Zielony luminofor
+    - rid: 7277200757409186613
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691584
+        m_Metadata:
+          m_Items: []
+        m_Value: Dostosuj kolory
+    - rid: 7277200757409186614
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691585
+        m_Metadata:
+          m_Items: []
+        m_Value: "W\u0142asny"
+    - rid: 7277200757409186615
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691586
+        m_Metadata:
+          m_Items: []
+        m_Value: Dostosuj kolory
+    - rid: 7277200757409186616
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691587
+        m_Metadata:
+          m_Items: []
+        m_Value: Motyw bazowy
+    - rid: 7277200757409186617
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691588
+        m_Metadata:
+          m_Items: []
+        m_Value: Kolor
+    - rid: 7277200757409186618
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691589
+        m_Metadata:
+          m_Items: []
+        m_Value: Nasycenie
+    - rid: 7277200757409186619
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691590
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jasno\u015B\u0107"
+    - rid: 7277200757409186620
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691591
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przywr\xF3\u0107 ten kolor"
+    - rid: 7277200757409186621
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691592
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przywr\xF3\u0107 wszystkie"
+    - rid: 7277200757409186622
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691593
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przywr\xF3ci\u0107 wszystko? Naci\u015Bnij ponownie"
+    - rid: 7277200757409186623
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691594
+        m_Metadata:
+          m_Items: []
+        m_Value: Gotowe
+    - rid: 7277200757409186624
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691595
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\u0142o"
+    - rid: 7277200757409186625
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691596
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\u0142ytka"
+    - rid: 7277200757409186626
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691597
+        m_Metadata:
+          m_Items: []
+        m_Value: "Linie mi\u0119dzy p\u0142ytkami"
+    - rid: 7277200757409186627
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691598
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zablokowana p\u0142ytka"
+    - rid: 7277200757409186628
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691599
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pusta p\u0142ytka"
+    - rid: 7277200757409186629
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691600
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u0142\xF3dka"
+    - rid: 7277200757409186630
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691601
+        m_Metadata:
+          m_Items: []
+        m_Value: Ramka klawiatury
+    - rid: 7277200757409186631
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691602
+        m_Metadata:
+          m_Items: []
+        m_Value: "B\u0142ysk zablokowanej p\u0142ytki"
+    - rid: 7277200757409186632
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691603
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kabel z sygna\u0142em"
+    - rid: 7277200757409186633
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691604
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kabel bez sygna\u0142u"
+    - rid: 7277200757409186634
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691605
+        m_Metadata:
+          m_Items: []
+        m_Value: Dane
+    - rid: 7277200757409186635
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691606
+        m_Metadata:
+          m_Items: []
+        m_Value: Kontur danych
+    - rid: 7277200757409186636
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691607
+        m_Metadata:
+          m_Items: []
+        m_Value: Iskry
+    - rid: 7277200757409186637
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691608
+        m_Metadata:
+          m_Items: []
+        m_Value: "Po\u015Bwiata komputera"
+    - rid: 7277200757409186638
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691609
+        m_Metadata:
+          m_Items: []
+        m_Value: "Po\u0142\u0105czony komputer"
+    - rid: 7277200757409186639
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691610
+        m_Metadata:
+          m_Items: []
+        m_Value: "Od\u0142\u0105czony komputer"
+    - rid: 7277200757409186640
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691611
+        m_Metadata:
+          m_Items: []
+        m_Value: "W\u0142\u0105czony ekran"
+    - rid: 7277200757409186641
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691612
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wy\u0142\u0105czony ekran"
+    - rid: 7277200757409186642
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691613
+        m_Metadata:
+          m_Items: []
+        m_Value: Paski na ekranie
+    - rid: 7277200757409186643
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691614
+        m_Metadata:
+          m_Items: []
+        m_Value: Serwer
+    - rid: 7277200757409186644
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691615
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wn\u0119trze serwera"
+    - rid: 7277200757409186645
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691616
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lampka serwera, po\u0142\u0105czono"
+    - rid: 7277200757409186646
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924380917242691617
+        m_Metadata:
+          m_Items: []
+        m_Value: Lampka serwera, czekanie
+    - rid: 7277200757409186647
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: Grafika ASCII
+    - rid: 7277200757409186648
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Klawisze
+    - rid: 7277200757409186649
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kliknij przycisk, aby wybra\u0107 jego klawisz. Ka\u017Cdy klawisz robi tylko jedn\u0105 rzecz."
+    - rid: 7277200757409186650
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: "Naci\u015Bnij nowy klawisz. Esc anuluje, a Delete usuwa klawisz."
+    - rid: 7277200757409186651
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: "Klawisz {key} by\u0142 ju\u017C u\u017Cywany i zosta\u0142 usuni\u0119ty z czynno\u015Bci: {action}."
+    - rid: 7277200757409186652
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przywr\xF3\u0107 domy\u015Blne klawisze"
+    - rid: 7277200757409186653
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: "Przywr\xF3ci\u0107 wszystko? Naci\u015Bnij ponownie"
+    - rid: 7277200757409186654
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: Spacja
+    - rid: 7277200757409186655
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wybierz p\u0142ytk\u0119 powy\u017Cej"
+    - rid: 7277200757409186656
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wybierz p\u0142ytk\u0119 poni\u017Cej"
+    - rid: 7277200757409186657
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wybierz p\u0142ytk\u0119 po lewej"
+    - rid: 7277200757409186658
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wybierz p\u0142ytk\u0119 po prawej"
+    - rid: 7277200757409186659
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obr\xF3\u0107 w prawo"
+    - rid: 7277200757409186660
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: "Obr\xF3\u0107 w lewo"
+    - rid: 7277200757409186661
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: Zablokuj i odblokuj
+    - rid: 7277200757409186662
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Pauza
+    - rid: 7277200757409186663
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: "Otw\xF3rz menu"
