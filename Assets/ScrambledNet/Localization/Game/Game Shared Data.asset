@@ -219,27 +219,27 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 924328891242676224
     m_Key: menu.records
-    m_Flags: 1
+    m_Flags: 0
     m_Metadata:
       m_Items: []
   - m_Id: 924328891242676225
     m_Key: records.empty
-    m_Flags: 1
+    m_Flags: 0
     m_Metadata:
       m_Items: []
   - m_Id: 924328891242676226
     m_Key: records.size
-    m_Flags: 1
+    m_Flags: 0
     m_Metadata:
       m_Items: []
   - m_Id: 924328891242676227
     m_Key: records.clicks
-    m_Flags: 1
+    m_Flags: 0
     m_Metadata:
       m_Items: []
   - m_Id: 924328891242676228
     m_Key: records.time
-    m_Flags: 1
+    m_Flags: 0
     m_Metadata:
       m_Items: []
   - m_Id: 924328891242676229

@@ -153,26 +153,8 @@
     -unity-font-style: bold;
 }
 
-.language {
-    width: 260px;
-    margin: 0;
-    font-size: 19px;
-}
-
-.language .unity-base-popup-field__input {
-    height: 40px;
-    border-radius: 8px;
-    background-color: rgb(40, 48, 68);
-    border-color: rgb(70, 80, 100);
-    color: rgb(235, 238, 245);
-}
-
-.language .unity-base-popup-field__text {
-    overflow: visible;     /* Otherwise the theme cuts the bottom of letters such as g. */
-}
-
-.language .unity-base-popup-field__arrow {
-    -unity-background-image-tint-color: rgb(235, 238, 245);
+.row > .language {
+    min-width: 220px;
 }
 
 .new-record {
@@ -224,6 +206,7 @@
 /* Over the list, so that the columns stay under their titles. */
 #records-list .unity-scroll-view__vertical-scroller,
 #help-list .unity-scroll-view__vertical-scroller,
+#languages-list .unity-scroll-view__vertical-scroller,
 #theme-list .unity-scroll-view__vertical-scroller,
 #keys-list .unity-scroll-view__vertical-scroller,
 #colors-parts .unity-scroll-view__vertical-scroller {
@@ -237,11 +220,13 @@
 
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
+#languages-list .unity-scroller__low-button,
 #theme-list .unity-scroller__low-button,
 #keys-list .unity-scroller__low-button,
 #colors-parts .unity-scroller__low-button,
 #records-list .unity-scroller__high-button,
 #help-list .unity-scroller__high-button,
+#languages-list .unity-scroller__high-button,
 #theme-list .unity-scroller__high-button,
 #keys-list .unity-scroller__high-button,
 #colors-parts .unity-scroller__high-button {
@@ -250,6 +235,7 @@
 
 #records-list .unity-scroller__slider,
 #help-list .unity-scroller__slider,
+#languages-list .unity-scroller__slider,
 #theme-list .unity-scroller__slider,
 #keys-list .unity-scroller__slider,
 #colors-parts .unity-scroller__slider {
@@ -258,6 +244,7 @@
 
 #records-list .unity-base-slider__tracker,
 #help-list .unity-base-slider__tracker,
+#languages-list .unity-base-slider__tracker,
 #theme-list .unity-base-slider__tracker,
 #keys-list .unity-base-slider__tracker,
 #colors-parts .unity-base-slider__tracker {
@@ -267,6 +254,7 @@
 
 #records-list .unity-base-slider__dragger,
 #help-list .unity-base-slider__dragger,
+#languages-list .unity-base-slider__dragger,
 #theme-list .unity-base-slider__dragger,
 #keys-list .unity-base-slider__dragger,
 #colors-parts .unity-base-slider__dragger {
@@ -300,6 +288,7 @@
 
 /* The list shrinks and scrolls when it does not fit. */
 #help-list,
+#languages-list,
 #theme-list,
 #keys-list {
     flex-shrink: 1;
@@ -310,7 +299,7 @@
     flex-direction: row;
     flex-shrink: 0;
     align-items: center;
-    padding: 3px 14px 3px 4px;
+    padding: 3px 24px 3px 4px;
 }
 
 .help-text {
@@ -345,10 +334,21 @@
     background-size: contain;
 }
 
+#languages-list .unity-scroll-view__content-container,
 #theme-list .unity-scroll-view__content-container,
 #colors-parts .unity-scroll-view__content-container {
     flex-direction: row;
     flex-wrap: wrap;
+}
+
+/* Room for the scroller, that floats over the list. */
+#languages-list .unity-scroll-view__content-container,
+#theme-list .unity-scroll-view__content-container {
+    padding-right: 18px;
+}
+
+#first-language {
+    flex-shrink: 0;
 }
 
 .theme {
@@ -356,6 +356,12 @@
     margin: 4px 0.6%;
     padding: 6px;
     align-items: center;
+}
+
+.language-choice {
+    width: 32%;
+    margin: 4px 0.6%;
+    min-height: 52px;
 }
 
 .theme-strip {
@@ -367,6 +373,8 @@
 .theme-name {
     margin-top: 4px;
     font-size: 18px;
+    white-space: normal;
+    -unity-text-align: middle-center;
 }
 
 .colors-body {
@@ -409,6 +417,13 @@
     font-size: 19px;
     -unity-text-align: middle-center;
     color: rgb(235, 238, 245);
+}
+
+/* The code of the color never breaks in two lines. */
+#color-code {
+    flex-basis: auto;
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 .color-slider {

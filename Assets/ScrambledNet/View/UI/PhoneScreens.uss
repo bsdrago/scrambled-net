@@ -83,13 +83,9 @@
     min-height: 72px;
 }
 
-.phone .language {
-    width: 380px;
+.phone .row > .language {
+    min-width: 340px;
     font-size: 27px;
-}
-
-.phone .language .unity-base-popup-field__input {
-    height: 72px;
 }
 
 .phone .record-row {
@@ -118,6 +114,11 @@
     width: 48.8%;
 }
 
+.phone .language-choice {
+    width: 48.8%;
+    min-height: 92px;
+}
+
 .phone .theme-strip > .tile {
     width: 56px;
     height: 56px;
@@ -128,7 +129,7 @@
 }
 
 .phone .help-row {
-    padding: 8px 10px 8px 0;
+    padding: 8px 28px 8px 0;
 }
 
 .phone .help-text {
@@ -184,10 +185,6 @@
     min-height: 64px;
 }
 
-.phone-lying .language .unity-base-popup-field__input {
-    height: 64px;
-}
-
 /* The rows of the help go in two columns. */
 .phone-lying #help-list .unity-scroll-view__content-container {
     flex-direction: row;
@@ -208,6 +205,17 @@
 
 .phone-lying .theme {
     width: 32%;
+}
+
+.phone-lying .language-choice {
+    width: 32%;
+    min-height: 76px;
+}
+
+.phone-lying #theme-list {
+    min-height: 0;
+    flex-basis: 0;
+    flex-grow: 1;
 }
 
 .phone-lying .logo {

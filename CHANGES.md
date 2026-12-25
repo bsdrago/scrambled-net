@@ -27,7 +27,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 | Mouse | None | The right button also locks a tile |
 | Instructions | A long user's manual (*Help*) | One screen, *How to play*, with drawings made of the tiles. It shows only the controls that the device has |
 | Keyboard | Arrows and the keys above | Also WASD, and Esc for the menu. The player can change every key, except Esc, in Menu > Keys. The number keys 0, 4, 6 and 9 were left out |
-| Languages | English and Chinese (Simplified and Traditional), following the device | English and Portuguese, with a choice in the menu |
+| Languages | English and Chinese (Simplified and Traditional), following the device | Twelve: English, Portuguese, Spanish, French, Italian, German, Indonesian, Hindi, Japanese, Korean, and Simplified and Traditional Chinese. The first screen confirms the language, and the menu changes it |
 | Images | Tiles of 64 x 64 pixels | 256 x 256, rendered from the original SVG files. Tile backgrounds and pulses were redrawn |
 | Themes | One look | Ten, chosen the first time the game opens or later in the menu: the classic images, one made of text characters, and a modern drawing in eight sets of colors, among them two of high contrast, one in orange and blue for color blindness, and two that imitate old monitors. The player can also start from any of them, except the classic, and change the color of each of its 23 parts |
 | Data in the cables | Pulses, and a flash at the terminal | The same, with small sparks along the way. The option of the menu turns everything off |
@@ -37,7 +37,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 ### Not ported
 
 - The full user's manual (*Help*). Two of its hints are in *How to play*.
-- The Chinese translations.
+- The original Chinese texts. The Chinese of this version was written again.
 - The date of each record, and the command that resets all records.
 
 ### For developers
@@ -73,7 +73,7 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 | Mouse | Não havia | O botão direito também trava uma peça |
 | Instruções | Um manual longo (*Help*) | Uma tela, *Como jogar*, com desenhos feitos das peças. Ela mostra só os controles que o aparelho tem |
 | Teclado | Setas e as teclas acima | Também WASD, e Esc para o menu. O jogador pode trocar todas as teclas, menos Esc, em Menu > Teclas. As teclas 0, 4, 6 e 9 ficaram de fora |
-| Idiomas | Inglês e chinês (simplificado e tradicional), conforme o aparelho | Inglês e português, com escolha no menu |
+| Idiomas | Inglês e chinês (simplificado e tradicional), conforme o aparelho | Doze: inglês, português, espanhol, francês, italiano, alemão, indonésio, hindi, japonês, coreano e chinês simplificado e tradicional. A primeira tela confirma o idioma, e o menu o troca |
 | Imagens | Peças de 64 x 64 pixels | 256 x 256, geradas dos SVGs originais. Fundos das peças e pulsos foram redesenhados |
 | Temas | Um visual só | Dez, escolhidos na primeira abertura ou depois, no menu: as imagens clássicas, um feito de caracteres de texto e um desenho moderno em oito jogos de cores, entre eles dois de alto contraste, um em laranja e azul para daltonismo e dois que imitam monitores antigos. O jogador também pode partir de qualquer um deles, menos o clássico, e mudar a cor de cada uma das 23 partes |
 | Dados nos cabos | Pulsos e um clarão no terminal | O mesmo, com pequenas faíscas pelo caminho. A opção do menu desliga tudo |
@@ -83,7 +83,7 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 ### Não trazido
 
 - O manual completo do usuário (*Help*). Duas das dicas dele estão em *Como jogar*.
-- As traduções para o chinês.
+- Os textos originais em chinês. O chinês desta versão foi escrito de novo.
 - A data de cada recorde e o comando que apaga todos os recordes.
 
 ### Para desenvolvedores

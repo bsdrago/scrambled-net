@@ -15,6 +15,16 @@ MonoBehaviour:
   m_AvailableLocales:
   - rid: 7277200742937002036
   - rid: 7277200742937002037
+  - rid: 7277200742937002360
+  - rid: 7277200757013348965
+  - rid: 7277200757013348966
+  - rid: 7277200757013348967
+  - rid: 7277200757013348968
+  - rid: 7277200757013348969
+  - rid: 7277200757013348970
+  - rid: 7277200757013348971
+  - rid: 7277200757013348972
+  - rid: 7277200757013348973
   m_ProjectLocaleCode: en
   m_ResourceDatabase:
     rid: 7277200742937002032
@@ -400,16 +410,146 @@ MonoBehaviour:
       type: {class: ReferencedAssetProvider, ns: Unity.Localization.Providers, asm: UnityEngine.LocalizationRuntimeModule}
       data:
         m_ByAddress:
+        - key: Game_de
+          value: {fileID: 11400000, guid: 48ef61c1be61f6f4c887e5b2a6fcd1ca, type: 2}
         - key: Game_en
           value: {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
+        - key: Game_es
+          value: {fileID: 11400000, guid: 8591c7577e61f754f8c475ed6824d1f3, type: 2}
+        - key: Game_fr
+          value: {fileID: 11400000, guid: 981cc69ad296d964392c68b89fb130e4, type: 2}
+        - key: Game_hi
+          value: {fileID: 11400000, guid: fbe6dc2409bfbee4f84f3be0b53d7e12, type: 2}
+        - key: Game_id
+          value: {fileID: 11400000, guid: 2e03ba6fd4654b2438e0af1e9fee4e8c, type: 2}
+        - key: Game_it
+          value: {fileID: 11400000, guid: b394a54c5539b8f47b14296a5f06f46c, type: 2}
+        - key: Game_ja
+          value: {fileID: 11400000, guid: 4ed874e05b0ab6e40bce7a8cee3bea66, type: 2}
+        - key: Game_ko
+          value: {fileID: 11400000, guid: 15c5ff52621769149b53b3a02f7005f2, type: 2}
         - key: Game_pt
           value: {fileID: 11400000, guid: 68fb014fbe04d1e4bbaeae798f2eaba1, type: 2}
+        - key: Game_zh-Hans
+          value: {fileID: 11400000, guid: f0323b2b34c52b8439a32300b14bf8de, type: 2}
+        - key: Game_zh-Hant
+          value: {fileID: 11400000, guid: de953ac10cea4b84dbb322a321942f6d, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_de
+          value: {fileID: 11400000, guid: 48ef61c1be61f6f4c887e5b2a6fcd1ca, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_en
           value: {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_es
+          value: {fileID: 11400000, guid: 8591c7577e61f754f8c475ed6824d1f3, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_fr
+          value: {fileID: 11400000, guid: 981cc69ad296d964392c68b89fb130e4, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_hi
+          value: {fileID: 11400000, guid: fbe6dc2409bfbee4f84f3be0b53d7e12, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_id
+          value: {fileID: 11400000, guid: 2e03ba6fd4654b2438e0af1e9fee4e8c, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_it
+          value: {fileID: 11400000, guid: b394a54c5539b8f47b14296a5f06f46c, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_ja
+          value: {fileID: 11400000, guid: 4ed874e05b0ab6e40bce7a8cee3bea66, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_ko
+          value: {fileID: 11400000, guid: 15c5ff52621769149b53b3a02f7005f2, type: 2}
         - key: d8ec139d5c2a7a74590d8e5bef92cd81_pt
           value: {fileID: 11400000, guid: 68fb014fbe04d1e4bbaeae798f2eaba1, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_zh-Hans
+          value: {fileID: 11400000, guid: f0323b2b34c52b8439a32300b14bf8de, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_zh-Hant
+          value: {fileID: 11400000, guid: de953ac10cea4b84dbb322a321942f6d, type: 2}
         m_OwnedAddresses:
+        - Game_de
         - Game_en
+        - Game_es
+        - Game_fr
+        - Game_hi
+        - Game_id
+        - Game_it
+        - Game_ja
+        - Game_ko
         - Game_pt
+        - Game_zh-Hans
+        - Game_zh-Hant
+        - d8ec139d5c2a7a74590d8e5bef92cd81_de
         - d8ec139d5c2a7a74590d8e5bef92cd81_en
+        - d8ec139d5c2a7a74590d8e5bef92cd81_es
+        - d8ec139d5c2a7a74590d8e5bef92cd81_fr
+        - d8ec139d5c2a7a74590d8e5bef92cd81_hi
+        - d8ec139d5c2a7a74590d8e5bef92cd81_id
+        - d8ec139d5c2a7a74590d8e5bef92cd81_it
+        - d8ec139d5c2a7a74590d8e5bef92cd81_ja
+        - d8ec139d5c2a7a74590d8e5bef92cd81_ko
         - d8ec139d5c2a7a74590d8e5bef92cd81_pt
+        - d8ec139d5c2a7a74590d8e5bef92cd81_zh-Hans
+        - d8ec139d5c2a7a74590d8e5bef92cd81_zh-Hant
+    - rid: 7277200742937002360
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: es
+        m_LocaleName: "Espa\xF1ol"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348965
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: fr
+        m_LocaleName: "Fran\xE7ais"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348966
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: it
+        m_LocaleName: Italiano
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348967
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: de
+        m_LocaleName: Deutsch
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348968
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: id
+        m_LocaleName: Bahasa Indonesia
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348969
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: zh-Hans
+        m_LocaleName: "\u7B80\u4F53\u4E2D\u6587"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348970
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: zh-Hant
+        m_LocaleName: "\u7E41\u9AD4\u4E2D\u6587"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348971
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: ja
+        m_LocaleName: "\u65E5\u672C\u8A9E"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348972
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: ko
+        m_LocaleName: "\uD55C\uAD6D\uC5B4"
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200757013348973
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: hi
+        m_LocaleName: "\u0939\u093F\u0928\u094D\u0926\u0940"
+        m_FallbackCode: 
+        m_Enabled: 1

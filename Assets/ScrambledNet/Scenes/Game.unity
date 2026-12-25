@@ -903,6 +903,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ScrambledNet.View::ScrambledNet.View.FontWarmUp
   source: {fileID: 12800000, guid: 2a87c6bfbf6dd0c4c91780e7596aab57, type: 3}
+  languageFonts:
+  - language: zh-Hans
+    source: {fileID: 12800000, guid: 3ca7680a1db35a54bb7574241ff88f6e, type: 3}
+  - language: zh-Hant
+    source: {fileID: 12800000, guid: b1b1225488b66dd47a83015885ee324c, type: 3}
+  - language: ja
+    source: {fileID: 12800000, guid: 662a4de020c23e548b43b07491fc4742, type: 3}
+  - language: ko
+    source: {fileID: 12800000, guid: f741de9fb151c284393d06c2eec7ebbf, type: 3}
+  - language: hi
+    source: {fileID: 12800000, guid: e0189346902e531459ff461128e9e0fc, type: 3}
 --- !u!1 &1976465676
 GameObject:
   m_ObjectHideFlags: 0

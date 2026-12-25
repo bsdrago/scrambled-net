@@ -16,6 +16,16 @@ MonoBehaviour:
   m_Tables:
   - {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
   - {fileID: 11400000, guid: 68fb014fbe04d1e4bbaeae798f2eaba1, type: 2}
+  - {fileID: 11400000, guid: 8591c7577e61f754f8c475ed6824d1f3, type: 2}
+  - {fileID: 11400000, guid: 981cc69ad296d964392c68b89fb130e4, type: 2}
+  - {fileID: 11400000, guid: b394a54c5539b8f47b14296a5f06f46c, type: 2}
+  - {fileID: 11400000, guid: 48ef61c1be61f6f4c887e5b2a6fcd1ca, type: 2}
+  - {fileID: 11400000, guid: 2e03ba6fd4654b2438e0af1e9fee4e8c, type: 2}
+  - {fileID: 11400000, guid: f0323b2b34c52b8439a32300b14bf8de, type: 2}
+  - {fileID: 11400000, guid: de953ac10cea4b84dbb322a321942f6d, type: 2}
+  - {fileID: 11400000, guid: 4ed874e05b0ab6e40bce7a8cee3bea66, type: 2}
+  - {fileID: 11400000, guid: 15c5ff52621769149b53b3a02f7005f2, type: 2}
+  - {fileID: 11400000, guid: fbe6dc2409bfbee4f84f3be0b53d7e12, type: 2}
   m_ProviderId: Unity.Localization.Providers.ReferencedAssetProvider
   m_Extensions: []
   references:

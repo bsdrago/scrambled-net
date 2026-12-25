@@ -202,6 +202,8 @@ namespace ScrambledNet.View
                 screens.CloseColors();
             else if (screens.Current == ScreenId.Keys)
                 screens.CloseKeys();
+            else if (screens.Current == ScreenId.Languages)
+                screens.CloseLanguages();
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Records)

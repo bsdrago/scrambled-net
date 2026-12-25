@@ -1,4 +1,4 @@
-<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:loc="Unity.Localization" xmlns:lui="Unity.Localization.UI">
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:loc="Unity.Localization">
     <Style src="GameScreens.uss" />
     <Style src="PhoneScreens.uss" />
 
@@ -101,7 +101,7 @@
                             <loc:LocalizedString property="text" table="Game" entry="menu.language" />
                         </Bindings>
                     </ui:Label>
-                    <lui:LanguageDropdown name="menu-language" class="language" />
+                    <ui:Button name="menu-language" class="button choice language" />
                 </ui:VisualElement>
                 <ui:VisualElement class="row option">
                     <ui:Label class="caption option-text">
@@ -403,6 +403,15 @@
                     <loc:LocalizedString property="text" table="Game" entry="menu.theme" />
                 </Bindings>
             </ui:Label>
+            <!-- Only the first time: later, the language is in the menu. -->
+            <ui:VisualElement name="first-language" class="row option hidden">
+                <ui:Label class="caption">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.language" />
+                    </Bindings>
+                </ui:Label>
+                <ui:Button name="themes-language" class="button choice language" />
+            </ui:VisualElement>
             <ui:ScrollView name="theme-list" horizontal-scroller-visibility="Hidden" />
             <ui:VisualElement class="row">
                 <ui:Button name="themes-colors" class="button">
@@ -506,6 +515,23 @@
                     </Bindings>
                 </ui:Button>
             </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <!-- GameScreens creates one button for each language of the project. -->
+    <ui:VisualElement name="languages" class="screen hidden">
+        <ui:VisualElement class="box help-box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.language" />
+                </Bindings>
+            </ui:Label>
+            <ui:ScrollView name="languages-list" horizontal-scroller-visibility="Hidden" />
+            <ui:Button name="languages-back" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                </Bindings>
+            </ui:Button>
         </ui:VisualElement>
     </ui:VisualElement>
 

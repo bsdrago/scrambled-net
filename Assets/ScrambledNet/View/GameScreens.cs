@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -78,6 +78,8 @@ namespace ScrambledNet.View
         KeyBindings keyBindings;
         KeyEditor keyEditor;
         ScreenId afterThemes = ScreenId.Menu;
+        ScreenId afterLanguages = ScreenId.Menu;
+        bool isFirstTime;
         Rect phoneArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
@@ -169,6 +171,7 @@ namespace ScrambledNet.View
             OnClick("help-back", () => Show(ScreenId.Menu));
             OnClick("about-back", () => Show(ScreenId.Menu));
             OnClick("keys-back", CloseKeys);
+            SetUpLanguages();
 
             root.Q<Label>("victory-text").SetBinding("text", victoryText);
             root.Q<Label>("victory-spares").SetBinding("text", sparesText);
@@ -302,6 +305,49 @@ namespace ScrambledNet.View
             _ => "win.best"
         };
 
+        // Each language is written in itself, so that anyone finds their own.
+        void SetUpLanguages()
+        {
+            var list = root.Q("languages-list");
+            foreach (Locale locale in LocalizationSettings.Instance.AvailableLocales)
+            {
+                var button = new Button(() => ChooseLanguage(locale)) { text = locale.LocaleName, userData = locale };
+                button.AddToClassList("button");
+                button.AddToClassList("language-choice");
+                list.Add(button);
+            }
+
+            OnClick("menu-language", ShowLanguages);
+            OnClick("themes-language", ShowLanguages);
+            OnClick("languages-back", CloseLanguages);
+        }
+
+        void ShowLanguages()
+        {
+            afterLanguages = Current;
+            Show(ScreenId.Languages);
+        }
+
+        void ChooseLanguage(Locale locale)
+        {
+            LocalizationSettings.SelectedLocale = locale;
+            CloseLanguages();
+        }
+
+        public void CloseLanguages()
+        {
+            Show(afterLanguages);
+        }
+
+        void RefreshLanguage()
+        {
+            Locale current = LocalizationSettings.SelectedLocale;
+            root.Q<Button>("menu-language").text = current.LocaleName;
+            root.Q<Button>("themes-language").text = current.LocaleName;
+            root.Query<Button>(null, "language-choice").ForEach(
+                button => button.EnableInClassList(CurrentClass, button.userData == current));
+        }
+
         // One button for each theme, with a sample of the board.
         void SetUpThemes()
         {
@@ -327,7 +373,8 @@ namespace ScrambledNet.View
             list.Add(button);
         }
 
-        // The first time the game opens, the player chooses the theme before anything else.
+        // The first time the game opens, the player confirms the language of the device
+        // and chooses the theme before anything else.
         public void ShowFirst(ScreenId screen)
         {
             if (Settings.themeId != "")
@@ -336,6 +383,7 @@ namespace ScrambledNet.View
                 return;
             }
             afterThemes = screen;
+            isFirstTime = true;
             Show(ScreenId.Themes);
         }
 
@@ -349,6 +397,7 @@ namespace ScrambledNet.View
         {
             Settings.themeId = CurrentTheme.Id;
             SaveStore.WriteSettings(Settings);
+            isFirstTime = false;
             Show(afterThemes);
         }
 
@@ -575,7 +624,9 @@ namespace ScrambledNet.View
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
             SetVisible("menu-keys", !UnityEngine.Device.Application.isMobilePlatform);
+            SetVisible("first-language", isFirstTime);
             SetVisible("size-choice", Settings.isSizeCustom);
+            RefreshLanguage();
             RefreshSize();
             RefreshSolverButtons();
             RefreshDisplayButtons();

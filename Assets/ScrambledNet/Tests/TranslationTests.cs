@@ -15,6 +15,8 @@ using NUnit.Framework;
 using Unity.Localization;
 using Unity.Localization.Editor;
 using UnityEditor;
+using UnityEngine;
+using UnityEngine.TextCore.Text;
 
 namespace ScrambledNet.Tests
 {
@@ -43,6 +45,31 @@ namespace ScrambledNet.Tests
 
             string original = GetText(collection, LocalizationEditorSettings.ActiveSettings.ProjectLocale, key);
             Assert.That(GetVariables(text), Is.EquivalentTo(GetVariables(original)));
+        }
+
+        // The small fonts only have the letters of the texts. If this fails after a text changes,
+        // run ArtSource/make_fonts.py again.
+        [Test]
+        public void Fonts_HaveEveryLetterOfTheTexts()
+        {
+            const string folder = "Assets/ScrambledNet/View/UI/Fonts/";
+            foreach (Locale locale in LocalizationEditorSettings.ActiveSettings.AvailableLocales)
+            {
+                var fonts = new List<Font> { AssetDatabase.LoadAssetAtPath<Font>(folder + "LiberationSans.ttf") };
+                var other = AssetDatabase.LoadAssetAtPath<Font>($"{folder}NotoSans-{locale.Code}.ttf");
+                if (other != null)
+                    fonts.Add(other);
+
+                List<FontAsset> assets = fonts.Select(FontAsset.CreateFontAsset).ToList();
+                string letters = string.Concat(FindCollections()
+                    .SelectMany(collection => collection.SharedData.Entries,
+                        (collection, entry) => GetText(collection, locale, entry.Key))
+                    .Append(locale.LocaleName));
+                string missing = string.Concat(letters.Distinct().Where(letter => !char.IsControl(letter)
+                    && !assets.Any(asset => asset.TryGetGlyphIndex(letter, out _))));
+                assets.ForEach(UnityEngine.Object.DestroyImmediate);
+                Assert.That(missing, Is.Empty, locale.Code);
+            }
         }
 
         // A key mistyped in a screen would only appear as an empty text during the game.
