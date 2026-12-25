@@ -1,0 +1,121 @@
+// Scrambled Net - Unity port
+// Copyright (C) 2026 Bruno Drago
+//
+// This program is free software; you can redistribute it and/or modify
+// it under the terms of the GNU General Public License version 2
+// as published by the Free Software Foundation (see LICENSE).
+//
+// This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
+
+using ScrambledNet.Core;
+using Unity.Localization;
+using Unity.SmartStrings.PersistentVariables;
+using UnityEngine;
+using UnityEngine.UIElements;
+
+namespace ScrambledNet.View
+{
+    /// <summary>The bar at the top: clicks, level, time and language.</summary>
+    [RequireComponent(typeof(PanelRenderer))]
+    public sealed class StatusBar : MonoBehaviour
+    {
+        const string Table = "Game";
+
+        readonly LocalizedString clicksText = new LocalizedString();
+        readonly LocalizedString levelText = new LocalizedString();
+        readonly IntVariable clicks = new IntVariable();
+
+        PanelRenderer panel;
+        Label clicksLabel;
+        Label levelLabel;
+        Label timeLabel;
+        SkillLevel? shownLevel;
+        int shownSeconds;
+        int uiVersion;
+
+        void Awake()
+        {
+            // The variable is the {clicks} of the text in the table.
+            clicksText.LocalVariables.Add(clicks, "clicks");
+            clicksText.SetReference(Table, "status.clicks");
+
+            panel = GetComponent<PanelRenderer>();
+            panel.RegisterUIReloadCallback(OnUIReload);
+        }
+
+        void OnDestroy()
+        {
+            panel.UnregisterUIReloadCallback(OnUIReload);
+            clicksText.StringChanged -= OnClicksTextChanged;
+            levelText.StringChanged -= OnLevelTextChanged;
+        }
+
+        // Called when the screen is ready, and again if its UXML is edited during Play.
+        void OnUIReload(PanelRenderer panelRenderer, VisualElement root, int version)
+        {
+            // Same version: the elements are still the ones we already know.
+            if (uiVersion == version)
+                return;
+            uiVersion = version;
+
+            clicksLabel = root.Q<Label>("clicks");
+            levelLabel = root.Q<Label>("level");
+            timeLabel = root.Q<Label>("time");
+            shownSeconds = -1;
+
+            // Called now and again whenever the language changes.
+            clicksText.StringChanged -= OnClicksTextChanged;
+            levelText.StringChanged -= OnLevelTextChanged;
+            clicksText.StringChanged += OnClicksTextChanged;
+            levelText.StringChanged += OnLevelTextChanged;
+        }
+
+        // Called every frame, but creates a text only when its value changes.
+        public void Render(GameSession session)
+        {
+            if (timeLabel == null)
+                return;     // The screen is not ready yet.
+
+            if (clicks.Value != session.Clicks)
+            {
+                clicks.Value = session.Clicks;
+                clicksText.RefreshString();
+            }
+
+            if (shownLevel != session.Level)
+            {
+                shownLevel = session.Level;
+                levelText.SetReference(Table, GetLevelKey(session.Level));
+            }
+
+            int seconds = (int)session.ElapsedTime;
+            if (shownSeconds != seconds)
+            {
+                shownSeconds = seconds;
+                timeLabel.text = $"{seconds / 60:00}:{seconds % 60:00}";
+            }
+        }
+
+        void OnClicksTextChanged(string text)
+        {
+            clicksLabel.text = text;
+        }
+
+        void OnLevelTextChanged(string text)
+        {
+            levelLabel.text = text;
+        }
+
+        static string GetLevelKey(SkillLevel level)
+        {
+            switch (level)
+            {
+                case SkillLevel.Novice: return "level.novice";
+                case SkillLevel.Normal: return "level.normal";
+                case SkillLevel.Expert: return "level.expert";
+                case SkillLevel.Master: return "level.master";
+                default: return "level.insane";
+            }
+        }
+    }
+}

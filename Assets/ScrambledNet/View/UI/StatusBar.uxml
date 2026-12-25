@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:loc="Unity.Localization.UI">
+    <Style src="StatusBar.uss" />
+    <ui:VisualElement class="status-bar">
+        <ui:Label name="clicks" class="status-text" />
+        <ui:Label name="level" class="status-text status-level" />
+        <ui:Label name="time" class="status-text" />
+        <!-- Not focusable: Enter and Space belong to the board. -->
+        <loc:LanguageDropdown name="language" class="status-language" focusable="false" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -683,7 +683,8 @@ PlayerSettings:
   il2cppStacktraceInformation: {}
   managedStrippingLevel: {}
   incrementalIl2cppBuild: {}
-  invariantGlobalization: {}
+  invariantGlobalization:
+    WebGL: 0
   suppressCommonWarnings: 1
   allowUnsafeCode: 0
   useDeterministicCompilation: 1

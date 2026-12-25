@@ -18,6 +18,7 @@ namespace ScrambledNet.View
         [SerializeField] BoardView boardView;
         [SerializeField] BoardInput boardInput;
         [SerializeField] SignalView signalView;
+        [SerializeField] StatusBar statusBar;
 
         [Header("For testing, until the menu exists")]
         [SerializeField] SkillLevel level = SkillLevel.Novice;
@@ -60,6 +61,7 @@ namespace ScrambledNet.View
         {
             session.Tick(Time.deltaTime);
             boardView.Render(session.IsSolved);
+            statusBar.Render(session);
             signalView.Render(session.State == GameState.Running ? Time.deltaTime : 0f);
         }
 

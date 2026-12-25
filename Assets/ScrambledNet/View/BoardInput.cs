@@ -16,6 +16,7 @@ using System;
 using ScrambledNet.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
@@ -29,6 +30,7 @@ namespace ScrambledNet.View
 
         [SerializeField] BoardView boardView;
         [SerializeField] InputActionAsset actions;
+        [SerializeField] PanelRenderer screens;
 
         public event Action<Cell, int> TurnRequested;
         public event Action<Cell> LockRequested;
@@ -42,6 +44,7 @@ namespace ScrambledNet.View
         InputAction turnCounterclockwise;
         InputAction toggleLock;
 
+        VisualElement screensRoot;
         Board board;
         Cell pressedCell;
         Cell focusedCell;
@@ -58,6 +61,19 @@ namespace ScrambledNet.View
             turnClockwise = keys.FindAction("TurnClockwise", true);
             turnCounterclockwise = keys.FindAction("TurnCounterclockwise", true);
             toggleLock = keys.FindAction("ToggleLock", true);
+
+            screens.RegisterUIReloadCallback(OnScreensReload);
+        }
+
+        void OnDestroy()
+        {
+            if (screens != null)
+                screens.UnregisterUIReloadCallback(OnScreensReload);
+        }
+
+        void OnScreensReload(PanelRenderer panelRenderer, VisualElement root, int version)
+        {
+            screensRoot = root;
         }
 
         void OnEnable()
@@ -94,6 +110,7 @@ namespace ScrambledNet.View
         void ReadPointer(Pointer pointer)
         {
             if (pointer.press.wasPressedThisFrame
+                && !IsOverScreens(pointer.position.ReadValue())
                 && boardView.TryGetCell(pointer.position.ReadValue(), out Cell cell))
             {
                 pressedCell = cell;
@@ -122,6 +139,18 @@ namespace ScrambledNet.View
                 LockRequested?.Invoke(pressedCell);
                 pressedCell = null;     // Lifting the finger no longer counts as a tap.
             }
+        }
+
+        // Without this, choosing an item of a menu would also turn the cell behind it.
+        bool IsOverScreens(Vector2 screenPosition)
+        {
+            IPanel panel = screensRoot?.panel;
+            if (panel == null)
+                return false;
+
+            // The y axis of UI Toolkit grows downward.
+            screenPosition.y = Screen.height - screenPosition.y;
+            return panel.Pick(RuntimePanelUtils.ScreenToPanel(panel, screenPosition)) != null;
         }
 
         void ReadKeys()

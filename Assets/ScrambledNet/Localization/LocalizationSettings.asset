@@ -1,0 +1,415 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19400, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: LocalizationSettings
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.LocalizationSettings
+  m_AvailableLocales:
+  - rid: 7277200742937002036
+  - rid: 7277200742937002037
+  m_ProjectLocaleCode: en
+  m_ResourceDatabase:
+    rid: 7277200742937002032
+  m_StartupSelectors:
+  - rid: 7277200742937002038
+  - rid: 7277200742937002039
+  - rid: 7277200742937002040
+  m_PreferredLoading: 1
+  m_SmartStringsSettings: {fileID: 0}
+  m_PreloadBehavior: 1
+  m_PreloadTables: []
+  m_AppleAppInfo:
+    m_ShortName:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+    m_DisplayName:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+    m_CameraUsageDescription:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+    m_MicrophoneUsageDescription:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+    m_LocationUsageDescription:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+    m_UserTrackingUsageDescription:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+  m_AndroidAppInfo:
+    m_DisplayName:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: 00000000000000000000000000000000
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
+    m_LegacyIcons:
+      m_Low:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_Medium:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_High:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_ExtraHigh:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_ExtraExtraHigh:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_ExtraExtraExtraHigh:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+    m_RoundIcons:
+      m_Low:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_Medium:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_High:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_ExtraHigh:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_ExtraExtraHigh:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+      m_ExtraExtraExtraHigh:
+        m_TableReference:
+          m_TableCollectionName: 
+          m_TableCollectionNameGuid: 00000000000000000000000000000000
+        m_LocaleOverride:
+          m_Code: 
+        m_EnableFallback: 1
+        m_TableEntryReference:
+          m_KeyId: 0
+          m_Key: 
+    m_AdaptiveIcons:
+      m_Background:
+        m_Low:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_Medium:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_High:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_ExtraHigh:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_ExtraExtraHigh:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_ExtraExtraExtraHigh:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+      m_Foreground:
+        m_Low:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_Medium:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_High:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_ExtraHigh:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_ExtraExtraHigh:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+        m_ExtraExtraExtraHigh:
+          m_TableReference:
+            m_TableCollectionName: 
+            m_TableCollectionNameGuid: 00000000000000000000000000000000
+          m_LocaleOverride:
+            m_Code: 
+          m_EnableFallback: 1
+          m_TableEntryReference:
+            m_KeyId: 0
+            m_Key: 
+  m_DeferInitialization: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 7277200742937002032
+      type: {class: ResourceDatabase, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_AssetProvider:
+          m_Providers:
+          - rid: 7277200742937002041
+          m_Selected:
+            rid: -2
+    - rid: 7277200742937002036
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: en
+        m_LocaleName: English
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 7277200742937002037
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: pt
+        m_LocaleName: "Portugu\xEAs"
+        m_FallbackCode: en
+        m_Enabled: 1
+    - rid: 7277200742937002038
+      type: {class: CommandLineLocaleSelector, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_CommandLineArgument: -language=
+    - rid: 7277200742937002039
+      type: {class: PlayerPrefLocaleSelector, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_PlayerPreferenceKey: selected-locale
+    - rid: 7277200742937002040
+      type: {class: SystemLocaleSelector, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data: 
+    - rid: 7277200742937002041
+      type: {class: ReferencedAssetProvider, ns: Unity.Localization.Providers, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_ByAddress:
+        - key: Game_en
+          value: {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
+        - key: Game_pt
+          value: {fileID: 11400000, guid: 68fb014fbe04d1e4bbaeae798f2eaba1, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_en
+          value: {fileID: 11400000, guid: 6ea0be0ecabf6c843ae1ba43bdd11d2c, type: 2}
+        - key: d8ec139d5c2a7a74590d8e5bef92cd81_pt
+          value: {fileID: 11400000, guid: 68fb014fbe04d1e4bbaeae798f2eaba1, type: 2}
+        m_OwnedAddresses:
+        - Game_en
+        - Game_pt
+        - d8ec139d5c2a7a74590d8e5bef92cd81_en
+        - d8ec139d5c2a7a74590d8e5bef92cd81_pt
