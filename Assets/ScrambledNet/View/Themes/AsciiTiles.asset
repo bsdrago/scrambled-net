@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f470da5317e97046b3eb7871564d8d8, type: 3}
+  m_Name: AsciiTiles
+  m_EditorClassIdentifier: ScrambledNet.View::ScrambledNet.View.TileSprites
+  isWhite: 1
+  connectedCables:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: c9922f3b71e5edc4792e05c98991e0f3, type: 3}
+  - {fileID: 21300000, guid: 47ede0f3cb7677a4d8e9f9013cc793a9, type: 3}
+  - {fileID: 21300000, guid: 5f82587ed40c0e047b7cde0fe9cca857, type: 3}
+  - {fileID: 21300000, guid: 40ac77409b1533b4ba38ab94a693ba63, type: 3}
+  - {fileID: 21300000, guid: 731789dafead9e641ae956fc50dbb346, type: 3}
+  - {fileID: 21300000, guid: df99e12be1bb3c74e8821afed1faef83, type: 3}
+  - {fileID: 21300000, guid: 519b2b2c86c18264a860d7617f538f52, type: 3}
+  - {fileID: 21300000, guid: 8392c03bc4a8f094ca9154988c0516e5, type: 3}
+  - {fileID: 21300000, guid: 0cf57a63c24d4804aa6e84c316bdf192, type: 3}
+  - {fileID: 21300000, guid: f7eec9b243e8d8d4bb110b6cde756b52, type: 3}
+  - {fileID: 21300000, guid: aa1c68f1f63fb074fbfb6d94128248af, type: 3}
+  - {fileID: 21300000, guid: 8ee61122c8314a340ab704feb20f2291, type: 3}
+  - {fileID: 21300000, guid: 3fb0b92cb94d4b240901e46f41c1edc5, type: 3}
+  - {fileID: 21300000, guid: 413d51cb603ee2a4dbad05a2acd575ca, type: 3}
+  - {fileID: 21300000, guid: 2fcba99558269d746b38dd67310e8930, type: 3}
+  disconnectedCables:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: b580faba145d6bb4eb579d2a4c55a423, type: 3}
+  - {fileID: 21300000, guid: 12f89a2d3e38e844e95d436983c6e7da, type: 3}
+  - {fileID: 21300000, guid: 90677a1c0d1fcaf46b38286c9930ffc6, type: 3}
+  - {fileID: 21300000, guid: bbeda4b0ee6ce854693a148ce8741b08, type: 3}
+  - {fileID: 21300000, guid: 08430d8d013c52941b2b4eccb0a1baa7, type: 3}
+  - {fileID: 21300000, guid: be884f43ef8b1aa4490e9e1568a7fb9b, type: 3}
+  - {fileID: 21300000, guid: b84af58e21e575c4f949aa10b6b19f11, type: 3}
+  - {fileID: 21300000, guid: 9114b891b8743de4cae46edd47acd38a, type: 3}
+  - {fileID: 21300000, guid: b85072f23d800ff4a8c6754b3fb1fda7, type: 3}
+  - {fileID: 21300000, guid: c5457cca8d8e1ec48822f56fa5060f26, type: 3}
+  - {fileID: 21300000, guid: a27d94f51762407459536b47dbcd678e, type: 3}
+  - {fileID: 21300000, guid: 408bc0678ae964748ab67ceb1e035ca5, type: 3}
+  - {fileID: 21300000, guid: ea852e11e94d4714a95a519eb93c5af5, type: 3}
+  - {fileID: 21300000, guid: 513451e43f146fe4b946add49ea3e72b, type: 3}
+  - {fileID: 21300000, guid: 5ba588bf547065b44a99e4260a4e982f, type: 3}
+  normalTile: {fileID: 21300000, guid: 4b6ac0e0dd13c0a4695534c895ce177f, type: 3}
+  lockedTile: {fileID: 21300000, guid: 4b6ac0e0dd13c0a4695534c895ce177f, type: 3}
+  emptyTile: {fileID: 21300000, guid: 4b6ac0e0dd13c0a4695534c895ce177f, type: 3}
+  padlock: {fileID: 21300000, guid: 3d1d1507beb2c8a429086ed74746d843, type: 3}
+  focus: {fileID: 21300000, guid: c08eb55bb94d52a45b248787ff74b574, type: 3}
+  terminalOff:
+  - sprite: {fileID: 21300000, guid: 8e5bb63c2bcb5294dbade87f4e7f467e, type: 3}
+    part: 17
+  - sprite: {fileID: 21300000, guid: 3c31126b2aa9bd9449c6cb6751eb2bfb, type: 3}
+    part: 15
+  - sprite: {fileID: 21300000, guid: 493ade19a5f3138438d29a015f0f165a, type: 3}
+    part: 15
+  terminalOn:
+  - sprite: {fileID: 21300000, guid: 8e5bb63c2bcb5294dbade87f4e7f467e, type: 3}
+    part: 16
+  - sprite: {fileID: 21300000, guid: 3c31126b2aa9bd9449c6cb6751eb2bfb, type: 3}
+    part: 14
+  - sprite: {fileID: 21300000, guid: dda70740f7da6ea4fbcd25a1eadcbcdf, type: 3}
+    part: 18
+  server:
+  - sprite: {fileID: 21300000, guid: 8e5bb63c2bcb5294dbade87f4e7f467e, type: 3}
+    part: 20
+  - sprite: {fileID: 21300000, guid: 4046a3b33647fbb44b99a35df87cdfdd, type: 3}
+    part: 19
+  - sprite: {fileID: 21300000, guid: 9f9b5e8fd875cdf4e80312c122335ad7, type: 3}
+    part: 22
+  serverSolved:
+  - sprite: {fileID: 21300000, guid: 8e5bb63c2bcb5294dbade87f4e7f467e, type: 3}
+    part: 20
+  - sprite: {fileID: 21300000, guid: 4046a3b33647fbb44b99a35df87cdfdd, type: 3}
+    part: 19
+  - sprite: {fileID: 21300000, guid: 9f9b5e8fd875cdf4e80312c122335ad7, type: 3}
+    part: 21
+  pulse:
+  - sprite: {fileID: 21300000, guid: ae424906c56b1e84bbf9b15c0997629d, type: 3}
+    part: 11
+  - sprite: {fileID: 21300000, guid: aa93dd6203cee694796a5f1c97e3988b, type: 3}
+    part: 10
+  pulseGrey:
+  - sprite: {fileID: 21300000, guid: ae424906c56b1e84bbf9b15c0997629d, type: 3}
+    part: 1
+  - sprite: {fileID: 21300000, guid: aa93dd6203cee694796a5f1c97e3988b, type: 3}
+    part: 9
+  glow: {fileID: 21300000, guid: 005e9cea998f29846b18ac6f69fa7d5b, type: 3}
+  shine:
+  - {fileID: 21300000, guid: 0a5697e79f4db2048a9ebb6ef4ce72bf, type: 3}
+  - {fileID: 21300000, guid: 631849dd40ab3f5489aa853e61d49f74, type: 3}
+  - {fileID: 21300000, guid: c783da362a256b04db06b16b19331cac, type: 3}
+  - {fileID: 21300000, guid: 6e6041cad87eeeb45b8201e046fd9bf9, type: 3}
+  - {fileID: 21300000, guid: 1a01f872760e58a468c00b4755e41eaf, type: 3}
+  - {fileID: 21300000, guid: 95ea326bf60b9c5418c578b7b7ca08bb, type: 3}
+  - {fileID: 21300000, guid: 07799b0d798b0de48ba649b017d687db, type: 3}
+  - {fileID: 21300000, guid: d2598891e0e7295418c063a2440eb0cc, type: 3}

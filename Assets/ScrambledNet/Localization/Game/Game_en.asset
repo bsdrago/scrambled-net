@@ -126,6 +126,7 @@ MonoBehaviour:
   - rid: 7277200742937002276
   - rid: 7277200742937002277
   - rid: 7277200742937002278
+  - rid: 7277200742937002317
   references:
     version: 2
     RefIds:
@@ -901,3 +902,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Server light, waiting
+    - rid: 7277200742937002317
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: ASCII graphics

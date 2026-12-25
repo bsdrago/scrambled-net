@@ -45,6 +45,7 @@ namespace ScrambledNet.Editor
             FillClassic();
             FillModern("ModernTiles", "_off");
             FillModern("ContrastTiles", "_thin");
+            FillAscii();
             AssetDatabase.SaveAssets();
         }
 
@@ -145,6 +146,57 @@ namespace ScrambledNet.Editor
             };
             tiles.glow = LoadSprite("Modern/glow");
             FillShine(tiles);
+        }
+
+        // White images too, made of characters. The state shows in the characters, not only in the color.
+        static void FillAscii()
+        {
+            TileSprites tiles = LoadTiles("AsciiTiles");
+            tiles.isWhite = true;
+            FillCables(tiles.connectedCables, "Ascii/", "");
+            FillCables(tiles.disconnectedCables, "Ascii/", "_off");
+            tiles.normalTile = LoadSprite("Ascii/tile");
+            tiles.lockedTile = tiles.normalTile;
+            tiles.emptyTile = tiles.normalTile;
+            tiles.padlock = LoadSprite("Ascii/lock");
+            tiles.focus = LoadSprite("Ascii/focus");
+            tiles.terminalOff = new[]
+            {
+                Layer("Ascii/device_back", ThemePart.ScreenOff),
+                Layer("Ascii/terminal_frame", ThemePart.FrameOff),
+                Layer("Ascii/terminal_off", ThemePart.FrameOff)
+            };
+            tiles.terminalOn = new[]
+            {
+                Layer("Ascii/device_back", ThemePart.ScreenOn),
+                Layer("Ascii/terminal_frame", ThemePart.FrameOn),
+                Layer("Ascii/terminal_on", ThemePart.Bars)
+            };
+            tiles.server = CreateAsciiServer(ThemePart.LedWait);
+            tiles.serverSolved = CreateAsciiServer(ThemePart.LedOn);
+            tiles.pulse = new[]
+            {
+                Layer("Ascii/data_back", ThemePart.DataEdge),
+                Layer("Ascii/data", ThemePart.Data)
+            };
+            tiles.pulseGrey = new[]
+            {
+                Layer("Ascii/data_back", ThemePart.Tile),
+                Layer("Ascii/data", ThemePart.CableOff)
+            };
+            tiles.glow = LoadSprite("Modern/glow");
+            for (int i = 0; i < tiles.shine.Length; i++)
+                tiles.shine[i] = LoadSprite("Ascii/shine" + i);
+        }
+
+        static TileLayer[] CreateAsciiServer(ThemePart letter)
+        {
+            return new[]
+            {
+                Layer("Ascii/device_back", ThemePart.ServerRack),
+                Layer("Ascii/server_frame", ThemePart.ServerFrame),
+                Layer("Ascii/server_letter", letter)
+            };
         }
 
         static TileLayer[] CreateServer(ThemePart otherLeds)

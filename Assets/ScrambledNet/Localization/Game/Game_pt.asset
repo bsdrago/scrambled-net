@@ -126,6 +126,7 @@ MonoBehaviour:
   - rid: 7277200742937002310
   - rid: 7277200742937002311
   - rid: 7277200742937002312
+  - rid: 7277200742937002318
   references:
     version: 2
     RefIds:
@@ -892,3 +893,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Luz do servidor, em espera
+    - rid: 7277200742937002318
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924383335363805184
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gr\xE1ficos ASCII"

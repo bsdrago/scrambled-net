@@ -11,7 +11,9 @@ using NUnit.Framework;
 using ScrambledNet.View;
 using Unity.Localization.Editor;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace ScrambledNet.Tests
 {
@@ -37,8 +39,28 @@ namespace ScrambledNet.Tests
         [Test]
         public void Ids_AreUnique()
         {
-            Assert.That(AllThemes().Count(), Is.EqualTo(9));
+            Assert.That(AllThemes().Count(), Is.EqualTo(10));
             Assert.That(AllThemes().Select(theme => theme.Id), Is.Unique);
+        }
+
+        // An empty place in the list stops the game when it opens.
+        [Test]
+        public void TheGame_OffersEveryTheme()
+        {
+            Scene scene = EditorSceneManager.OpenPreviewScene("Assets/ScrambledNet/Scenes/Game.unity");
+            try
+            {
+                GameScreens screens = scene.GetRootGameObjects()
+                    .Select(item => item.GetComponentInChildren<GameScreens>(true)).First(item => item != null);
+                SerializedProperty list = new SerializedObject(screens).FindProperty("themes");
+                var offered = Enumerable.Range(0, list.arraySize)
+                    .Select(i => list.GetArrayElementAtIndex(i).objectReferenceValue);
+                Assert.That(offered, Is.EquivalentTo(AllThemes()));
+            }
+            finally
+            {
+                EditorSceneManager.ClosePreviewScene(scene);
+            }
         }
 
         [TestCaseSource(nameof(AllThemes))]

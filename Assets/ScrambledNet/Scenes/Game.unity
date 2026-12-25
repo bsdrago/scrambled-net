@@ -811,6 +811,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: adbfd2c2eb931924882bfee723a34e80, type: 2}
   - {fileID: 11400000, guid: f738fee3afedfa743a77ff1c03868a07, type: 2}
   - {fileID: 11400000, guid: 6069ca72104375e45b6333534f108f51, type: 2}
+  - {fileID: 11400000, guid: 79464c422f15aa64a97770c884f7bc6f, type: 2}
 --- !u!1931382934 &1840659281
 PanelRenderer:
   m_ObjectHideFlags: 0
