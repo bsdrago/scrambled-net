@@ -149,6 +149,15 @@ def make_frame():
     return Image.fromarray(np.dstack([red, alpha]).astype(np.uint8), "RGBA")
 
 
+def make_shine(progress):
+    """One frame of the band of light that crosses a cell from corner to corner."""
+    y, x = np.mgrid[0:SIZE, 0:SIZE]
+    distance = np.abs(x + y - progress * 2 * SIZE) / np.sqrt(2)
+    alpha = np.clip(1 - distance / 34, 0, 1) ** 0.7 * 235
+    white = np.ones((SIZE, SIZE, 3)) * 255
+    return Image.fromarray(np.dstack([white, alpha]).astype(np.uint8), "RGBA")
+
+
 def main():
     render_svgs(sys.argv[1])
     save(make_paper((214, 216, 241), 26), "Tiles", "tile")
@@ -158,6 +167,8 @@ def main():
     save(make_ball((74, 216, 81), (74, 216, 81), 20), "Pulses", "pulse")
     save(make_ball((150, 150, 150), (56, 56, 56), 20), "Pulses", "pulse_grey")
     save(make_glow(), "Pulses", "glow")
+    for i in range(8):
+        save(make_shine((i + 0.5) / 8), "Shine", f"shine{i}")
 
 
 if __name__ == "__main__":

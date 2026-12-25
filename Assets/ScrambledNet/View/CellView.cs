@@ -17,12 +17,26 @@ using UnityEngine;
 
 namespace ScrambledNet.View
 {
-    /// <summary>Draws one cell. It keeps no state: it only shows what the Cell says.</summary>
+    /// <summary>
+    /// Draws one cell. The rules stay in the Cell; only the shine, which is
+    /// just a visual effect, is controlled here.
+    /// </summary>
     public sealed class CellView : MonoBehaviour
     {
+        const float ShineDuration = 0.2f;
+
         [SerializeField] SpriteRenderer tile;     // Order 0: background.
         [SerializeField] SpriteRenderer cable;    // Order 1: the only one that turns.
-        [SerializeField] SpriteRenderer device;   // Order 2: server or terminal.
+        [SerializeField] SpriteRenderer device;   // Order 3: server or terminal. The pulses are 2.
+        [SerializeField] SpriteRenderer shine;    // Order 4: passes over the device.
+
+        float shineTime = ShineDuration;
+
+        // A band of light crosses the cell.
+        public void Shine()
+        {
+            shineTime = 0f;
+        }
 
         public void Render(Cell cell, TileSprites tiles, bool isSolved)
         {
@@ -40,6 +54,17 @@ namespace ScrambledNet.View
             cable.transform.localRotation = Quaternion.Euler(0f, 0f, -cell.Angle);
 
             device.sprite = GetDeviceSprite(cell, tiles, isSolved);
+            RenderShine(tiles.shine);
+        }
+
+        void RenderShine(Sprite[] frames)
+        {
+            shine.enabled = shineTime < ShineDuration;
+            if (!shine.enabled)
+                return;
+
+            shine.sprite = frames[(int)(shineTime / ShineDuration * frames.Length)];
+            shineTime += Time.deltaTime;
         }
 
         static Sprite GetDeviceSprite(Cell cell, TileSprites tiles, bool isSolved)

@@ -28,14 +28,14 @@ namespace ScrambledNet.View
         [SerializeField] Camera boardCamera;
         [SerializeField] SpriteRenderer focusFrame;
 
-        readonly List<CellView> views = new List<CellView>();
+        readonly Dictionary<Cell, CellView> views = new Dictionary<Cell, CellView>();
         Board board;
 
         public Board Board => board;
 
         public void Build(Board newBoard)
         {
-            foreach (CellView view in views)
+            foreach (CellView view in views.Values)
                 Destroy(view.gameObject);
             views.Clear();
 
@@ -44,7 +44,7 @@ namespace ScrambledNet.View
             {
                 CellView view = Instantiate(cellPrefab, transform);
                 view.transform.localPosition = GridToWorld(cell.X, cell.Y);
-                views.Add(view);
+                views.Add(cell, view);
             }
         }
 
@@ -53,9 +53,13 @@ namespace ScrambledNet.View
             // Every frame, because the window or the phone may change its shape during a game.
             FitCamera();
 
-            int index = 0;
-            foreach (Cell cell in board.Cells)
-                views[index++].Render(cell, tiles, isSolved);
+            foreach (KeyValuePair<Cell, CellView> pair in views)
+                pair.Value.Render(pair.Key, tiles, isSolved);
+        }
+
+        public void Shine(Cell cell)
+        {
+            views[cell].Shine();
         }
 
         // Puts the red frame of the keyboard around a cell. Null hides it.
@@ -79,7 +83,7 @@ namespace ScrambledNet.View
         }
 
         // Centers the board on the origin and flips the y axis.
-        Vector3 GridToWorld(int x, int y)
+        public Vector3 GridToWorld(int x, int y)
         {
             return new Vector3(
                 x - (board.Width - 1) * 0.5f,

@@ -17,6 +17,7 @@ namespace ScrambledNet.View
     {
         [SerializeField] BoardView boardView;
         [SerializeField] BoardInput boardInput;
+        [SerializeField] SignalView signalView;
 
         [Header("For testing, until the menu exists")]
         [SerializeField] SkillLevel level = SkillLevel.Novice;
@@ -24,17 +25,20 @@ namespace ScrambledNet.View
         [SerializeField] int seed;
 
         readonly GameSession session = new GameSession();
+        Cell lastTurnedCell;
 
         void OnEnable()
         {
             boardInput.TurnRequested += OnTurnRequested;
             boardInput.LockRequested += OnLockRequested;
+            session.Solved += OnSolved;
         }
 
         void OnDisable()
         {
             boardInput.TurnRequested -= OnTurnRequested;
             boardInput.LockRequested -= OnLockRequested;
+            session.Solved -= OnSolved;
         }
 
         void Start()
@@ -48,22 +52,39 @@ namespace ScrambledNet.View
             var random = seed == 0 ? new System.Random() : new System.Random(seed);
             session.StartGame(newLevel, isPortrait, random);
             boardView.Build(session.Board);
+            signalView.Build(boardView);
+            lastTurnedCell = null;
         }
 
         void Update()
         {
             session.Tick(Time.deltaTime);
             boardView.Render(session.IsSolved);
+            signalView.Render(session.State == GameState.Running ? Time.deltaTime : 0f);
         }
 
         void OnTurnRequested(Cell cell, int quarterTurn)
         {
-            session.TurnCell(cell, quarterTurn);
+            if (!session.TurnCell(cell, quarterTurn))
+            {
+                boardView.Shine(cell);     // Locked or empty.
+                return;
+            }
+            lastTurnedCell = cell;
+            signalView.Clear(cell);
         }
 
         void OnLockRequested(Cell cell)
         {
-            session.ToggleLock(cell);
+            if (!session.ToggleLock(cell))
+                boardView.Shine(cell);
+        }
+
+        // Shows the cell that completed the network. It may have been the scramble itself.
+        void OnSolved()
+        {
+            if (lastTurnedCell != null)
+                boardView.Shine(lastTurnedCell);
         }
     }
 }

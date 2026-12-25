@@ -29,5 +29,13 @@ namespace ScrambledNet.View
         public Sprite terminalOn;
         public Sprite server;
         public Sprite serverSolved;
+
+        [Header("Data in the cables")]
+        public Sprite pulse;
+        public Sprite pulseGrey;
+        public Sprite glow;
+
+        [Header("Shine of a refused cell, frame by frame")]
+        public Sprite[] shine = new Sprite[8];
     }
 }

@@ -105,6 +105,12 @@ namespace ScrambledNet.Editor
             tiles.terminalOn = LoadSprite("Devices/computer2");
             tiles.server = LoadSprite("Devices/server");
             tiles.serverSolved = LoadSprite("Devices/server1");
+            tiles.pulse = LoadSprite("Pulses/pulse");
+            tiles.pulseGrey = LoadSprite("Pulses/pulse_grey");
+            tiles.glow = LoadSprite("Pulses/glow");
+            tiles.shine = new Sprite[8];
+            for (int i = 0; i < tiles.shine.Length; i++)
+                tiles.shine[i] = LoadSprite("Shine/shine" + i);
             EditorUtility.SetDirty(tiles);
         }
 
