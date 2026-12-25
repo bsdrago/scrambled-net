@@ -4,7 +4,6 @@
     top: 0;
     left: 0;
     right: 0;
-    height: 48px;
     padding: 0 16px;
     flex-direction: row;
     align-items: center;
@@ -26,7 +25,7 @@
 .status-menu {
     height: 36px;
     min-width: 110px;
-    margin: 0;
+    margin: 6px 0;     /* This button gives the bar its height: 48 px. */
     padding: 0 16px;
     border-radius: 6px;
     border-width: 1px;
@@ -42,4 +41,21 @@
 
 .hidden {
     display: none;
+}
+
+/* Phones: larger texts, and a button for the finger. */
+.phone .status-text {
+    font-size: 27px;
+}
+
+.phone .status-menu {
+    height: 68px;
+    margin: 8px 0;
+    min-width: 140px;
+    font-size: 27px;
+}
+
+.phone-lying .status-menu {
+    height: 60px;
+    margin: 6px 0;
 }

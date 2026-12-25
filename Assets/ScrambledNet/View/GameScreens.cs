@@ -67,6 +67,7 @@ namespace ScrambledNet.View
         bool isSolved;
         bool hasRecord;
         bool isNewRecord;
+        Rect phoneArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
         public ScreenId Current { get; private set; }
@@ -124,6 +125,7 @@ namespace ScrambledNet.View
                 return;
             uiVersion = version;
             root = newRoot;
+            phoneArea = Rect.zero;
 
             SetUpTapToClose("welcome");
             SetUpTapToClose("paused");
@@ -199,9 +201,22 @@ namespace ScrambledNet.View
 
         void Update()
         {
+            if (root?.panel != null)
+                RefreshPhoneLayout();
+
             // Alt + Enter also changes the mode, so the menu cannot just remember it.
             if (Current == ScreenId.Menu && root != null)
                 RefreshDisplayButtons();
+        }
+
+        // The usable area changes when the phone turns.
+        void RefreshPhoneLayout()
+        {
+            Rect area = UnityEngine.Device.Screen.safeArea;
+            if (phoneArea == area || !(root.panel.visualTree.layout.width > 0f))
+                return;
+            phoneArea = area;
+            PhoneLayout.Apply(root, PhoneLayout.IsPhone, area);
         }
 
         public void Close()

@@ -65,7 +65,13 @@ namespace ScrambledNet.Editor
                 Codec = CoreEncoderSettings.OutputCodec.MP4,
                 EncodingQuality = CoreEncoderSettings.VideoEncodingQuality.High
             };
-            movie.ImageInputSettings = new GameViewInputSettings { OutputWidth = 1920, OutputHeight = 1080 };
+            // As the Game view: lying down, or standing up like a phone.
+            PlayModeWindow.GetRenderingResolution(out uint width, out uint height);
+            movie.ImageInputSettings = new GameViewInputSettings
+            {
+                OutputWidth = (int)width / 2 * 2,       // The encoder needs even numbers.
+                OutputHeight = (int)height / 2 * 2
+            };
             movie.CaptureAudio = true;
             movie.OutputFile = currentFile; // The Recorder adds ".mp4".
 

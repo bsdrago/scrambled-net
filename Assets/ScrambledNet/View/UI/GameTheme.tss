@@ -23,3 +23,12 @@
 .unity-base-dropdown__checkmark {
     -unity-background-image-tint-color: rgb(80, 220, 120);
 }
+
+/* Phones: see PhoneLayout. */
+.phone .unity-base-dropdown__item {
+    min-height: 76px;
+}
+
+.phone .unity-base-dropdown__label {
+    font-size: 27px;
+}

@@ -45,6 +45,9 @@ namespace ScrambledNet.View
         // The part of the screen height that the status bar covers, from 0 to 1.
         public float BarShare { get; set; }
 
+        // The part of the screen width that the camera of a phone may cover, on each side.
+        public float SideShare { get; set; }
+
         // A saved board may have been made for a window of the other shape. If so, it turns.
         public void Build(Board newBoard, bool? madeForWideWindow = null)
         {
@@ -148,7 +151,7 @@ namespace ScrambledNet.View
             float halfHeight = height * 0.5f;
             float besideMargin = halfHeight + Margin;
             float belowBar = halfHeight / (1f - 2f * BarShare);   // The bar may be taller than a cell.
-            float besideEdges = width * 0.5f / boardCamera.aspect;
+            float besideEdges = width * 0.5f / (boardCamera.aspect * (1f - 2f * SideShare));
             return Mathf.Max(besideMargin, belowBar, besideEdges);
         }
 
@@ -159,7 +162,7 @@ namespace ScrambledNet.View
             float cell = dpi * (Application.isMobilePlatform ? SmallestCellForFinger : SmallestCellForMouse);
             float margin = Mathf.Max(cell * Margin, boardCamera.pixelHeight * BarShare);
 
-            int columns = (int)(boardCamera.pixelWidth / cell);
+            int columns = (int)(boardCamera.pixelWidth * (1f - 2f * SideShare) / cell);
             int rows = (int)((boardCamera.pixelHeight - 2f * margin) / cell);
             return new Vector2Int(
                 Mathf.Clamp(columns, BoardSize.Minimum, BoardSize.Maximum),

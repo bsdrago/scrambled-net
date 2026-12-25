@@ -22,6 +22,12 @@ namespace ScrambledNet.Editor
             Build(BuildTarget.Android, "Builds/Android/ScrambledNet.apk");
         }
 
+        [MenuItem("Scrambled Net/Build/Linux")]
+        public static void BuildLinux()
+        {
+            Build(BuildTarget.StandaloneLinux64, "Builds/Linux/ScrambledNet.x86_64");
+        }
+
         [MenuItem("Scrambled Net/Build/Web")]
         public static void BuildWeb()
         {

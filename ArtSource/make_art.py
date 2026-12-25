@@ -4,7 +4,7 @@
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License version 2
 # as published by the Free Software Foundation (see LICENSE).
-"""Creates the 256 x 256 images of the game in Assets/ScrambledNet/View/Art.
+"""Creates the 256 x 256 images and the icon of the game in Assets/ScrambledNet/View/Art.
 
 Usage: python make_art.py <path to chrome or another Chromium browser>
 Needs Pillow and numpy.
@@ -32,25 +32,65 @@ def save(image, folder, name):
     image.save(path / (name + ".png"))
 
 
+def take_picture(browser, html, width, height):
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
+        page = pathlib.Path(folder, "sheet.html")
+        picture = pathlib.Path(folder, "sheet.png")
+        page.write_text(html)
+        subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+                        "--force-device-scale-factor=1", "--default-background-color=00000000",
+                        f"--user-data-dir={folder}/profile", f"--window-size={width},{height}",
+                        f"--screenshot={picture}", page.as_uri()],
+                       check=True, capture_output=True, timeout=60)
+        return Image.open(picture).convert("RGBA")
+
+
 def render_svgs(browser):
     files = sorted((HERE / "svg").glob("*.svg"))
     rows = -(-len(files) // COLUMNS)
     images = "".join(f'<img src="{file.as_uri()}">' for file in files)
     style = f"*{{margin:0}}body{{width:{COLUMNS * SIZE}px}}img{{width:{SIZE}px;height:{SIZE}px;float:left}}"
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
-        page = pathlib.Path(folder, "sheet.html")
-        sheet_path = pathlib.Path(folder, "sheet.png")
-        page.write_text(f"<style>{style}</style>{images}")
-        subprocess.run([browser, "--headless=new", "--disable-gpu", "--hide-scrollbars",
-                        "--force-device-scale-factor=1", "--default-background-color=00000000",
-                        f"--user-data-dir={folder}/profile", f"--window-size={COLUMNS * SIZE},{rows * SIZE}",
-                        f"--screenshot={sheet_path}", page.as_uri()],
-                       check=True, capture_output=True, timeout=60)
-        sheet = Image.open(sheet_path).convert("RGBA")
+    sheet = take_picture(browser, f"<style>{style}</style>{images}", COLUMNS * SIZE, rows * SIZE)
     for i, file in enumerate(files):
         x, y = i % COLUMNS * SIZE, i // COLUMNS * SIZE
         folder = "Cables" if file.stem.startswith("cable") else "Devices"
         save(sheet.crop((x, y, x + SIZE, y + SIZE)), folder, file.stem)
+
+
+def make_icons(browser):
+    """A terminal that receives the signal. Android cuts the borders, so it asks for layers.
+
+    The third one is a silhouette, for the phones that paint every icon with one color.
+    """
+    big = 1024
+    paper = make_paper((214, 216, 241), 26).crop((10, 10, SIZE - 10, SIZE - 10))
+    background = paper.resize((big, big), Image.LANCZOS).convert("RGBA")
+    save(background.resize((432, 432), Image.LANCZOS), "Icon", "icon_background")
+    for name, part, computer in (("icon", 0.86, "computer2"), ("icon_foreground", 0.6, "computer2"),
+                                 ("icon_monochrome", 0.6, "computer1")):
+        size = round(big * part)
+        start = (big - size) // 2
+        html = "<style>*{margin:0}img{position:absolute}</style>"
+        for file, row in (("cable0010", 0), ("cable1010", 1), (computer, 0)):
+            html += (f'<img src="{(HERE / "svg" / (file + ".svg")).as_uri()}" '
+                     f'style="left:{start}px;top:{start + row * size}px;width:{size}px;height:{size}px">')
+        picture = take_picture(browser, html, big, big)
+        if name == "icon":
+            save(Image.alpha_composite(background, picture), "Icon", name)
+            continue
+        if name == "icon_monochrome":
+            picture = make_silhouette(picture)
+        save(picture.resize((432, 432), Image.LANCZOS), "Icon", name)
+
+
+def make_silhouette(picture):
+    """White where the computer is light and along the cable. Its dark screen becomes a hole."""
+    pixels = np.asarray(picture).astype(float)
+    is_light = pixels[..., :3].max(axis=2) > 100
+    rows = np.arange(len(pixels))[:, None]
+    base = np.nonzero(is_light.sum(axis=1) > len(pixels) * 0.15)[0].max()
+    alpha = np.where(is_light | (rows > base + 24), pixels[..., 3], 0)
+    return Image.fromarray(np.dstack([np.full(pixels.shape[:2] + (3,), 255), alpha]).astype(np.uint8), "RGBA")
 
 
 def smooth_noise(random, radius):
@@ -160,6 +200,7 @@ def make_shine(progress):
 
 def main():
     render_svgs(sys.argv[1])
+    make_icons(sys.argv[1])
     save(make_paper((214, 216, 241), 26), "Tiles", "tile")
     save(make_paper((186, 192, 232), 34), "Tiles", "tile_locked")
     save(make_metal((158, 158, 158)), "Tiles", "tile_empty")

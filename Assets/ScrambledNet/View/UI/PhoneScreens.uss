@@ -1,0 +1,157 @@
+/* Only for phones: PhoneLayout adds the class. The screens fill the glass and the buttons
+   are about 8 mm high. The other platforms use GameScreens.uss alone. */
+.phone .screen {
+    top: 84px;     /* The phone has a higher status bar. */
+    padding: 16px;
+}
+
+.phone .box {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    justify-content: center;
+}
+
+.phone .menu-box {
+    justify-content: space-between;
+}
+
+.phone .group {
+    flex-grow: 1;
+    justify-content: space-around;
+}
+
+.phone .title {
+    margin-bottom: 28px;
+    font-size: 48px;
+}
+
+.phone .text {
+    margin-bottom: 28px;
+    font-size: 30px;
+}
+
+.phone .caption {
+    font-size: 27px;
+}
+
+.phone .button {
+    min-height: 84px;
+    font-size: 30px;
+}
+
+.phone .main {
+    min-height: 96px;
+}
+
+/* A whole line for the most used button. */
+.phone #menu-continue {
+    flex-basis: 90%;     /* The margins need the rest. It grows to fill the line. */
+}
+
+.phone .row > .level {
+    flex-basis: 0;
+    padding: 0;
+    font-size: 22px;
+}
+
+.phone .option {
+    min-height: 64px;
+}
+
+.phone .option .unity-toggle__label {
+    font-size: 27px;
+}
+
+.phone .option .unity-toggle__input {
+    flex-basis: 48px;
+}
+
+.phone .option .unity-toggle__checkmark {
+    width: 48px;
+    height: 48px;
+}
+
+.phone .row > .choice {
+    min-width: 140px;
+    min-height: 72px;
+    font-size: 24px;
+}
+
+.phone .row > .step {
+    width: 110px;
+    min-height: 72px;
+}
+
+.phone .language {
+    width: 380px;
+    font-size: 27px;
+}
+
+.phone .language .unity-base-popup-field__input {
+    height: 72px;
+}
+
+.phone .record-row {
+    padding: 14px 8px;
+}
+
+.phone .record-cell {
+    font-size: 26px;
+}
+
+.phone #records-table {
+    flex-grow: 1;
+}
+
+/* The victory leaves the board in sight. */
+.phone .screen-clear {
+    justify-content: flex-end;
+}
+
+.phone .screen-clear > .box {
+    height: auto;
+}
+
+.phone .screen-clear .title,
+.phone .screen-clear .text {
+    margin-bottom: 14px;
+}
+
+/* Lying down there is little height, so the two groups go side by side. */
+.phone-lying .menu-box {
+    flex-direction: row;
+}
+
+.phone-lying .menu-box > .group {
+    flex-basis: 0;
+    margin: 0 10px;
+}
+
+.phone-lying .screen {
+    top: 72px;
+}
+
+.phone-lying .title {
+    margin-bottom: 12px;
+    font-size: 38px;
+}
+
+.phone-lying .text {
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.phone-lying .button,
+.phone-lying .main {
+    min-height: 76px;
+}
+
+.phone-lying .row > .choice,
+.phone-lying .row > .step {
+    min-height: 64px;
+}
+
+.phone-lying .language .unity-base-popup-field__input {
+    height: 64px;
+}
