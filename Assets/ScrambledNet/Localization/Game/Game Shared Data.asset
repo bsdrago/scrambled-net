@@ -47,6 +47,141 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924175562084614144
+    m_Key: menu.open
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614145
+    m_Key: menu.continue
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614146
+    m_Key: menu.new
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614147
+    m_Key: menu.level
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614148
+    m_Key: menu.language
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614149
+    m_Key: menu.animation
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614150
+    m_Key: menu.window
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614151
+    m_Key: menu.fullscreen
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614152
+    m_Key: menu.about
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614153
+    m_Key: menu.quit
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614154
+    m_Key: welcome.text
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614155
+    m_Key: welcome.start
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614156
+    m_Key: paused.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614157
+    m_Key: paused.continue
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614158
+    m_Key: rules.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614159
+    m_Key: rules.master
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614160
+    m_Key: rules.insane
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614161
+    m_Key: rules.ok
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614162
+    m_Key: win.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614163
+    m_Key: win.text
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614164
+    m_Key: win.spares
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614165
+    m_Key: win.finish
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614166
+    m_Key: about.text
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614167
+    m_Key: about.source
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614168
+    m_Key: about.publisher
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924175562084614169
+    m_Key: about.back
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924191127041900544
+    m_Key: menu.rotation
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

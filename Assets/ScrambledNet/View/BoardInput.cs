@@ -84,6 +84,7 @@ namespace ScrambledNet.View
         void OnDisable()
         {
             keys.Disable();
+            pressedCell = null;
         }
 
         void Update()
@@ -175,9 +176,10 @@ namespace ScrambledNet.View
         void MoveFocus(int dx, int dy)
         {
             Cell from = ShowFocusedCell();
+            Vector2Int step = boardView.ScreenToGridStep(new Vector2Int(dx, dy));
             focusedCell = board[
-                (from.X + dx + board.Width) % board.Width,
-                (from.Y + dy + board.Height) % board.Height];
+                (from.X + step.x + board.Width) % board.Width,
+                (from.Y + step.y + board.Height) % board.Height];
             ShowFocusedCell();
         }
 

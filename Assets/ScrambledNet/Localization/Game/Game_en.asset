@@ -23,6 +23,33 @@ MonoBehaviour:
   - rid: 7277200742937002045
   - rid: 7277200742937002046
   - rid: 7277200742937002047
+  - rid: 7277200742937002065
+  - rid: 7277200742937002066
+  - rid: 7277200742937002067
+  - rid: 7277200742937002068
+  - rid: 7277200742937002069
+  - rid: 7277200742937002070
+  - rid: 7277200742937002071
+  - rid: 7277200742937002072
+  - rid: 7277200742937002073
+  - rid: 7277200742937002074
+  - rid: 7277200742937002075
+  - rid: 7277200742937002076
+  - rid: 7277200742937002077
+  - rid: 7277200742937002078
+  - rid: 7277200742937002079
+  - rid: 7277200742937002080
+  - rid: 7277200742937002081
+  - rid: 7277200742937002082
+  - rid: 7277200742937002083
+  - rid: 7277200742937002084
+  - rid: 7277200742937002085
+  - rid: 7277200742937002086
+  - rid: 7277200742937002087
+  - rid: 7277200742937002088
+  - rid: 7277200742937002089
+  - rid: 7277200742937002090
+  - rid: 7277200742937002121
   references:
     version: 2
     RefIds:
@@ -68,3 +95,201 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Insane
+    - rid: 7277200742937002065
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Menu
+    - rid: 7277200742937002066
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Continue
+    - rid: 7277200742937002067
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: New game
+    - rid: 7277200742937002068
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: Skill level (starts a new game)
+    - rid: 7277200742937002069
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Language
+    - rid: 7277200742937002070
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Show data on the cables
+    - rid: 7277200742937002071
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Play in a window
+    - rid: 7277200742937002072
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: Play in full screen
+    - rid: 7277200742937002073
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: About
+    - rid: 7277200742937002074
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: Quit
+    - rid: 7277200742937002075
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Connect all the terminals to the server by turning the pieces.
+
+
+          Tap a piece to turn it. Press and hold it to lock it when you think it is right.'
+    - rid: 7277200742937002076
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: Tap to start
+    - rid: 7277200742937002077
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: Game paused
+    - rid: 7277200742937002078
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: Tap to continue
+    - rid: 7277200742937002079
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: New rules
+    - rid: 7277200742937002080
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: 'At Master level, the board edges wrap around: the cables of the right edge connect to those of the left edge, and the top connects to the bottom.
+
+
+          There are also pieces with four cables.'
+    - rid: 7277200742937002081
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: 'At Insane level, the board edges wrap around, as in Master. In addition, the cables of the pieces with three or four connections are invisible.
+
+
+          Good luck!'
+    - rid: 7277200742937002082
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: Start
+    - rid: 7277200742937002083
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: You win!
+    - rid: 7277200742937002084
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: You connected the whole network in {time}, with {clicks:plural:{} click|{} clicks}.
+    - rid: 7277200742937002085
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: '{spares:plural:{} piece was|{} pieces were} left over!'
+    - rid: 7277200742937002086
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: Start a new game, or continue to experiment with this board.
+    - rid: 7277200742937002087
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nUnity port by Bruno Drago\n\nBased on Scrambled Net for Android\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nInspired by KNetWalk, by Andi Peredri, Thomas Nagy and Reinhold Kainhofer\n\nFree software under the GNU GPL, version 2. No warranty."
+    - rid: 7277200742937002088
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: Source code
+    - rid: 7277200742937002089
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: XUTI website
+    - rid: 7277200742937002090
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Back
+    - rid: 7277200742937002121
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: Lock the screen rotation

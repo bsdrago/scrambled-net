@@ -7,6 +7,7 @@
 //
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
+using System;
 using ScrambledNet.Core;
 using Unity.Localization;
 using Unity.SmartStrings.PersistentVariables;
@@ -15,11 +16,13 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    /// <summary>The bar at the top: clicks, level, time and language.</summary>
+    /// <summary>The bar at the top: clicks, level, time and the menu button.</summary>
     [RequireComponent(typeof(PanelRenderer))]
     public sealed class StatusBar : MonoBehaviour
     {
         const string Table = "Game";
+
+        public event Action MenuRequested;
 
         readonly LocalizedString clicksText = new LocalizedString();
         readonly LocalizedString levelText = new LocalizedString();
@@ -61,6 +64,7 @@ namespace ScrambledNet.View
             clicksLabel = root.Q<Label>("clicks");
             levelLabel = root.Q<Label>("level");
             timeLabel = root.Q<Label>("time");
+            root.Q<Button>("menu-button").clicked += () => MenuRequested?.Invoke();
             shownSeconds = -1;
 
             // Called now and again whenever the language changes.

@@ -40,6 +40,13 @@ namespace ScrambledNet.View
 
         public void Render(Cell cell, TileSprites tiles, bool isSolved)
         {
+            // The whole board may be turned, but the screens stay upright. The tile corrects itself
+            // in steps of 90 degrees, or there would be gaps between the cells during the turn.
+            float boardAngle = transform.eulerAngles.z;
+            tile.transform.localRotation = Quaternion.Euler(0f, 0f, -90f * Mathf.Round(boardAngle / 90f));
+            device.transform.rotation = Quaternion.identity;
+            shine.transform.rotation = Quaternion.identity;
+
             tile.sprite = cell.IsEmpty ? tiles.emptyTile
                 : cell.IsLocked ? tiles.lockedTile
                 : tiles.normalTile;

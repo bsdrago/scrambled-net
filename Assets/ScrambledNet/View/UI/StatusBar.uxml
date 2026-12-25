@@ -1,10 +1,14 @@
-<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:loc="Unity.Localization.UI">
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:loc="Unity.Localization">
     <Style src="StatusBar.uss" />
     <ui:VisualElement class="status-bar">
         <ui:Label name="clicks" class="status-text" />
         <ui:Label name="level" class="status-text status-level" />
         <ui:Label name="time" class="status-text" />
         <!-- Not focusable: Enter and Space belong to the board. -->
-        <loc:LanguageDropdown name="language" class="status-language" focusable="false" />
+        <ui:Button name="menu-button" class="status-menu" focusable="false">
+            <Bindings>
+                <loc:LocalizedString property="text" table="Game" entry="menu.open" />
+            </Bindings>
+        </ui:Button>
     </ui:VisualElement>
 </ui:UXML>

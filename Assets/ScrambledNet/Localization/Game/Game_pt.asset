@@ -23,6 +23,33 @@ MonoBehaviour:
   - rid: 7277200742937002051
   - rid: 7277200742937002052
   - rid: 7277200742937002053
+  - rid: 7277200742937002091
+  - rid: 7277200742937002092
+  - rid: 7277200742937002093
+  - rid: 7277200742937002094
+  - rid: 7277200742937002095
+  - rid: 7277200742937002096
+  - rid: 7277200742937002097
+  - rid: 7277200742937002098
+  - rid: 7277200742937002099
+  - rid: 7277200742937002100
+  - rid: 7277200742937002101
+  - rid: 7277200742937002102
+  - rid: 7277200742937002103
+  - rid: 7277200742937002104
+  - rid: 7277200742937002105
+  - rid: 7277200742937002106
+  - rid: 7277200742937002107
+  - rid: 7277200742937002108
+  - rid: 7277200742937002109
+  - rid: 7277200742937002110
+  - rid: 7277200742937002111
+  - rid: 7277200742937002112
+  - rid: 7277200742937002113
+  - rid: 7277200742937002114
+  - rid: 7277200742937002115
+  - rid: 7277200742937002116
+  - rid: 7277200742937002122
   references:
     version: 2
     RefIds:
@@ -68,3 +95,192 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Insano
+    - rid: 7277200742937002091
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614144
+        m_Metadata:
+          m_Items: []
+        m_Value: Menu
+    - rid: 7277200742937002092
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614145
+        m_Metadata:
+          m_Items: []
+        m_Value: Continuar
+    - rid: 7277200742937002093
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614146
+        m_Metadata:
+          m_Items: []
+        m_Value: Novo jogo
+    - rid: 7277200742937002094
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614147
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xEDvel (come\xE7a um novo jogo)"
+    - rid: 7277200742937002095
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614148
+        m_Metadata:
+          m_Items: []
+        m_Value: Idioma
+    - rid: 7277200742937002096
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614149
+        m_Metadata:
+          m_Items: []
+        m_Value: Mostrar dados nos cabos
+    - rid: 7277200742937002097
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614150
+        m_Metadata:
+          m_Items: []
+        m_Value: Jogar em janela
+    - rid: 7277200742937002098
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614151
+        m_Metadata:
+          m_Items: []
+        m_Value: Jogar em tela cheia
+    - rid: 7277200742937002099
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614152
+        m_Metadata:
+          m_Items: []
+        m_Value: Sobre
+    - rid: 7277200742937002100
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614153
+        m_Metadata:
+          m_Items: []
+        m_Value: Sair
+    - rid: 7277200742937002101
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614154
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ligue todos os terminais ao servidor girando as pe\xE7as.\n\nToque em uma pe\xE7a para gir\xE1-la. Segure para trav\xE1-la quando achar que est\xE1 certa."
+    - rid: 7277200742937002102
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614155
+        m_Metadata:
+          m_Items: []
+        m_Value: "Toque para come\xE7ar"
+    - rid: 7277200742937002103
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614156
+        m_Metadata:
+          m_Items: []
+        m_Value: Jogo pausado
+    - rid: 7277200742937002104
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614157
+        m_Metadata:
+          m_Items: []
+        m_Value: Toque para continuar
+    - rid: 7277200742937002105
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614158
+        m_Metadata:
+          m_Items: []
+        m_Value: Regras novas
+    - rid: 7277200742937002106
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614159
+        m_Metadata:
+          m_Items: []
+        m_Value: "No n\xEDvel Mestre, as bordas do tabuleiro se ligam: os cabos da borda direita se conectam aos da esquerda, e os de cima, aos de baixo.\n\nTamb\xE9m h\xE1 pe\xE7as com quatro cabos."
+    - rid: 7277200742937002107
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614160
+        m_Metadata:
+          m_Items: []
+        m_Value: "No n\xEDvel Insano, as bordas do tabuleiro se ligam, como no Mestre. Al\xE9m disso, os cabos das pe\xE7as com tr\xEAs ou quatro conex\xF5es s\xE3o invis\xEDveis.\n\nBoa sorte!"
+    - rid: 7277200742937002108
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614161
+        m_Metadata:
+          m_Items: []
+        m_Value: "Come\xE7ar"
+    - rid: 7277200742937002109
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614162
+        m_Metadata:
+          m_Items: []
+        m_Value: "Voc\xEA venceu!"
+    - rid: 7277200742937002110
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614163
+        m_Metadata:
+          m_Items: []
+        m_Value: "Voc\xEA ligou a rede inteira em {time}, com {clicks:plural:{} clique|{} cliques}."
+    - rid: 7277200742937002111
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614164
+        m_Metadata:
+          m_Items: []
+        m_Value: "{spares:plural:Sobrou {} pe\xE7a|Sobraram {} pe\xE7as}!"
+    - rid: 7277200742937002112
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614165
+        m_Metadata:
+          m_Items: []
+        m_Value: Comece um novo jogo ou continue para experimentar com este tabuleiro.
+    - rid: 7277200742937002113
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614166
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA9 2026 XUTI GAME DEVELOPMENT - WWW.XUTI.NET\nVers\xE3o para Unity por Bruno Drago\n\nBaseado no Scrambled Net para Android\n\xA9 2007-2010 Ian Cameron Smith\n\xA9 2014 Michael Mueller (Silent Services)\nInspirado no KNetWalk, de Andi Peredri, Thomas Nagy e Reinhold Kainhofer\n\nSoftware livre sob a licen\xE7a GNU GPL, vers\xE3o 2. Sem garantia."
+    - rid: 7277200742937002114
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614167
+        m_Metadata:
+          m_Items: []
+        m_Value: "C\xF3digo-fonte"
+    - rid: 7277200742937002115
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614168
+        m_Metadata:
+          m_Items: []
+        m_Value: Site da XUTI
+    - rid: 7277200742937002116
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924175562084614169
+        m_Metadata:
+          m_Items: []
+        m_Value: Voltar
+    - rid: 7277200742937002122
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924191127041900544
+        m_Metadata:
+          m_Items: []
+        m_Value: "Travar a rota\xE7\xE3o da tela"

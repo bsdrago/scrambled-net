@@ -22,6 +22,8 @@ namespace ScrambledNet.View
     public sealed class BoardView : MonoBehaviour
     {
         const float Margin = 1f;   // Room for the status bar.
+        const float TurnDuration = 0.3f;
+        const float ClearGain = 0.95f;
 
         [SerializeField] CellView cellPrefab;
         [SerializeField] TileSprites tiles;
@@ -30,6 +32,8 @@ namespace ScrambledNet.View
 
         readonly Dictionary<Cell, CellView> views = new Dictionary<Cell, CellView>();
         Board board;
+        bool isTurned;
+        float turnProgress;
 
         public Board Board => board;
 
@@ -40,6 +44,8 @@ namespace ScrambledNet.View
             views.Clear();
 
             board = newBoard;
+            isTurned = false;     // A new board is already made for the shape of the window.
+            turnProgress = 0f;
             foreach (Cell cell in board.Cells)
             {
                 CellView view = Instantiate(cellPrefab, transform);
@@ -51,7 +57,7 @@ namespace ScrambledNet.View
         public void Render(bool isSolved)
         {
             // Every frame, because the window or the phone may change its shape during a game.
-            FitCamera();
+            FollowWindow();
 
             foreach (KeyValuePair<Cell, CellView> pair in views)
                 pair.Value.Render(pair.Key, tiles, isSolved);
@@ -73,13 +79,20 @@ namespace ScrambledNet.View
         // Converts a point of the screen into the cell under it.
         public bool TryGetCell(Vector2 screenPosition, out Cell cell)
         {
-            Vector3 world = boardCamera.ScreenToWorldPoint(screenPosition);
-            int x = Mathf.RoundToInt(world.x + (board.Width - 1) * 0.5f);
-            int y = Mathf.RoundToInt((board.Height - 1) * 0.5f - world.y);
+            Vector3 point = transform.InverseTransformPoint(boardCamera.ScreenToWorldPoint(screenPosition));
+            int x = Mathf.RoundToInt(point.x + (board.Width - 1) * 0.5f);
+            int y = Mathf.RoundToInt((board.Height - 1) * 0.5f - point.y);
 
             bool isInside = x >= 0 && x < board.Width && y >= 0 && y < board.Height;
             cell = isInside ? board[x, y] : null;
             return isInside;
+        }
+
+        // Converts a step on the screen into a step on the board, which may be turned.
+        public Vector2Int ScreenToGridStep(Vector2Int step)
+        {
+            Vector3 direction = Quaternion.Euler(0f, 0f, isTurned ? -TurnedAngle : 0f) * new Vector3(step.x, -step.y);
+            return new Vector2Int(Mathf.RoundToInt(direction.x), -Mathf.RoundToInt(direction.y));
         }
 
         // Centers the board on the origin and flips the y axis.
@@ -91,12 +104,32 @@ namespace ScrambledNet.View
                 0f);
         }
 
-        // Chooses the zoom in which the whole board fits the screen.
-        void FitCamera()
+        // The game is the same, but it lies down or stands up to follow the window.
+        // Turning, and not mirroring, keeps the clockwise turns of the cells clockwise.
+        void FollowWindow()
         {
-            float halfHeight = board.Height * 0.5f + Margin;
-            float halfWidth = board.Width * 0.5f;
-            boardCamera.orthographicSize = Mathf.Max(halfHeight, halfWidth / boardCamera.aspect);
+            float straightSize = GetCameraSize(board.Width, board.Height);
+            float turnedSize = GetCameraSize(board.Height, board.Width);
+
+            // It only changes for a clear gain, or an almost square window would make it hesitate.
+            if (isTurned)
+                isTurned = straightSize > turnedSize * ClearGain;
+            else
+                isTurned = turnedSize < straightSize * ClearGain;
+
+            turnProgress = Mathf.MoveTowards(
+                turnProgress, isTurned ? 1f : 0f, Time.deltaTime / TurnDuration);
+            transform.localRotation = Quaternion.Euler(0f, 0f, TurnedAngle * turnProgress);
+            boardCamera.orthographicSize = Mathf.Lerp(straightSize, turnedSize, turnProgress);
+        }
+
+        // In these directions, a phone turned to the left keeps each cell where it was.
+        float TurnedAngle => board.Width > board.Height ? -90f : 90f;
+
+        // The zoom in which a board of this size fits the screen.
+        float GetCameraSize(int width, int height)
+        {
+            return Mathf.Max(height * 0.5f + Margin, width * 0.5f / boardCamera.aspect);
         }
     }
 }

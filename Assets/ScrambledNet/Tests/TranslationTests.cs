@@ -8,11 +8,13 @@
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text.RegularExpressions;
 using NUnit.Framework;
 using Unity.Localization;
 using Unity.Localization.Editor;
+using UnityEditor;
 
 namespace ScrambledNet.Tests
 {
@@ -21,7 +23,7 @@ namespace ScrambledNet.Tests
     {
         static IEnumerable<TestCaseData> AllTexts()
         {
-            foreach (ResourceTableCollection collection in LocalizationEditorSettings.GetCollections())
+            foreach (ResourceTableCollection collection in FindCollections())
             {
                 foreach (Locale locale in LocalizationEditorSettings.ActiveSettings.AvailableLocales)
                 {
@@ -41,6 +43,34 @@ namespace ScrambledNet.Tests
 
             string original = GetText(collection, LocalizationEditorSettings.ActiveSettings.ProjectLocale, key);
             Assert.That(GetVariables(text), Is.EquivalentTo(GetVariables(original)));
+        }
+
+        // A key mistyped in a screen would only appear as an empty text during the game.
+        [Test]
+        public void Screens_OnlyUseKeysThatExist()
+        {
+            string folder = "Assets/ScrambledNet/View/UI";
+            foreach (string guid in AssetDatabase.FindAssets("t:VisualTreeAsset", new[] { folder }))
+            {
+                string path = AssetDatabase.GUIDToAssetPath(guid);
+                foreach (Match match in Regex.Matches(File.ReadAllText(path), "table=\"(\\w+)\" entry=\"([^\"]+)\""))
+                {
+                    ResourceTableCollection collection = FindCollections()
+                        .FirstOrDefault(item => item.TableCollectionName == match.Groups[1].Value);
+                    Assert.That(collection, Is.Not.Null, $"{path}: table {match.Groups[1].Value}");
+                    Assert.That(collection.SharedData.Entries.Any(entry => entry.Key == match.Groups[2].Value),
+                        $"{path}: key {match.Groups[2].Value}");
+                }
+            }
+        }
+
+        // From the files: the list kept by the editor may be empty after a compilation error,
+        // and then these tests would disappear instead of failing.
+        static IEnumerable<ResourceTableCollection> FindCollections()
+        {
+            return AssetDatabase.FindAssets("t:ResourceTableCollection")
+                .Select(AssetDatabase.GUIDToAssetPath)
+                .Select(AssetDatabase.LoadAssetAtPath<ResourceTableCollection>);
         }
 
         static string GetText(ResourceTableCollection collection, Locale locale, string key)

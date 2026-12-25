@@ -1,0 +1,152 @@
+/* The measures are for a screen of 720 x 720. PanelSettings scales them to the real one. */
+.screen {
+    position: absolute;
+    top: 48px;     /* Below the status bar. */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(16, 20, 28);
+}
+
+/* The victory does not hide the board. */
+.screen-clear {
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.hidden {
+    display: none;
+}
+
+.box {
+    width: 640px;
+    max-width: 100%;
+    padding: 20px 24px;
+    border-radius: 12px;
+    background-color: rgb(26, 32, 46);
+}
+
+.title {
+    margin-bottom: 12px;
+    font-size: 36px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgb(255, 255, 255);
+}
+
+.text {
+    margin-bottom: 14px;
+    font-size: 21px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: rgb(215, 220, 232);
+}
+
+.caption {
+    margin: 8px 0 2px 4px;
+    font-size: 19px;
+    color: rgb(160, 170, 190);
+}
+
+.row {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.row > .button {
+    flex-grow: 1;
+}
+
+.button {
+    min-height: 46px;
+    margin: 4px;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border-width: 2px;
+    border-color: rgb(70, 80, 100);
+    background-color: rgb(40, 48, 68);
+    font-size: 21px;
+    color: rgb(235, 238, 245);
+}
+
+.main {
+    background-color: rgb(34, 110, 62);
+    border-color: rgb(58, 150, 90);
+}
+
+.button:hover {
+    background-color: rgb(58, 70, 98);
+}
+
+.main:hover {
+    background-color: rgb(42, 134, 76);
+}
+
+.button:focus {
+    border-color: rgb(255, 255, 255);
+}
+
+.level {
+    padding: 6px 4px;
+    font-size: 18px;
+}
+
+.level-current {
+    border-color: rgb(80, 220, 120);
+}
+
+.option {
+    margin: 6px 4px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.option .unity-toggle__label {
+    flex-grow: 1;
+    font-size: 19px;
+    color: rgb(160, 170, 190);
+}
+
+.option .unity-toggle__input {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 32px;
+}
+
+.option .unity-toggle__checkmark {
+    width: 32px;
+    height: 32px;
+    border-width: 2px;
+    border-radius: 6px;
+    border-color: rgb(70, 80, 100);
+    background-color: rgb(40, 48, 68);
+    -unity-background-image-tint-color: rgb(80, 220, 120);
+}
+
+.option:focus .unity-toggle__checkmark {
+    border-color: rgb(255, 255, 255);
+}
+
+.language {
+    width: 260px;
+    margin: 0;
+    font-size: 19px;
+}
+
+.language .unity-base-popup-field__input {
+    height: 40px;
+    border-radius: 8px;
+    background-color: rgb(40, 48, 68);
+    border-color: rgb(70, 80, 100);
+    color: rgb(235, 238, 245);
+}
+
+.language .unity-base-popup-field__text {
+    overflow: visible;     /* Otherwise the theme cuts the bottom of letters such as g. */
+}
+
+.language .unity-base-popup-field__arrow {
+    -unity-background-image-tint-color: rgb(235, 238, 245);
+}

@@ -23,18 +23,19 @@
     -unity-font-style: bold;
 }
 
-.status-language {
-    width: 170px;
-    flex-shrink: 0;
-    font-size: 18px;
-}
-
-.status-language .unity-base-popup-field__input {
-    background-color: rgb(32, 38, 52);
+.status-menu {
+    height: 36px;
+    min-width: 110px;
+    margin: 0;
+    padding: 0 16px;
+    border-radius: 6px;
+    border-width: 1px;
     border-color: rgb(70, 80, 100);
+    background-color: rgb(32, 38, 52);
+    font-size: 20px;
     color: rgb(235, 238, 245);
 }
 
-.status-language .unity-base-popup-field__arrow {
-    -unity-background-image-tint-color: rgb(235, 238, 245);
+.status-menu:hover {
+    background-color: rgb(50, 60, 84);
 }

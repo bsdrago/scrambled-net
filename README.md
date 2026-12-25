@@ -6,7 +6,7 @@
 
 A Unity port of the puzzle game **Scrambled Net**, targeting Android, Windows and WebGL. The player rotates the tiles of a scrambled network until every terminal is connected to the server.
 
-Status: in development. The rules of the game are done and tested, and the board can be played with touch, mouse and keyboard, with the data running along the cables, in English and Portuguese. Menus, sounds and saving are still missing.
+Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese. Sounds and saving are still missing.
 
 ### Origin and credits
 
@@ -39,7 +39,7 @@ Unity `7000.0.0b2`, with the Android and Web modules to build for those platform
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
 
-Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar com toque, mouse e teclado, com os dados correndo pelos cabos, em inglês e português. Ainda faltam os menus, os sons e o salvamento.
+Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português. Ainda faltam os sons e o salvamento.
 
 ### Origem e créditos
 

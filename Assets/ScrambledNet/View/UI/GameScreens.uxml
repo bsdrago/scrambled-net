@@ -1,0 +1,203 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:loc="Unity.Localization" xmlns:lui="Unity.Localization.UI">
+    <Style src="GameScreens.uss" />
+
+    <ui:VisualElement name="welcome" class="screen hidden">
+        <ui:VisualElement class="box">
+            <ui:Label text="Scrambled Net" class="title" />
+            <ui:Label class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="welcome.text" />
+                </Bindings>
+            </ui:Label>
+            <ui:Button name="welcome-close" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="welcome.start" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="menu" class="screen hidden">
+        <ui:VisualElement class="box">
+            <ui:Button name="menu-continue" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.continue" />
+                </Bindings>
+            </ui:Button>
+            <ui:Button name="menu-new" class="button">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.new" />
+                </Bindings>
+            </ui:Button>
+            <ui:Label class="caption">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.level" />
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement class="row">
+                <ui:Button name="level-novice" class="button level">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="level.novice" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="level-normal" class="button level">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="level.normal" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="level-expert" class="button level">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="level.expert" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="level-master" class="button level">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="level.master" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="level-insane" class="button level">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="level.insane" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement class="row option">
+                <ui:Label class="caption">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.language" />
+                    </Bindings>
+                </ui:Label>
+                <lui:LanguageDropdown name="menu-language" class="language" />
+            </ui:VisualElement>
+            <ui:Toggle name="menu-animation" class="option">
+                <Bindings>
+                    <loc:LocalizedString property="label" table="Game" entry="menu.animation" />
+                </Bindings>
+            </ui:Toggle>
+            <ui:Toggle name="menu-rotation" class="option">
+                <Bindings>
+                    <loc:LocalizedString property="label" table="Game" entry="menu.rotation" />
+                </Bindings>
+            </ui:Toggle>
+            <ui:VisualElement class="row">
+                <ui:Button name="menu-window" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.window" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="menu-fullscreen" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.fullscreen" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="menu-about" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.about" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="menu-quit" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.quit" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="paused" class="screen hidden">
+        <ui:VisualElement class="box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="paused.title" />
+                </Bindings>
+            </ui:Label>
+            <ui:Button name="paused-close" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="paused.continue" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="rules" class="screen hidden">
+        <ui:VisualElement class="box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="rules.title" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="rules-master" class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="rules.master" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="rules-insane" class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="rules.insane" />
+                </Bindings>
+            </ui:Label>
+            <ui:Button name="rules-ok" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="rules.ok" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="victory" class="screen screen-clear hidden">
+        <ui:VisualElement class="box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="win.title" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="victory-text" class="text" />
+            <ui:Label name="victory-spares" class="text" />
+            <ui:Label class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="win.finish" />
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement class="row">
+                <ui:Button name="victory-new" class="button main">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.new" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="victory-continue" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.continue" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="about" class="screen hidden">
+        <ui:VisualElement class="box">
+            <ui:Label text="Scrambled Net" class="title" />
+            <ui:Label class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="about.text" />
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement class="row">
+                <ui:Button name="about-source" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.source" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="about-publisher" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.publisher" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:Button name="about-back" class="button main">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                </Bindings>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
