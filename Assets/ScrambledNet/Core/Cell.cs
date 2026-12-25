@@ -43,6 +43,7 @@ namespace ScrambledNet.Core
         public bool IsEmpty => Connections == Direction.None;
         public bool IsTerminal => !IsServer && Connections.CountConnections() == 1;
         public bool IsTurning => pendingTurns != 0;
+        public int PendingTurns => pendingTurns;
 
         // Current angle in degrees, clockwise, for drawing.
         public float Angle => IsTurning

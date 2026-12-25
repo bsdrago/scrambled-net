@@ -1,0 +1,49 @@
+// Scrambled Net - Unity port
+// Copyright (C) 2007-2010 Ian Cameron Smith
+// Copyright (C) 2014 Michael Mueller
+// Copyright (C) 2026 Bruno Drago
+//
+// Ported to C# and modified in 2026-12 from NetScramble.java
+// and BoardView.java:
+// https://github.com/SilentServices/Scrambled-Net
+//
+// This program is free software; you can redistribute it and/or modify
+// it under the terms of the GNU General Public License version 2
+// as published by the Free Software Foundation (see LICENSE).
+//
+// This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
+
+using System;
+using ScrambledNet.Core;
+using UnityEngine;
+
+namespace ScrambledNet.View
+{
+    /// <summary>
+    /// The choices of the menu. Unity itself remembers the language and the window.
+    /// </summary>
+    [Serializable]
+    public sealed class Settings
+    {
+        public SkillLevel level = SkillLevel.Novice;
+        public SoundMode soundMode = SoundMode.Full;
+        public bool isAnimated = true;
+        public bool isRotationLocked = true;
+        public bool isSizeCustom;
+        public Vector2Int chosenSize;     // It may be larger than the limit of the window now.
+
+        // The text may come from another version of the game, or be damaged.
+        public void Repair()
+        {
+            if (!Enum.IsDefined(typeof(SkillLevel), level))
+                level = SkillLevel.Novice;
+            if (!Enum.IsDefined(typeof(SoundMode), soundMode))
+                soundMode = SoundMode.Full;
+            if (chosenSize.x < BoardSize.Minimum || chosenSize.y < BoardSize.Minimum)
+            {
+                chosenSize = Vector2Int.zero;
+                isSizeCustom = false;
+            }
+        }
+    }
+}

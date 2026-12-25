@@ -40,18 +40,20 @@ namespace ScrambledNet.View
         float turnProgress;
 
         public Board Board => board;
+        public bool MadeForWideWindow => wasWindowWide;
 
         // The part of the screen height that the status bar covers, from 0 to 1.
         public float BarShare { get; set; }
 
-        public void Build(Board newBoard)
+        // A saved board may have been made for a window of the other shape. If so, it turns.
+        public void Build(Board newBoard, bool? madeForWideWindow = null)
         {
             foreach (CellView view in views.Values)
                 Destroy(view.gameObject);
             views.Clear();
 
             board = newBoard;
-            wasWindowWide = IsWindowWide;
+            wasWindowWide = madeForWideWindow ?? IsWindowWide;
             isTurned = false;     // A new board already has the shape that the player wants.
             turnProgress = 0f;
             foreach (Cell cell in board.Cells)

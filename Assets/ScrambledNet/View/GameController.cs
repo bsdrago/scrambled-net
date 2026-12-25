@@ -19,6 +19,10 @@ namespace ScrambledNet.View
         // Time to see the network light up before the victory screen.
         const float VictoryDelay = 1.2f;
 
+        // The browser may close the page without warning, so leaving is not the only moment to save.
+        const float SaveInterval = 5f;
+        const float SaveDelayAfterMove = 0.5f;
+
         [SerializeField] BoardView boardView;
         [SerializeField] BoardInput boardInput;
         [SerializeField] SignalView signalView;
@@ -27,9 +31,10 @@ namespace ScrambledNet.View
         [SerializeField] SoundPlayer sounds;
         [SerializeField] InputActionAsset actions;
 
-        [Header("First game")]
+        [Header("First game, before there is a saved one")]
         [SerializeField] SkillLevel level = SkillLevel.Novice;
-        [Tooltip("Zero chooses a new board each time.")]
+        [Tooltip("Zero continues the saved game, or chooses a new board. "
+            + "Another number always starts this level with this board.")]
         [SerializeField] int seed;
 
         readonly GameSession session = new GameSession();
@@ -40,6 +45,7 @@ namespace ScrambledNet.View
         bool isStartPending;
         bool isVictoryPending;
         float victoryTimer;
+        float saveTimer;
 
         void Awake()
         {
@@ -76,8 +82,25 @@ namespace ScrambledNet.View
 
         void Start()
         {
-            StartGame(level);
+            Settings settings = screens.Settings;
+            sounds.SetMode(settings.soundMode);
+            signalView.enabled = settings.isAnimated;
+
+            if (seed == 0 && ContinueGame(SaveStore.ReadGame()))
+                return;
+            StartGame(seed == 0 && SaveStore.HasSettings ? settings.level : level);
             screens.Show(ScreenId.Welcome);
+        }
+
+        // Opens the game that was left, paused: the clock waits for the player.
+        bool ContinueGame(SavedGame saved)
+        {
+            if (!session.Restore(saved))
+                return false;
+
+            ShowGame(saved.wideWindow);
+            screens.Show(ScreenId.Paused);
+            return true;
         }
 
         public void StartGame(SkillLevel newLevel)
@@ -89,13 +112,20 @@ namespace ScrambledNet.View
                 session.StartGame(newLevel, size.x, size.y, random);
             else
                 session.StartGame(newLevel, isPortrait, random);
-            boardView.Build(session.Board);
+            ShowGame(null);
+            isStartPending = true;
+            screens.Close();
+        }
+
+        void ShowGame(bool? madeForWideWindow)
+        {
+            boardView.Build(session.Board, madeForWideWindow);
             signalView.Build(boardView);
             lastTurnedCell = null;
-            isStartPending = true;
+            isStartPending = false;
             isVictoryPending = false;
-            screens.SetLevel(newLevel);
-            screens.Close();
+            saveTimer = 0f;
+            screens.SetLevel(session.Level);
         }
 
         void Update()
@@ -113,6 +143,7 @@ namespace ScrambledNet.View
             PlayStart();
             session.Tick(Time.deltaTime);
             UpdateVictory();
+            UpdateSave();
             boardView.Render(session.IsSolved);
             statusBar.Render(session);
             signalView.Render(session.State == GameState.Running ? Time.deltaTime : 0f);
@@ -167,16 +198,56 @@ namespace ScrambledNet.View
             }
         }
 
+        void UpdateSave()
+        {
+            if (session.State != GameState.Running || session.IsSolved)
+                return;
+
+            saveTimer -= Time.unscaledDeltaTime;
+            if (saveTimer <= 0f)
+                SaveGame();
+        }
+
+        void SaveSoon()
+        {
+            saveTimer = Mathf.Min(saveTimer, SaveDelayAfterMove);
+        }
+
+        // A solved game has nothing to continue: the next opening begins another one.
+        void SaveGame()
+        {
+            saveTimer = SaveInterval;
+            if (session.IsSolved)
+            {
+                SaveStore.DeleteGame();
+                return;
+            }
+            SavedGame saved = session.Save();
+            saved.wideWindow = boardView.MadeForWideWindow;
+            SaveStore.WriteGame(saved);
+        }
+
+        void OnApplicationQuit()
+        {
+            SaveGame();
+        }
+
         // The player went to another window. In the editor this would only get in the way.
         void OnApplicationFocus(bool hasFocus)
         {
-            if (!hasFocus && !Application.isEditor)
+            if (hasFocus || session.Board == null)
+                return;
+            SaveGame();
+            if (!Application.isEditor)
                 PauseIfPlaying();
         }
 
         void OnApplicationPause(bool isPaused)
         {
-            if (isPaused && !Application.isEditor)
+            if (!isPaused || session.Board == null)
+                return;
+            SaveGame();
+            if (!Application.isEditor)
                 PauseIfPlaying();
         }
 
@@ -217,6 +288,7 @@ namespace ScrambledNet.View
                 return;
             }
             sounds.Play(sounds.turn);
+            SaveSoon();
             lastTurnedCell = cell;
             signalView.Clear(cell);
         }
@@ -226,6 +298,7 @@ namespace ScrambledNet.View
             if (session.ToggleLock(cell))
             {
                 sounds.Play(sounds.pop);
+                SaveSoon();
                 return;
             }
             boardView.Shine(cell);     // Empty.
@@ -246,6 +319,7 @@ namespace ScrambledNet.View
                 boardView.Shine(lastTurnedCell);
 
             sounds.Play(sounds.win);
+            SaveGame();
             isVictoryPending = !session.SolverUsed;
             victoryTimer = VictoryDelay;
         }

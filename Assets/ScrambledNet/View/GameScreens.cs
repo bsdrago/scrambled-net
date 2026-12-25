@@ -57,20 +57,15 @@ namespace ScrambledNet.View
         PanelRenderer panel;
         VisualElement root;
         int uiVersion;
-        SkillLevel level;
-        SoundMode soundMode = SoundMode.Full;
-        bool isAnimated = true;
-        bool isRotationLocked = true;
-        bool isSizeCustom;
-        Vector2Int chosenSize;     // It may be larger than the limit of the window now.
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
         public ScreenId Current { get; private set; }
+        public Settings Settings { get; private set; }
 
         // The size for the next game, in columns and rows. Null means the size of the level.
-        public Vector2Int? CustomSize => isSizeCustom ? LimitedSize : (Vector2Int?)null;
+        public Vector2Int? CustomSize => Settings.isSizeCustom ? LimitedSize : (Vector2Int?)null;
 
-        Vector2Int LimitedSize => Vector2Int.Min(chosenSize, sizeLimit);
+        Vector2Int LimitedSize => Vector2Int.Min(Settings.chosenSize, sizeLimit);
 
         public bool IsOpen => Current != ScreenId.None;
 
@@ -79,6 +74,8 @@ namespace ScrambledNet.View
 
         void Awake()
         {
+            Settings = SaveStore.ReadSettings();
+
             // The other texts are bound in the UXML. These ones need the numbers of the game.
             victoryText.LocalVariables.Add(time, "time");
             victoryText.LocalVariables.Add(clicks, "clicks");
@@ -98,7 +95,7 @@ namespace ScrambledNet.View
 
         void Start()
         {
-            ScreenRotation.SetLocked(isRotationLocked);
+            ScreenRotation.SetLocked(Settings.isRotationLocked);
         }
 
         void OnDestroy()
@@ -118,7 +115,7 @@ namespace ScrambledNet.View
             SetUpMenu();
 
             OnClick("rules-ok", Close);
-            OnClick("victory-new", () => NewGameRequested?.Invoke(level));
+            OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
             OnClick("victory-continue", Close);
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
             OnClick("about-publisher", () => Application.OpenURL(PublisherUrl));
@@ -141,29 +138,32 @@ namespace ScrambledNet.View
         void SetUpMenu()
         {
             OnClick("menu-continue", Close);
-            OnClick("menu-new", () => NewGameRequested?.Invoke(level));
+            OnClick("menu-new", () => NewGameRequested?.Invoke(Settings.level));
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
                 OnClick(GetLevelButton(choice), () => NewGameRequested?.Invoke(choice));
 
             foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
                 OnClick(GetSoundButton(mode), () => ChangeSound(mode));
 
-            OnToggle("menu-animation", isAnimated, value =>
+            OnToggle("menu-animation", Settings.isAnimated, value =>
             {
-                isAnimated = value;
+                Settings.isAnimated = value;
+                SaveStore.WriteSettings(Settings);
                 AnimationChanged?.Invoke(value);
             });
-            OnToggle("menu-rotation", isRotationLocked, value =>
+            OnToggle("menu-rotation", Settings.isRotationLocked, value =>
             {
-                isRotationLocked = value;
+                Settings.isRotationLocked = value;
+                SaveStore.WriteSettings(Settings);
                 ScreenRotation.SetLocked(value);
             });
 
-            OnToggle("menu-size", isSizeCustom, value =>
+            OnToggle("menu-size", Settings.isSizeCustom, value =>
             {
-                isSizeCustom = value;
-                if (chosenSize == Vector2Int.zero)
-                    chosenSize = GetLevelSize();
+                Settings.isSizeCustom = value;
+                if (Settings.chosenSize == Vector2Int.zero)
+                    Settings.chosenSize = GetLevelSize();
+                SaveStore.WriteSettings(Settings);
                 Refresh();
             });
             OnHold("columns-less", () => ChangeSize(-1, 0));
@@ -191,7 +191,7 @@ namespace ScrambledNet.View
 
         public void ShowRules(SkillLevel newLevel)
         {
-            level = newLevel;
+            Settings.level = newLevel;
             Show(ScreenId.Rules);
         }
 
@@ -208,7 +208,8 @@ namespace ScrambledNet.View
 
         void ChangeSound(SoundMode mode)
         {
-            soundMode = mode;
+            Settings.soundMode = mode;
+            SaveStore.WriteSettings(Settings);
             Refresh();
             SoundChanged?.Invoke(mode);
         }
@@ -224,7 +225,7 @@ namespace ScrambledNet.View
         // The size of the level, lying down or standing up like the window.
         Vector2Int GetLevelSize()
         {
-            BoardSize size = BoardSize.For(level);
+            BoardSize size = BoardSize.For(Settings.level);
             return Screen.height >= Screen.width
                 ? new Vector2Int(size.Minor, size.Major)
                 : new Vector2Int(size.Major, size.Minor);
@@ -234,7 +235,8 @@ namespace ScrambledNet.View
         {
             Vector2Int size = LimitedSize + new Vector2Int(columnStep, rowStep);
             size.Clamp(new Vector2Int(BoardSize.Minimum, BoardSize.Minimum), sizeLimit);
-            chosenSize = size;
+            Settings.chosenSize = size;
+            SaveStore.WriteSettings(Settings);
             RefreshSize();
         }
 
@@ -250,7 +252,8 @@ namespace ScrambledNet.View
 
         public void SetLevel(SkillLevel newLevel)
         {
-            level = newLevel;
+            Settings.level = newLevel;
+            SaveStore.WriteSettings(Settings);
             Refresh();
         }
 
@@ -273,16 +276,16 @@ namespace ScrambledNet.View
             }
 
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
-                root.Q(GetLevelButton(choice)).EnableInClassList(CurrentClass, choice == level);
+                root.Q(GetLevelButton(choice)).EnableInClassList(CurrentClass, choice == Settings.level);
             foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
-                root.Q(GetSoundButton(mode)).EnableInClassList(CurrentClass, mode == soundMode);
+                root.Q(GetSoundButton(mode)).EnableInClassList(CurrentClass, mode == Settings.soundMode);
 
-            SetVisible("rules-master", level == SkillLevel.Master);
-            SetVisible("rules-insane", level == SkillLevel.Insane);
+            SetVisible("rules-master", Settings.level == SkillLevel.Master);
+            SetVisible("rules-insane", Settings.level == SkillLevel.Insane);
             SetVisible("victory-spares", spares.Value > 0);
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
-            SetVisible("size-choice", isSizeCustom);
+            SetVisible("size-choice", Settings.isSizeCustom);
             RefreshSize();
             RefreshDisplayButtons();
             FocusMainButton();

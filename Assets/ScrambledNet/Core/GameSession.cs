@@ -66,6 +66,53 @@ namespace ScrambledNet.Core
             State = GameState.Running;
         }
 
+        public SavedGame Save()
+        {
+            var saved = new SavedGame
+            {
+                level = (int)Level,
+                width = Board.Width,
+                height = Board.Height,
+                server = IndexOf(Board.Server),
+                lastClicked = lastClickedCell == null ? -1 : IndexOf(lastClickedCell),
+                clicks = Clicks,
+                elapsedTime = ElapsedTime,
+                solverUsed = SolverUsed,
+                cells = new int[Board.Width * Board.Height]
+            };
+            foreach (Cell cell in Board.Cells)
+                saved.cells[IndexOf(cell)] = SavedGame.Pack(cell, Solution[cell.X, cell.Y]);
+            return saved;
+        }
+
+        // Continues a saved game. Returns false, and changes nothing, if it cannot be used.
+        public bool Restore(SavedGame saved)
+        {
+            if (saved == null || !saved.IsValid)
+                return false;
+
+            Level = (SkillLevel)saved.level;
+            Board = new Board(saved.width, saved.height, LevelRules.For(Level).Wraps);
+            Solution = new Direction[saved.width, saved.height];
+            foreach (Cell cell in Board.Cells)
+                Solution[cell.X, cell.Y] = SavedGame.Unpack(saved.cells[IndexOf(cell)], cell);
+            Board.Server = CellAt(saved.server);
+            Board.Server.IsServer = true;
+            NetworkTracer.UpdateConnections(Board);
+
+            Clicks = saved.clicks;
+            ElapsedTime = saved.elapsedTime;
+            IsSolved = false;
+            SolverUsed = saved.solverUsed;
+            lastClickedCell = saved.lastClicked < 0 ? null : CellAt(saved.lastClicked);
+            State = GameState.Running;
+            return true;
+        }
+
+        int IndexOf(Cell cell) => cell.X * Board.Height + cell.Y;
+
+        Cell CellAt(int index) => Board[index / Board.Height, index % Board.Height];
+
         public void Pause()
         {
             if (State == GameState.Running)
