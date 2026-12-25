@@ -224,7 +224,8 @@
 /* Over the list, so that the columns stay under their titles. */
 #records-list .unity-scroll-view__vertical-scroller,
 #help-list .unity-scroll-view__vertical-scroller,
-#theme-list .unity-scroll-view__vertical-scroller {
+#theme-list .unity-scroll-view__vertical-scroller,
+#colors-parts .unity-scroll-view__vertical-scroller {
     position: absolute;
     top: 0;
     right: 0;
@@ -236,28 +237,34 @@
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
 #theme-list .unity-scroller__low-button,
+#colors-parts .unity-scroller__low-button,
 #records-list .unity-scroller__high-button,
 #help-list .unity-scroller__high-button,
-#theme-list .unity-scroller__high-button {
+#theme-list .unity-scroller__high-button,
+#colors-parts .unity-scroller__high-button,
+#colors-parts .unity-scroller__high-button {
     display: none;
 }
 
 #records-list .unity-scroller__slider,
 #help-list .unity-scroller__slider,
-#theme-list .unity-scroller__slider {
+#theme-list .unity-scroller__slider,
+#colors-parts .unity-scroller__slider {
     margin: 0;
 }
 
 #records-list .unity-base-slider__tracker,
 #help-list .unity-base-slider__tracker,
-#theme-list .unity-base-slider__tracker {
+#theme-list .unity-base-slider__tracker,
+#colors-parts .unity-base-slider__tracker {
     border-width: 0;
     background-color: rgb(32, 39, 56);
 }
 
 #records-list .unity-base-slider__dragger,
 #help-list .unity-base-slider__dragger,
-#theme-list .unity-base-slider__dragger {
+#theme-list .unity-base-slider__dragger,
+#colors-parts .unity-base-slider__dragger {
     border-width: 0;
     border-radius: 6px;
     background-color: rgb(90, 102, 128);
@@ -332,7 +339,8 @@
     background-size: contain;
 }
 
-#theme-list .unity-scroll-view__content-container {
+#theme-list .unity-scroll-view__content-container,
+#colors-parts .unity-scroll-view__content-container {
     flex-direction: row;
     flex-wrap: wrap;
 }
@@ -353,4 +361,114 @@
 .theme-name {
     margin-top: 4px;
     font-size: 18px;
+}
+
+.colors-body {
+    flex-direction: row;
+    flex-shrink: 1;
+    min-height: 0;
+    margin-bottom: 10px;
+}
+
+.colors-panel {
+    flex-shrink: 0;
+    width: 400px;
+    margin-right: 16px;
+}
+
+/* Five cells in each line. */
+.colors-preview {
+    flex-direction: row;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    align-self: center;
+    width: 332px;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.colors-preview > .tile {
+    width: 64px;
+    height: 64px;
+}
+
+.start-caption {
+    margin: 0;
+}
+
+.start-name {
+    flex-grow: 1;
+    flex-basis: 0;
+    white-space: normal;
+    font-size: 19px;
+    -unity-text-align: middle-center;
+    color: rgb(235, 238, 245);
+}
+
+.color-slider {
+    height: 38px;
+    margin: 5px 4px;
+}
+
+.color-slider > .unity-label {
+    min-width: 120px;
+    font-size: 19px;
+    -unity-text-align: middle-left;
+    color: rgb(160, 170, 190);
+}
+
+/* ColorEditor paints the track with the colors that it leads to. */
+.color-slider .unity-base-slider__tracker {
+    top: 9px;
+    height: 20px;
+    margin: 0;
+    border-width: 0;
+    border-radius: 6px;
+    background-size: 100% 100%;
+}
+
+.color-slider .unity-base-slider__dragger {
+    top: 2px;
+    width: 16px;
+    height: 34px;
+    margin: 0;
+    border-width: 3px;
+    border-radius: 6px;
+    border-color: rgb(20, 24, 34);
+    background-color: rgb(255, 255, 255);
+}
+
+#colors-parts {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.part {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    width: 45%;
+    margin: 3px 1%;
+    padding: 4px 8px;
+}
+
+.swatch {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    margin-right: 12px;
+    border-width: 2px;
+    border-radius: 6px;
+    border-color: rgb(110, 122, 148);
+}
+
+.part-name {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    margin: 0;
+    padding: 0;
+    font-size: 17px;
+    -unity-text-align: middle-left;
+    white-space: normal;
 }

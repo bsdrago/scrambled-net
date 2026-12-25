@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f470da5317e97046b3eb7871564d8d8, type: 3}
   m_Name: ModernTiles
   m_EditorClassIdentifier: ScrambledNet.View::ScrambledNet.View.TileSprites
+  isWhite: 1
   connectedCables:
   - {fileID: 0}
   - {fileID: 21300000, guid: be4e33d4466ea8147820fe81ef2c7a72, type: 3}

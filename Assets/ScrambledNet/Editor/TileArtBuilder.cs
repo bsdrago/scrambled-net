@@ -112,6 +112,7 @@ namespace ScrambledNet.Editor
         static void FillModern(string assetName, string offSuffix)
         {
             TileSprites tiles = LoadTiles(assetName);
+            tiles.isWhite = true;
             FillCables(tiles.connectedCables, "Modern/", "");
             FillCables(tiles.disconnectedCables, "Modern/", offSuffix);
             tiles.normalTile = LoadSprite("Modern/face");

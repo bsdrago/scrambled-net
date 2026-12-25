@@ -29,7 +29,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 | Keyboard | Arrows and the keys above | Also WASD, and Esc for the menu. The number keys 0, 4, 6 and 9 were left out |
 | Languages | English and Chinese (Simplified and Traditional), following the device | English and Portuguese, with a choice in the menu |
 | Images | Tiles of 64 x 64 pixels | 256 x 256, rendered from the original SVG files. Tile backgrounds and pulses were redrawn |
-| Themes | One look | Nine, chosen the first time the game opens or later in the menu: the classic images and a modern drawing in eight sets of colors, among them two of high contrast, one in orange and blue for color blindness, and two that imitate old monitors |
+| Themes | One look | Nine, chosen the first time the game opens or later in the menu: the classic images and a modern drawing in eight sets of colors, among them two of high contrast, one in orange and blue for color blindness, and two that imitate old monitors. The player can also start from one of the eight and change the color of each of its 23 parts |
 | Data in the cables | Pulses, and a flash at the terminal | The same, with small sparks along the way. The option of the menu turns everything off |
 | Logo | An icon and a background picture | A logo drawn for this port, with tiles and a cable, and another icon |
 | Phones | Android menus | Menus that fill the screen and stay clear of the front camera |
@@ -75,7 +75,7 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 | Teclado | Setas e as teclas acima | Também WASD, e Esc para o menu. As teclas 0, 4, 6 e 9 ficaram de fora |
 | Idiomas | Inglês e chinês (simplificado e tradicional), conforme o aparelho | Inglês e português, com escolha no menu |
 | Imagens | Peças de 64 x 64 pixels | 256 x 256, geradas dos SVGs originais. Fundos das peças e pulsos foram redesenhados |
-| Temas | Um visual só | Nove, escolhidos na primeira abertura ou depois, no menu: as imagens clássicas e um desenho moderno em oito jogos de cores, entre eles dois de alto contraste, um em laranja e azul para daltonismo e dois que imitam monitores antigos |
+| Temas | Um visual só | Nove, escolhidos na primeira abertura ou depois, no menu: as imagens clássicas e um desenho moderno em oito jogos de cores, entre eles dois de alto contraste, um em laranja e azul para daltonismo e dois que imitam monitores antigos. O jogador também pode partir de um dos oito e mudar a cor de cada uma das 23 partes |
 | Dados nos cabos | Pulsos e um clarão no terminal | O mesmo, com pequenas faíscas pelo caminho. A opção do menu desliga tudo |
 | Logotipo | Um ícone e uma imagem de fundo | Um logotipo desenhado para este port, com peças e um cabo, e outro ícone |
 | Celular | Menus do Android | Menus que ocupam a tela toda e ficam longe da câmera frontal |

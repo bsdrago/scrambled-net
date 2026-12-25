@@ -21,7 +21,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -71,6 +71,7 @@ namespace ScrambledNet.View
         bool isSolved;
         bool hasRecord;
         bool isNewRecord;
+        ColorEditor colorEditor;
         ScreenId afterThemes = ScreenId.Menu;
         Rect phoneArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
@@ -87,7 +88,9 @@ namespace ScrambledNet.View
         public bool IsOpen => Current != ScreenId.None;
 
         // A theme that no longer exists is the same as none.
-        public Theme CurrentTheme => Array.Find(themes, theme => theme.Id == Settings.themeId) ?? themes[0];
+        public Theme CurrentTheme => Settings.themeId == Theme.CustomId && colorEditor.HasCustom
+            ? colorEditor.Theme
+            : Array.Find(themes, theme => theme.Id == Settings.themeId) ?? themes[0];
 
         // After a victory the board stays in sight, with the data running.
         public bool CoversBoard => IsOpen && Current != ScreenId.Victory;
@@ -95,6 +98,8 @@ namespace ScrambledNet.View
         void Awake()
         {
             Settings = SaveStore.ReadSettings();
+            colorEditor = new ColorEditor(themes, Settings);
+            colorEditor.Changed += OnColorsChanged;
 
             // The other texts are bound in the UXML. These ones need the numbers of the game.
             victoryText.LocalVariables.Add(time, "time");
@@ -125,6 +130,7 @@ namespace ScrambledNet.View
         void OnDestroy()
         {
             panel.UnregisterUIReloadCallback(OnUIReload);
+            colorEditor.Dispose();
         }
 
         void OnUIReload(PanelRenderer panelRenderer, VisualElement newRoot, int version)
@@ -282,13 +288,24 @@ namespace ScrambledNet.View
         {
             var list = root.Q("theme-list");
             foreach (Theme theme in themes)
-            {
-                Button button = ThemePreview.CreateButton(theme, Table);
-                button.clicked += () => ChangeTheme(theme);
-                list.Add(button);
-            }
+                AddThemeButton(list, theme);
+            if (colorEditor.HasCustom)
+                AddThemeButton(list, colorEditor.Theme);
+
             OnClick("themes-ok", CloseThemes);
+            OnClick("themes-colors", ShowColors);
+            OnClick("colors-ok", CloseColors);
+            colorEditor.SetUp(root);
             RefreshTheme();
+        }
+
+        // The custom theme is made again when it changes, so the button only knows the name.
+        void AddThemeButton(VisualElement list, Theme theme)
+        {
+            string id = theme.Id;
+            Button button = ThemePreview.CreateButton(theme, Table);
+            button.clicked += () => ChangeTheme(id);
+            list.Add(button);
         }
 
         // The first time the game opens, the player chooses the theme before anything else.
@@ -316,12 +333,49 @@ namespace ScrambledNet.View
             Show(afterThemes);
         }
 
-        void ChangeTheme(Theme theme)
+        void ChangeTheme(string id)
         {
-            Settings.themeId = theme.Id;
+            Settings.themeId = id;
             SaveStore.WriteSettings(Settings);
             RefreshTheme();
-            ThemeChanged?.Invoke(theme);
+            ThemeChanged?.Invoke(CurrentTheme);
+        }
+
+        void ShowColors()
+        {
+            colorEditor.Open(CurrentTheme);
+            Show(ScreenId.Colors);
+        }
+
+        public void CloseColors()
+        {
+            SaveStore.WriteSettings(Settings);
+            Show(ScreenId.Themes);
+        }
+
+        // The system may close the game while the player is still changing the colors.
+        void OnApplicationPause(bool isPaused)
+        {
+            if (isPaused && Current == ScreenId.Colors)
+                SaveStore.WriteSettings(Settings);
+        }
+
+        void OnApplicationQuit()
+        {
+            OnApplicationPause(true);
+        }
+
+        // A drag calls it many times, so the settings are written when the screen closes.
+        void OnColorsChanged()
+        {
+            Settings.themeId = Theme.CustomId;
+            var button = root.Q<Button>(ThemePreview.GetButtonName(colorEditor.Theme));
+            if (button == null)
+                AddThemeButton(root.Q("theme-list"), colorEditor.Theme);
+            else
+                ThemePreview.FillStrip(button.Q(null, "theme-strip"), colorEditor.Theme);
+            RefreshTheme();
+            ThemeChanged?.Invoke(CurrentTheme);
         }
 
         // The drawings of the instructions also follow the theme.

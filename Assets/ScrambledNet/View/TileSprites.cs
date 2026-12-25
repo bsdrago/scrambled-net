@@ -31,6 +31,9 @@ namespace ScrambledNet.View
     [CreateAssetMenu(menuName = "Scrambled Net/Tile Sprites")]
     public sealed class TileSprites : ScriptableObject
     {
+        [Tooltip("White images take any color. Painted ones do not, so the player cannot change them.")]
+        public bool isWhite;
+
         [Header("Index = direction bits (0 to 15)")]
         public Sprite[] connectedCables = new Sprite[16];
         public Sprite[] disconnectedCables = new Sprite[16];

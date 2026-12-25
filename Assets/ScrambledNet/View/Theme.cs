@@ -4,6 +4,7 @@
 // This program is free software; you can redistribute it and/or modify
 // it under the terms of the GNU General Public License version 2
 // as published by the Free Software Foundation (see LICENSE).
+using System;
 using UnityEngine;
 
 namespace ScrambledNet.View
@@ -17,6 +18,27 @@ namespace ScrambledNet.View
         ServerFrame, ServerRack, LedOn, LedWait
     }
 
+    /// <summary>A color that the player changed, as text, so that it survives new parts and versions.</summary>
+    [Serializable]
+    public struct PartColor
+    {
+        public string part;
+        public string color;
+
+        public PartColor(ThemePart part, Color color)
+        {
+            this.part = part.ToString();
+            this.color = "#" + ColorUtility.ToHtmlStringRGB(color);
+        }
+
+        public bool TryRead(out ThemePart themePart, out Color themeColor)
+        {
+            themeColor = default;
+            return Enum.TryParse(part, out themePart) && Enum.IsDefined(typeof(ThemePart), themePart)
+                && ColorUtility.TryParseHtmlString(color, out themeColor);
+        }
+    }
+
     /// <summary>
     /// A set of images and the colors that paint them. The SpriteRenderer multiplies the image by
     /// the color, so white images take any color and painted images stay the same with white.
@@ -24,6 +46,8 @@ namespace ScrambledNet.View
     [CreateAssetMenu(menuName = "Scrambled Net/Theme")]
     public sealed class Theme : ScriptableObject
     {
+        public const string CustomId = "custom";
+
         [Tooltip("Saved with the choice of the player. The name on the screen is the text theme.<id>.")]
         [SerializeField] string id;
         [SerializeField] TileSprites sprites;
@@ -62,32 +86,56 @@ namespace ScrambledNet.View
         public string Id => id;
         public TileSprites Sprites => sprites;
 
-        public Color GetColor(ThemePart part) => part switch
+        /// <summary>Makes a theme with the images and colors of another one, ready to be changed.</summary>
+        public static Theme CreateCustom(Theme start, PartColor[] changes)
         {
-            ThemePart.Background => background,
-            ThemePart.Tile => tile,
-            ThemePart.TileEdge => tileEdge,
-            ThemePart.LockedTile => lockedTile,
-            ThemePart.EmptyTile => emptyTile,
-            ThemePart.Padlock => padlock,
-            ThemePart.Focus => focus,
-            ThemePart.Shine => shine,
-            ThemePart.CableOn => cableOn,
-            ThemePart.CableOff => cableOff,
-            ThemePart.Data => data,
-            ThemePart.DataEdge => dataEdge,
-            ThemePart.Spark => spark,
-            ThemePart.Glow => glow,
-            ThemePart.FrameOn => frameOn,
-            ThemePart.FrameOff => frameOff,
-            ThemePart.ScreenOn => screenOn,
-            ThemePart.ScreenOff => screenOff,
-            ThemePart.Bars => bars,
-            ThemePart.ServerFrame => serverFrame,
-            ThemePart.ServerRack => serverRack,
-            ThemePart.LedOn => ledOn,
-            ThemePart.LedWait => ledWait,
-            _ => Color.white
-        };
+            Theme theme = Instantiate(start);
+            theme.hideFlags = HideFlags.DontSave;
+            theme.id = CustomId;
+            foreach (PartColor change in changes)
+            {
+                if (change.TryRead(out ThemePart part, out Color color))
+                    theme.SetColor(part, color);
+            }
+            return theme;
+        }
+
+        public Color GetColor(ThemePart part) => FindColor(part);
+
+        public void SetColor(ThemePart part, Color color)
+        {
+            FindColor(part) = color;
+        }
+
+        ref Color FindColor(ThemePart part)
+        {
+            switch (part)
+            {
+                case ThemePart.Background: return ref background;
+                case ThemePart.Tile: return ref tile;
+                case ThemePart.TileEdge: return ref tileEdge;
+                case ThemePart.LockedTile: return ref lockedTile;
+                case ThemePart.EmptyTile: return ref emptyTile;
+                case ThemePart.Padlock: return ref padlock;
+                case ThemePart.Focus: return ref focus;
+                case ThemePart.Shine: return ref shine;
+                case ThemePart.CableOn: return ref cableOn;
+                case ThemePart.CableOff: return ref cableOff;
+                case ThemePart.Data: return ref data;
+                case ThemePart.DataEdge: return ref dataEdge;
+                case ThemePart.Spark: return ref spark;
+                case ThemePart.Glow: return ref glow;
+                case ThemePart.FrameOn: return ref frameOn;
+                case ThemePart.FrameOff: return ref frameOff;
+                case ThemePart.ScreenOn: return ref screenOn;
+                case ThemePart.ScreenOff: return ref screenOff;
+                case ThemePart.Bars: return ref bars;
+                case ThemePart.ServerFrame: return ref serverFrame;
+                case ThemePart.ServerRack: return ref serverRack;
+                case ThemePart.LedOn: return ref ledOn;
+                case ThemePart.LedWait: return ref ledWait;
+                default: throw new ArgumentOutOfRangeException(nameof(part));
+            }
+        }
     }
 }

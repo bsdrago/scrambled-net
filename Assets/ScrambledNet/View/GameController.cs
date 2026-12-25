@@ -196,6 +196,8 @@ namespace ScrambledNet.View
         {
             if (screens.Current == ScreenId.Themes)
                 screens.CloseThemes();
+            else if (screens.Current == ScreenId.Colors)
+                screens.CloseColors();
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Records)

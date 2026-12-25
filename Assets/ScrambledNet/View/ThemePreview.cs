@@ -52,16 +52,15 @@ namespace ScrambledNet.View
 
             var strip = new VisualElement();
             strip.AddToClassList("theme-strip");
-            strip.style.backgroundColor = theme.background;
             foreach (string[] contents in Sample)
             {
                 var tile = new VisualElement();
                 tile.AddToClassList(TileClass);
                 foreach (string content in contents)
                     tile.AddToClassList(content);
-                Fill(tile, theme);
                 strip.Add(tile);
             }
+            FillStrip(strip, theme);
             button.Add(strip);
 
             var label = new Label();
@@ -71,6 +70,13 @@ namespace ScrambledNet.View
             label.SetBinding("text", text);
             button.Add(label);
             return button;
+        }
+
+        /// <summary>Paints a group of cells and what is behind them.</summary>
+        public static void FillStrip(VisualElement strip, Theme theme)
+        {
+            strip.style.backgroundColor = theme.background;
+            strip.Query(null, TileClass).ForEach(tile => Fill(tile, theme));
         }
 
         public static void Fill(VisualElement tile, Theme theme)
@@ -95,6 +101,8 @@ namespace ScrambledNet.View
                         isOn ? theme.cableOn : theme.cableOff);
             }
 
+            if (tile.ClassListContains("spark"))
+                Add(tile, sprites.glow, theme.spark);
             if (tile.ClassListContains("data"))
                 Add(tile, sprites.pulse, theme);
             if (tile.ClassListContains("server"))
@@ -103,6 +111,10 @@ namespace ScrambledNet.View
                 Add(tile, sprites.terminalOn, theme);
             if (tile.ClassListContains("terminal-off"))
                 Add(tile, sprites.terminalOff, theme);
+            if (tile.ClassListContains("glow"))
+                Add(tile, sprites.glow, theme.glow);
+            if (tile.ClassListContains("shine"))
+                Add(tile, sprites.shine[sprites.shine.Length / 2], theme.shine);
             if (tile.ClassListContains("tile-focus"))
                 Add(tile, sprites.focus, theme.focus);
         }

@@ -214,3 +214,99 @@
     height: 180px;
     margin-bottom: 12px;
 }
+
+/* Upright, the colors go one below the other: the sample, the sliders and the parts. */
+.phone .colors-body {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.phone .colors-panel {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 12px;
+}
+
+.phone .colors-preview {
+    width: 432px;
+}
+
+.phone .colors-preview > .tile {
+    width: 84px;
+    height: 84px;
+}
+
+.phone .start-name {
+    font-size: 27px;
+}
+
+.phone .color-slider {
+    height: 64px;
+}
+
+.phone .color-slider > .unity-label {
+    min-width: 170px;
+    font-size: 27px;
+}
+
+.phone .color-slider .unity-base-slider__tracker {
+    top: 16px;
+    height: 32px;
+}
+
+.phone .color-slider .unity-base-slider__dragger {
+    top: 4px;
+    width: 30px;
+    height: 56px;
+}
+
+.phone .part {
+    min-height: 72px;
+}
+
+.phone .swatch {
+    width: 48px;
+    height: 48px;
+}
+
+.phone .part-name {
+    font-size: 25px;
+}
+
+.phone-lying .colors-body {
+    flex-direction: row;
+}
+
+.phone-lying .colors-panel {
+    width: 52%;
+    margin-right: 16px;
+}
+
+/* One line of cells, so that the sliders fit. */
+.phone-lying .colors-preview {
+    width: 512px;
+}
+
+.phone-lying .colors-preview > .tile {
+    width: 50px;
+    height: 50px;
+}
+
+.phone-lying .color-slider {
+    height: 50px;
+    margin: 2px 4px;
+}
+
+.phone-lying .part-name {
+    font-size: 22px;
+}
+
+.phone-lying .color-slider .unity-base-slider__tracker {
+    top: 11px;
+    height: 28px;
+}
+
+.phone-lying .color-slider .unity-base-slider__dragger {
+    top: 2px;
+    height: 46px;
+}

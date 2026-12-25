@@ -4,6 +4,7 @@
 // This program is free software; you can redistribute it and/or modify
 // it under the terms of the GNU General Public License version 2
 // as published by the Free Software Foundation (see LICENSE).
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using NUnit.Framework;
@@ -73,6 +74,82 @@ namespace ScrambledNet.Tests
             Assert.That(GetContrast(theme.cableOn, theme.cableOff), Is.GreaterThan(1.4f));
             Assert.That(GetContrast(theme.shine, theme.tile), Is.GreaterThan(ConnectedContrast));
         }
+
+        [Test]
+        public void EveryPart_HasItsOwnColorAndName([Values] ThemePart part)
+        {
+            Theme theme = Theme.CreateCustom(FindTheme("modern"), Array.Empty<PartColor>());
+            var others = Enum.GetValues(typeof(ThemePart)).Cast<ThemePart>().Where(other => other != part)
+                .ToDictionary(other => other, theme.GetColor);
+            var color = new Color(0.25f, 0.5f, 0.75f);
+            theme.SetColor(part, color);
+
+            Assert.That(theme.GetColor(part), Is.EqualTo(color));
+            foreach (KeyValuePair<ThemePart, Color> other in others)
+                Assert.That(theme.GetColor(other.Key), Is.EqualTo(other.Value));
+            UnityEngine.Object.DestroyImmediate(theme);
+
+            var collection = AssetDatabase.LoadAssetAtPath<ResourceTableCollection>(
+                "Assets/ScrambledNet/Localization/Game/Game.asset");
+            string key = "part." + part.ToString().ToLowerInvariant();
+            Assert.That(collection.SharedData.Entries.Any(entry => entry.Key == key));
+        }
+
+        [Test]
+        public void CustomTheme_ChangesOnlyWhatThePlayerChose()
+        {
+            Theme start = FindTheme("amber");
+            Color before = start.cableOn;
+            Theme theme = Theme.CreateCustom(start, new[] { new PartColor(ThemePart.CableOn, Color.red) });
+
+            Assert.That(theme.Id, Is.EqualTo(Theme.CustomId));
+            Assert.That(theme.cableOn, Is.EqualTo(Color.red));
+            Assert.That(theme.cableOff, Is.EqualTo(start.cableOff));
+            Assert.That(theme.Sprites, Is.SameAs(start.Sprites));
+            Assert.That(start.cableOn, Is.EqualTo(before));
+            UnityEngine.Object.DestroyImmediate(theme);
+        }
+
+        [Test]
+        public void CustomTheme_IgnoresDamagedColors()
+        {
+            Theme start = FindTheme("amber");
+            Theme theme = Theme.CreateCustom(start, new[]
+            {
+                new PartColor { part = "Unknown", color = "#ff0000" },
+                new PartColor { part = "999", color = "#ff0000" },
+                new PartColor { part = "Data", color = "red?" },
+                new PartColor()
+            });
+            foreach (ThemePart part in Enum.GetValues(typeof(ThemePart)))
+                Assert.That(theme.GetColor(part), Is.EqualTo(start.GetColor(part)));
+            UnityEngine.Object.DestroyImmediate(theme);
+        }
+
+        [Test]
+        public void CustomColors_SurviveTheSettings()
+        {
+            var settings = new Settings
+            {
+                customStartId = "orange",
+                customColors = new[] { new PartColor(ThemePart.Bars, Color.green) }
+            };
+            var copy = JsonUtility.FromJson<Settings>(JsonUtility.ToJson(settings));
+            copy.Repair();
+            Assert.That(copy.customStartId, Is.EqualTo("orange"));
+            Assert.That(copy.customColors.Single().TryRead(out ThemePart part, out Color color));
+            Assert.That(part, Is.EqualTo(ThemePart.Bars));
+            Assert.That(color, Is.EqualTo(Color.green));
+        }
+
+        [Test]
+        public void OnlyTheClassic_CannotBePainted()
+        {
+            foreach (Theme theme in AllThemes())
+                Assert.That(theme.Sprites.isWhite, Is.EqualTo(theme.Id != "classic"));
+        }
+
+        static Theme FindTheme(string id) => AllThemes().Single(theme => theme.Id == id);
 
         static float GetContrast(Color a, Color b)
         {
