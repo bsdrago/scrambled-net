@@ -17,11 +17,12 @@ using ScrambledNet.Core;
 using Unity.Localization;
 using Unity.SmartStrings.PersistentVariables;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -47,6 +48,7 @@ namespace ScrambledNet.View
 
         [Tooltip("The first one is used until the player chooses.")]
         [SerializeField] Theme[] themes;
+        [SerializeField] InputActionAsset actions;
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
@@ -67,11 +69,14 @@ namespace ScrambledNet.View
         PanelRenderer panel;
         VisualElement root;
         int uiVersion;
+        int focusFrame = -1;     // When the main button takes the focus. Negative for never.
         bool isSolving;
         bool isSolved;
         bool hasRecord;
         bool isNewRecord;
         ColorEditor colorEditor;
+        KeyBindings keyBindings;
+        KeyEditor keyEditor;
         ScreenId afterThemes = ScreenId.Menu;
         Rect phoneArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
@@ -87,6 +92,9 @@ namespace ScrambledNet.View
 
         public bool IsOpen => Current != ScreenId.None;
 
+        // The next key is a choice of the player, and not an order to the game.
+        public bool IsReadingKey => keyEditor.IsReading;
+
         // A theme that no longer exists is the same as none.
         public Theme CurrentTheme => Settings.themeId == Theme.CustomId && colorEditor.HasCustom
             ? colorEditor.Theme
@@ -100,6 +108,10 @@ namespace ScrambledNet.View
             Settings = SaveStore.ReadSettings();
             colorEditor = new ColorEditor(themes, Settings);
             colorEditor.Changed += OnColorsChanged;
+            keyBindings = new KeyBindings(actions);
+            keyBindings.Load(Settings.keys);
+            keyEditor = new KeyEditor(keyBindings);
+            keyEditor.Changed += OnKeysChanged;
 
             // The other texts are bound in the UXML. These ones need the numbers of the game.
             victoryText.LocalVariables.Add(time, "time");
@@ -131,6 +143,7 @@ namespace ScrambledNet.View
         {
             panel.UnregisterUIReloadCallback(OnUIReload);
             colorEditor.Dispose();
+            keyEditor.Dispose();
         }
 
         void OnUIReload(PanelRenderer panelRenderer, VisualElement newRoot, int version)
@@ -145,6 +158,7 @@ namespace ScrambledNet.View
             SetUpTapToClose("paused");
             SetUpMenu();
             SetUpThemes();
+            keyEditor.SetUp(root);
 
             OnClick("rules-ok", Close);
             OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
@@ -154,6 +168,7 @@ namespace ScrambledNet.View
             OnClick("records-back", () => Show(ScreenId.Menu));
             OnClick("help-back", () => Show(ScreenId.Menu));
             OnClick("about-back", () => Show(ScreenId.Menu));
+            OnClick("keys-back", CloseKeys);
 
             root.Q<Label>("victory-text").SetBinding("text", victoryText);
             root.Q<Label>("victory-spares").SetBinding("text", sparesText);
@@ -213,6 +228,7 @@ namespace ScrambledNet.View
             OnClick("menu-theme", ShowThemes);
             OnClick("menu-records", ShowRecords);
             OnClick("menu-help", ShowHelp);
+            OnClick("menu-keys", ShowKeys);
             OnClick("menu-about", () => Show(ScreenId.About));
             OnClick("menu-quit", Application.Quit);
         }
@@ -221,6 +237,9 @@ namespace ScrambledNet.View
         {
             if (root?.panel != null)
                 RefreshPhoneLayout();
+
+            if (focusFrame >= 0 && Time.frameCount >= focusFrame)
+                FocusMainButton();
 
             // Alt + Enter also changes the mode, so the menu cannot just remember it.
             if (Current == ScreenId.Menu && root != null)
@@ -386,6 +405,24 @@ namespace ScrambledNet.View
             root.Q("help").Query(null, ThemePreview.TileClass).ForEach(tile => ThemePreview.Fill(tile, CurrentTheme));
         }
 
+        void ShowKeys()
+        {
+            keyEditor.Open();
+            Show(ScreenId.Keys);
+        }
+
+        public void CloseKeys()
+        {
+            keyEditor.Stop();
+            Show(ScreenId.Menu);
+        }
+
+        void OnKeysChanged()
+        {
+            Settings.keys = keyBindings.Save();
+            SaveStore.WriteSettings(Settings);
+        }
+
         // Each device reads only about the controls that it has.
         void ShowHelp()
         {
@@ -537,11 +574,12 @@ namespace ScrambledNet.View
             root.Q("victory-record").EnableInClassList("new-record", isNewRecord);
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
+            SetVisible("menu-keys", !UnityEngine.Device.Application.isMobilePlatform);
             SetVisible("size-choice", Settings.isSizeCustom);
             RefreshSize();
             RefreshSolverButtons();
             RefreshDisplayButtons();
-            FocusMainButton();
+            FocusMainButtonSoon();
         }
 
         void RefreshDisplayButtons()
@@ -550,12 +588,18 @@ namespace ScrambledNet.View
             SetVisible("menu-fullscreen", DisplayMode.IsSupported && !Screen.fullScreen);
         }
 
-        // Enter activates the main button, so the keyboard is enough to play.
-        void FocusMainButton()
+        // Enter activates the main button, so the keyboard is enough to play. It waits for the next
+        // frame, or the key that opened the screen would also press the button.
+        void FocusMainButtonSoon()
         {
             (root.panel?.focusController.focusedElement as VisualElement)?.Blur();
-            if (IsOpen)
-                root.Q(Current.ToString().ToLowerInvariant()).Q<Button>(null, "main").Focus();
+            focusFrame = IsOpen ? Time.frameCount + 1 : -1;
+        }
+
+        void FocusMainButton()
+        {
+            focusFrame = -1;
+            root.Q(Current.ToString().ToLowerInvariant()).Q<Button>(null, "main").Focus();
         }
 
         void SetVisible(string elementName, bool isVisible)

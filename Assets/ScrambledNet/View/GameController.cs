@@ -183,6 +183,8 @@ namespace ScrambledNet.View
 
         void ReadKeys()
         {
+            if (screens.IsReadingKey)
+                return;
             if (menuKey.WasPressedThisFrame())
                 ToggleMenu();
             else if (pauseKey.WasPressedThisFrame() && !screens.IsOpen)
@@ -198,6 +200,8 @@ namespace ScrambledNet.View
                 screens.CloseThemes();
             else if (screens.Current == ScreenId.Colors)
                 screens.CloseColors();
+            else if (screens.Current == ScreenId.Keys)
+                screens.CloseKeys();
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Records)

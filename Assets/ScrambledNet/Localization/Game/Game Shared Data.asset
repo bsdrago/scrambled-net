@@ -314,7 +314,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 924366293281701894
     m_Key: help.keys
-    m_Flags: 0
+    m_Flags: 1
     m_Metadata:
       m_Items: []
   - m_Id: 924366293281701895
@@ -564,6 +564,86 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 924383335363805184
     m_Key: theme.ascii
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582272
+    m_Key: menu.keys
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582273
+    m_Key: keys.hint
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582274
+    m_Key: keys.wait
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582275
+    m_Key: keys.moved
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582276
+    m_Key: keys.reset
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582277
+    m_Key: keys.reset.confirm
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582278
+    m_Key: key.space
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582279
+    m_Key: key.focusup
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582280
+    m_Key: key.focusdown
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582281
+    m_Key: key.focusleft
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582282
+    m_Key: key.focusright
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582283
+    m_Key: key.turnclockwise
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582284
+    m_Key: key.turncounterclockwise
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582285
+    m_Key: key.togglelock
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582286
+    m_Key: key.pause
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924386399814582287
+    m_Key: key.menu
     m_Flags: 0
     m_Metadata:
       m_Items: []

@@ -156,6 +156,11 @@
                             <loc:LocalizedString property="text" table="Game" entry="menu.help" />
                         </Bindings>
                     </ui:Button>
+                    <ui:Button name="menu-keys" class="button">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="menu.keys" />
+                        </Bindings>
+                    </ui:Button>
                     <ui:Button name="menu-records" class="button">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="menu.records" />
@@ -347,11 +352,7 @@
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row help-desktop">
                     <ui:VisualElement class="tile cable-corner tile-focus" />
-                    <ui:Label class="help-text">
-                        <Bindings>
-                            <loc:LocalizedString property="text" table="Game" entry="help.keys" />
-                        </Bindings>
-                    </ui:Label>
+                    <ui:Label name="help-keys" class="help-text" />
                 </ui:VisualElement>
                 <ui:VisualElement class="help-row">
                     <ui:VisualElement class="tile cable-right server" />
@@ -481,6 +482,27 @@
                 <ui:Button name="colors-ok" class="button main">
                     <Bindings>
                         <loc:LocalizedString property="text" table="Game" entry="color.done" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <!-- KeyEditor creates one row for each action. -->
+    <ui:VisualElement name="keys" class="screen hidden">
+        <ui:VisualElement class="box records-box keys-box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="menu.keys" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="keys-message" class="text keys-message" />
+            <ui:ScrollView name="keys-list" horizontal-scroller-visibility="Hidden" />
+            <ui:VisualElement class="row">
+                <ui:Button name="keys-reset" class="button" />
+                <ui:Button name="keys-back" class="button main">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.back" />
                     </Bindings>
                 </ui:Button>
             </ui:VisualElement>

@@ -225,6 +225,7 @@
 #records-list .unity-scroll-view__vertical-scroller,
 #help-list .unity-scroll-view__vertical-scroller,
 #theme-list .unity-scroll-view__vertical-scroller,
+#keys-list .unity-scroll-view__vertical-scroller,
 #colors-parts .unity-scroll-view__vertical-scroller {
     position: absolute;
     top: 0;
@@ -237,11 +238,12 @@
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
 #theme-list .unity-scroller__low-button,
+#keys-list .unity-scroller__low-button,
 #colors-parts .unity-scroller__low-button,
 #records-list .unity-scroller__high-button,
 #help-list .unity-scroller__high-button,
 #theme-list .unity-scroller__high-button,
-#colors-parts .unity-scroller__high-button,
+#keys-list .unity-scroller__high-button,
 #colors-parts .unity-scroller__high-button {
     display: none;
 }
@@ -249,6 +251,7 @@
 #records-list .unity-scroller__slider,
 #help-list .unity-scroller__slider,
 #theme-list .unity-scroller__slider,
+#keys-list .unity-scroller__slider,
 #colors-parts .unity-scroller__slider {
     margin: 0;
 }
@@ -256,6 +259,7 @@
 #records-list .unity-base-slider__tracker,
 #help-list .unity-base-slider__tracker,
 #theme-list .unity-base-slider__tracker,
+#keys-list .unity-base-slider__tracker,
 #colors-parts .unity-base-slider__tracker {
     border-width: 0;
     background-color: rgb(32, 39, 56);
@@ -264,6 +268,7 @@
 #records-list .unity-base-slider__dragger,
 #help-list .unity-base-slider__dragger,
 #theme-list .unity-base-slider__dragger,
+#keys-list .unity-base-slider__dragger,
 #colors-parts .unity-base-slider__dragger {
     border-width: 0;
     border-radius: 6px;
@@ -295,7 +300,8 @@
 
 /* The list shrinks and scrolls when it does not fit. */
 #help-list,
-#theme-list {
+#theme-list,
+#keys-list {
     flex-shrink: 1;
     margin-bottom: 10px;
 }
@@ -471,4 +477,41 @@
     font-size: 17px;
     -unity-text-align: middle-left;
     white-space: normal;
+}
+
+.keys-box {
+    width: 760px;
+}
+
+/* Room for two lines, or the list would jump when the message changes. */
+.keys-message {
+    flex-shrink: 0;
+    height: 48px;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.key-row {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    padding-right: 24px;
+}
+
+.key-action {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    white-space: normal;
+    font-size: 19px;
+    color: rgb(215, 220, 232);
+}
+
+.key {
+    flex-shrink: 0;
+    width: 136px;
+    min-height: 40px;
+    margin: 2px 4px;
+    padding: 2px 6px;
+    font-size: 18px;
 }

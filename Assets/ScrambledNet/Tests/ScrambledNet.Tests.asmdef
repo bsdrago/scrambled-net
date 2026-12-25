@@ -4,6 +4,7 @@
     "references": [
         "ScrambledNet.Core",
         "ScrambledNet.View",
+        "Unity.InputSystem",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

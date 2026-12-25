@@ -23,7 +23,7 @@ namespace ScrambledNet.View
     [RequireComponent(typeof(PanelRenderer))]
     public sealed class FontWarmUp : MonoBehaviour
     {
-        const string Symbols = "−–—‘’“”•…€™";
+        const string Symbols = "−–—‘’“”•…€™←↑→↓";
         const int LetterSize = 64;
         const int Padding = 7;
         const int TextureSize = 2048;

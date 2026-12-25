@@ -1,0 +1,9 @@
+{
+    "name": "ScrambledNet.Showcase",
+    "rootNamespace": "ScrambledNet.Showcase",
+    "references": [
+        "ScrambledNet.Core",
+        "ScrambledNet.View"
+    ],
+    "autoReferenced": false
+}

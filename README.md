@@ -6,7 +6,7 @@
 
 A Unity port of the puzzle game **Scrambled Net**, targeting Android, Windows, Linux and WebGL. The player rotates the tiles of a scrambled network until every terminal is connected to the server.
 
-Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese, sounds, ten visual themes and a board size of your choice. The game in progress, the settings and the records of each level and board size are saved. The automatic solver can finish a board for you, and a *How to play* screen explains the rules. On phones the menus fill the screen and stay clear of the front camera. The Windows, web and Android versions have been tested; the Linux version is built but nobody has tried it on Linux yet.
+Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese, sounds, ten visual themes, and keys and a board size of your choice. The game in progress, the settings and the records of each level and board size are saved. The automatic solver can finish a board for you, and a *How to play* screen explains the rules. On phones the menus fill the screen and stay clear of the front camera. The Windows, web and Android versions have been tested; the Linux version is built but nobody has tried it on Linux yet.
 
 What is different from the original game: [CHANGES.md](CHANGES.md#english).
 
@@ -21,7 +21,7 @@ This project is a derivative work of:
 
 Unity port, in C#: © 2026 Bruno Drago. Work started on 24 December 2026.
 
-The cable, computer and server images are rendered at a higher resolution from the original SVG files, kept in `ArtSource/svg`. The tile backgrounds and the pulses were redrawn in the same style by `ArtSource/make_art.py`. The modern themes and the logo are new drawings, made by `ArtSource/make_modern_art.py` and `ArtSource/make_ascii_art.py`. The sounds are the original files. The Liberation Sans font has its own license, the SIL Open Font License, kept beside it.
+The cable, computer and server images are rendered at a higher resolution from the original SVG files, kept in `ArtSource/svg`. The tile backgrounds and the pulses were redrawn in the same style by `ArtSource/make_art.py`. The modern themes and the logo are new drawings, made by `ArtSource/make_modern_art.py` and `ArtSource/make_ascii_art.py`. The scene `Assets/ScrambledNet/Showcase/Showcase.unity` shows all the themes side by side, without Play. The sounds are the original files. The Liberation Sans font has its own license, the SIL Open Font License, kept beside it.
 
 This port is unofficial and is not affiliated with the original authors.
 
@@ -41,7 +41,7 @@ Unity `7000.0.0b2`, with the Android, Linux and Web modules to build for those p
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows, Linux e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
 
-Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português, sons, dez temas visuais e o tamanho de tabuleiro que você escolher. A partida, as opções e os recordes de cada nível e tamanho ficam salvos. O resolvedor automático termina um tabuleiro para você, e a tela *Como jogar* explica as regras. No celular, os menus ocupam a tela toda e ficam longe da câmera frontal. As versões Windows, web e Android foram testadas; a versão Linux é gerada, mas ainda não foi experimentada em um Linux.
+Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português, sons, dez temas visuais, e as teclas e o tamanho de tabuleiro que você escolher. A partida, as opções e os recordes de cada nível e tamanho ficam salvos. O resolvedor automático termina um tabuleiro para você, e a tela *Como jogar* explica as regras. No celular, os menus ocupam a tela toda e ficam longe da câmera frontal. As versões Windows, web e Android foram testadas; a versão Linux é gerada, mas ainda não foi experimentada em um Linux.
 
 O que mudou em relação ao jogo original: [CHANGES.md](CHANGES.md#português).
 
@@ -56,7 +56,7 @@ Este projeto é um trabalho derivado de:
 
 Port para Unity, em C#: © 2026 Bruno Drago. Trabalho iniciado em 24/12/2026.
 
-As imagens dos cabos, computadores e servidor são geradas em resolução maior a partir dos SVGs originais, guardados em `ArtSource/svg`. Os fundos das peças e os pulsos foram redesenhados no mesmo estilo por `ArtSource/make_art.py`. Os temas modernos e o logotipo são desenhos novos, feitos por `ArtSource/make_modern_art.py` e `ArtSource/make_ascii_art.py`. Os sons são os arquivos originais. A fonte Liberation Sans tem licença própria, a SIL Open Font License, guardada ao lado dela.
+As imagens dos cabos, computadores e servidor são geradas em resolução maior a partir dos SVGs originais, guardados em `ArtSource/svg`. Os fundos das peças e os pulsos foram redesenhados no mesmo estilo por `ArtSource/make_art.py`. Os temas modernos e o logotipo são desenhos novos, feitos por `ArtSource/make_modern_art.py` e `ArtSource/make_ascii_art.py`. A cena `Assets/ScrambledNet/Showcase/Showcase.unity` mostra todos os temas lado a lado, sem Play. Os sons são os arquivos originais. A fonte Liberation Sans tem licença própria, a SIL Open Font License, guardada ao lado dela.
 
 Este port não é oficial e não tem ligação com os autores originais.
 

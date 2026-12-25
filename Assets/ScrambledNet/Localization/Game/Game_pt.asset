@@ -127,6 +127,22 @@ MonoBehaviour:
   - rid: 7277200742937002311
   - rid: 7277200742937002312
   - rid: 7277200742937002318
+  - rid: 7277200742937002341
+  - rid: 7277200742937002342
+  - rid: 7277200742937002343
+  - rid: 7277200742937002344
+  - rid: 7277200742937002345
+  - rid: 7277200742937002346
+  - rid: 7277200742937002347
+  - rid: 7277200742937002348
+  - rid: 7277200742937002349
+  - rid: 7277200742937002350
+  - rid: 7277200742937002351
+  - rid: 7277200742937002352
+  - rid: 7277200742937002353
+  - rid: 7277200742937002354
+  - rid: 7277200742937002355
+  - rid: 7277200742937002356
   references:
     version: 2
     RefIds:
@@ -549,7 +565,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Teclado: setas ou WASD escolhem a pe\xE7a, Z e X giram, Espa\xE7o trava, P pausa e Esc abre o menu."
+        m_Value: "Teclado: {move} escolhem a pe\xE7a. Girar para a esquerda: {back}. Girar para a direita: {turn}. Travar: {lock}. Pausar: {pause}. Menu: {menu}. Para trocar, abra Menu > Teclas."
     - rid: 7277200742937002209
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -900,3 +916,115 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Gr\xE1ficos ASCII"
+    - rid: 7277200742937002341
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Teclas
+    - rid: 7277200742937002342
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: "Clique em um bot\xE3o para escolher a tecla. Cada tecla faz uma coisa s\xF3."
+    - rid: 7277200742937002343
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: Aperte a nova tecla. Esc cancela e Delete remove a tecla.
+    - rid: 7277200742937002344
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: "{key} j\xE1 estava em uso e saiu desta a\xE7\xE3o: {action}."
+    - rid: 7277200742937002345
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: "Restaurar as teclas padr\xE3o"
+    - rid: 7277200742937002346
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: Restaurar todas? Aperte de novo
+    - rid: 7277200742937002347
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: "Espa\xE7o"
+    - rid: 7277200742937002348
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: "Escolher a pe\xE7a de cima"
+    - rid: 7277200742937002349
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: "Escolher a pe\xE7a de baixo"
+    - rid: 7277200742937002350
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: "Escolher a pe\xE7a da esquerda"
+    - rid: 7277200742937002351
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: "Escolher a pe\xE7a da direita"
+    - rid: 7277200742937002352
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: Girar para a direita
+    - rid: 7277200742937002353
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: Girar para a esquerda
+    - rid: 7277200742937002354
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: Travar e destravar
+    - rid: 7277200742937002355
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Pausar
+    - rid: 7277200742937002356
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: Abrir o menu

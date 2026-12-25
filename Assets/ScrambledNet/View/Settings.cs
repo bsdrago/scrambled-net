@@ -31,6 +31,7 @@ namespace ScrambledNet.View
         public string themeId = "";       // Empty until the player chooses one.
         public string customStartId = ""; // The theme that the player began to change. Empty for none.
         public PartColor[] customColors = Array.Empty<PartColor>();
+        public string keys = "";         // Only what the player changed.
         public bool isRotationLocked = true;
         public bool isSizeCustom;
         public Vector2Int chosenSize;     // It may be larger than the limit of the window now.
@@ -44,6 +45,7 @@ namespace ScrambledNet.View
                 soundMode = SoundMode.Full;
             themeId ??= "";
             customStartId ??= "";
+            keys ??= "";
             customColors ??= Array.Empty<PartColor>();
             if (chosenSize.x < BoardSize.Minimum || chosenSize.y < BoardSize.Minimum)
             {

@@ -127,6 +127,22 @@ MonoBehaviour:
   - rid: 7277200742937002277
   - rid: 7277200742937002278
   - rid: 7277200742937002317
+  - rid: 7277200742937002325
+  - rid: 7277200742937002326
+  - rid: 7277200742937002327
+  - rid: 7277200742937002328
+  - rid: 7277200742937002329
+  - rid: 7277200742937002330
+  - rid: 7277200742937002331
+  - rid: 7277200742937002332
+  - rid: 7277200742937002333
+  - rid: 7277200742937002334
+  - rid: 7277200742937002335
+  - rid: 7277200742937002336
+  - rid: 7277200742937002337
+  - rid: 7277200742937002338
+  - rid: 7277200742937002339
+  - rid: 7277200742937002340
   references:
     version: 2
     RefIds:
@@ -558,7 +574,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Keyboard: arrows or WASD choose a tile, Z and X turn it, Space locks it, P pauses and Esc opens the menu.'
+        m_Value: 'Keyboard: {move} choose a tile. Turn left: {back}. Turn right: {turn}. Lock: {lock}. Pause: {pause}. Menu: {menu}. To change them, open Menu > Keys.'
     - rid: 7277200742937002198
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -909,3 +925,115 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: ASCII graphics
+    - rid: 7277200742937002325
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582272
+        m_Metadata:
+          m_Items: []
+        m_Value: Keys
+    - rid: 7277200742937002326
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582273
+        m_Metadata:
+          m_Items: []
+        m_Value: Click a button to choose its key. Each key does only one thing.
+    - rid: 7277200742937002327
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582274
+        m_Metadata:
+          m_Items: []
+        m_Value: Press the new key. Esc cancels and Delete removes the key.
+    - rid: 7277200742937002328
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582275
+        m_Metadata:
+          m_Items: []
+        m_Value: '{key} was already in use and left this action: {action}.'
+    - rid: 7277200742937002329
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582276
+        m_Metadata:
+          m_Items: []
+        m_Value: Restore the default keys
+    - rid: 7277200742937002330
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582277
+        m_Metadata:
+          m_Items: []
+        m_Value: Restore all? Press again
+    - rid: 7277200742937002331
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582278
+        m_Metadata:
+          m_Items: []
+        m_Value: Space
+    - rid: 7277200742937002332
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582279
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose the tile above
+    - rid: 7277200742937002333
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582280
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose the tile below
+    - rid: 7277200742937002334
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582281
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose the tile on the left
+    - rid: 7277200742937002335
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582282
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose the tile on the right
+    - rid: 7277200742937002336
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582283
+        m_Metadata:
+          m_Items: []
+        m_Value: Turn right
+    - rid: 7277200742937002337
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582284
+        m_Metadata:
+          m_Items: []
+        m_Value: Turn left
+    - rid: 7277200742937002338
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582285
+        m_Metadata:
+          m_Items: []
+        m_Value: Lock and unlock
+    - rid: 7277200742937002339
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582286
+        m_Metadata:
+          m_Items: []
+        m_Value: Pause
+    - rid: 7277200742937002340
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924386399814582287
+        m_Metadata:
+          m_Items: []
+        m_Value: Open the menu
