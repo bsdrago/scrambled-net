@@ -19,16 +19,18 @@
 
     <ui:VisualElement name="menu" class="screen hidden">
         <ui:VisualElement class="box">
-            <ui:Button name="menu-continue" class="button main">
-                <Bindings>
-                    <loc:LocalizedString property="text" table="Game" entry="menu.continue" />
-                </Bindings>
-            </ui:Button>
-            <ui:Button name="menu-new" class="button">
-                <Bindings>
-                    <loc:LocalizedString property="text" table="Game" entry="menu.new" />
-                </Bindings>
-            </ui:Button>
+            <ui:VisualElement class="row">
+                <ui:Button name="menu-continue" class="button main">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.continue" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="menu-new" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.new" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
             <ui:Label class="caption">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="menu.level" />
@@ -68,12 +70,12 @@
             </ui:Toggle>
             <ui:VisualElement name="size-choice" class="hidden">
                 <ui:VisualElement class="row option">
-                    <ui:Label name="size-columns" class="caption size-text" />
+                    <ui:Label name="size-columns" class="caption option-text" />
                     <ui:Button name="columns-less" text="−" class="button step" />
                     <ui:Button name="columns-more" text="+" class="button step" />
                 </ui:VisualElement>
                 <ui:VisualElement class="row option">
-                    <ui:Label name="size-rows" class="caption size-text" />
+                    <ui:Label name="size-rows" class="caption option-text" />
                     <ui:Button name="rows-less" text="−" class="button step" />
                     <ui:Button name="rows-more" text="+" class="button step" />
                 </ui:VisualElement>
@@ -85,6 +87,28 @@
                     </Bindings>
                 </ui:Label>
                 <lui:LanguageDropdown name="menu-language" class="language" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row option">
+                <ui:Label class="caption option-text">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="menu.sound" />
+                    </Bindings>
+                </ui:Label>
+                <ui:Button name="sound-off" class="button choice">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="sound.off" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="sound-quiet" class="button choice">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="sound.quiet" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="sound-full" class="button choice">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="sound.full" />
+                    </Bindings>
+                </ui:Button>
             </ui:VisualElement>
             <ui:Toggle name="menu-animation" class="option">
                 <Bindings>

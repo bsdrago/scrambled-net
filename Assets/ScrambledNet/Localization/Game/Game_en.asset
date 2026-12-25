@@ -53,6 +53,10 @@ MonoBehaviour:
   - rid: 7277200742937002125
   - rid: 7277200742937002126
   - rid: 7277200742937002127
+  - rid: 7277200742937002134
+  - rid: 7277200742937002135
+  - rid: 7277200742937002136
+  - rid: 7277200742937002137
   references:
     version: 2
     RefIds:
@@ -317,3 +321,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Rows: {rows} (up to {max})'
+    - rid: 7277200742937002134
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Sound
+    - rid: 7277200742937002135
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Off
+    - rid: 7277200742937002136
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Quiet
+    - rid: 7277200742937002137
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Full

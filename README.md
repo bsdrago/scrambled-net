@@ -6,7 +6,7 @@
 
 A Unity port of the puzzle game **Scrambled Net**, targeting Android, Windows and WebGL. The player rotates the tiles of a scrambled network until every terminal is connected to the server.
 
-Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese and a board size of your choice. Sounds and saving are still missing.
+Status: in development. The rules of the game are done and tested, and the game can be played from start to victory with touch, mouse and keyboard, with menus in English and Portuguese, sounds and a board size of your choice. Saving is still missing.
 
 ### Origin and credits
 
@@ -19,7 +19,7 @@ This project is a derivative work of:
 
 Unity port, in C#: © 2026 Bruno Drago. Work started on 24 December 2026.
 
-The cable, computer and server images are rendered at a higher resolution from the original SVG files, kept in `ArtSource/svg`. The tile backgrounds and the pulses were redrawn in the same style by `ArtSource/make_art.py`.
+The cable, computer and server images are rendered at a higher resolution from the original SVG files, kept in `ArtSource/svg`. The tile backgrounds and the pulses were redrawn in the same style by `ArtSource/make_art.py`. The sounds are the original files. The Liberation Sans font has its own license, the SIL Open Font License, kept beside it.
 
 This port is unofficial and is not affiliated with the original authors.
 
@@ -39,7 +39,7 @@ Unity `7000.0.0b2`, with the Android and Web modules to build for those platform
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
 
-Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português e o tamanho de tabuleiro que você escolher. Ainda faltam os sons e o salvamento.
+Situação: em desenvolvimento. As regras do jogo estão prontas e testadas, e já dá para jogar do início à vitória com toque, mouse e teclado, com menus em inglês e português, sons e o tamanho de tabuleiro que você escolher. Ainda falta o salvamento.
 
 ### Origem e créditos
 
@@ -52,7 +52,7 @@ Este projeto é um trabalho derivado de:
 
 Port para Unity, em C#: © 2026 Bruno Drago. Trabalho iniciado em 24/12/2026.
 
-As imagens dos cabos, computadores e servidor são geradas em resolução maior a partir dos SVGs originais, guardados em `ArtSource/svg`. Os fundos das peças e os pulsos foram redesenhados no mesmo estilo por `ArtSource/make_art.py`.
+As imagens dos cabos, computadores e servidor são geradas em resolução maior a partir dos SVGs originais, guardados em `ArtSource/svg`. Os fundos das peças e os pulsos foram redesenhados no mesmo estilo por `ArtSource/make_art.py`. Os sons são os arquivos originais. A fonte Liberation Sans tem licença própria, a SIL Open Font License, guardada ao lado dela.
 
 Este port não é oficial e não tem ligação com os autores originais.
 

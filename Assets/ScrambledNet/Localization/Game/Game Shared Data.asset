@@ -197,6 +197,26 @@ MonoBehaviour:
     m_Flags: 1
     m_Metadata:
       m_Items: []
+  - m_Id: 924298035757219840
+    m_Key: menu.sound
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924298035757219841
+    m_Key: sound.off
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924298035757219842
+    m_Key: sound.quiet
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924298035757219843
+    m_Key: sound.full
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

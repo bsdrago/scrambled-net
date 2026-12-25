@@ -53,6 +53,10 @@ MonoBehaviour:
   - rid: 7277200742937002128
   - rid: 7277200742937002129
   - rid: 7277200742937002130
+  - rid: 7277200742937002138
+  - rid: 7277200742937002139
+  - rid: 7277200742937002140
+  - rid: 7277200742937002141
   references:
     version: 2
     RefIds:
@@ -308,3 +312,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Linhas: {rows} (at\xE9 {max})"
+    - rid: 7277200742937002138
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219840
+        m_Metadata:
+          m_Items: []
+        m_Value: Som
+    - rid: 7277200742937002139
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219841
+        m_Metadata:
+          m_Items: []
+        m_Value: Desligado
+    - rid: 7277200742937002140
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219842
+        m_Metadata:
+          m_Items: []
+        m_Value: Baixo
+    - rid: 7277200742937002141
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924298035757219843
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal

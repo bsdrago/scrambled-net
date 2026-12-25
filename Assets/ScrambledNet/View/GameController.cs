@@ -24,6 +24,7 @@ namespace ScrambledNet.View
         [SerializeField] SignalView signalView;
         [SerializeField] StatusBar statusBar;
         [SerializeField] GameScreens screens;
+        [SerializeField] SoundPlayer sounds;
         [SerializeField] InputActionAsset actions;
 
         [Header("First game")]
@@ -36,6 +37,7 @@ namespace ScrambledNet.View
         InputAction pauseKey;
         InputAction menuKey;
         Cell lastTurnedCell;
+        bool isStartPending;
         bool isVictoryPending;
         float victoryTimer;
 
@@ -50,10 +52,12 @@ namespace ScrambledNet.View
         {
             boardInput.TurnRequested += OnTurnRequested;
             boardInput.LockRequested += OnLockRequested;
+            session.ConnectionMade += OnConnectionMade;
             session.Solved += OnSolved;
             statusBar.MenuRequested += ToggleMenu;
             screens.NewGameRequested += OnNewGameRequested;
             screens.AnimationChanged += OnAnimationChanged;
+            screens.SoundChanged += OnSoundChanged;
             keys.Enable();
         }
 
@@ -61,10 +65,12 @@ namespace ScrambledNet.View
         {
             boardInput.TurnRequested -= OnTurnRequested;
             boardInput.LockRequested -= OnLockRequested;
+            session.ConnectionMade -= OnConnectionMade;
             session.Solved -= OnSolved;
             statusBar.MenuRequested -= ToggleMenu;
             screens.NewGameRequested -= OnNewGameRequested;
             screens.AnimationChanged -= OnAnimationChanged;
+            screens.SoundChanged -= OnSoundChanged;
             keys.Disable();
         }
 
@@ -86,6 +92,7 @@ namespace ScrambledNet.View
             boardView.Build(session.Board);
             signalView.Build(boardView);
             lastTurnedCell = null;
+            isStartPending = true;
             isVictoryPending = false;
             screens.SetLevel(newLevel);
             screens.Close();
@@ -103,6 +110,7 @@ namespace ScrambledNet.View
                 session.Resume();
             boardInput.enabled = !screens.IsOpen;
 
+            PlayStart();
             session.Tick(Time.deltaTime);
             UpdateVictory();
             boardView.Render(session.IsSolved);
@@ -134,6 +142,16 @@ namespace ScrambledNet.View
                 screens.Show(ScreenId.Menu);
             else
                 screens.Close();
+        }
+
+        // The welcome or the rules may still cover a new game. It begins when they close.
+        void PlayStart()
+        {
+            if (!isStartPending || session.State != GameState.Running)
+                return;
+
+            isStartPending = false;
+            sounds.Play(sounds.start);
         }
 
         void UpdateVictory()
@@ -183,21 +201,42 @@ namespace ScrambledNet.View
             signalView.enabled = isAnimated;
         }
 
+        // The sample lets the player hear the new volume.
+        void OnSoundChanged(SoundMode mode)
+        {
+            sounds.SetMode(mode);
+            sounds.Play(sounds.pop);
+        }
+
         void OnTurnRequested(Cell cell, int quarterTurn)
         {
             if (!session.TurnCell(cell, quarterTurn))
             {
                 boardView.Shine(cell);     // Locked or empty.
+                sounds.Play(sounds.click);
                 return;
             }
+            sounds.Play(sounds.turn);
             lastTurnedCell = cell;
             signalView.Clear(cell);
         }
 
         void OnLockRequested(Cell cell)
         {
-            if (!session.ToggleLock(cell))
-                boardView.Shine(cell);
+            if (session.ToggleLock(cell))
+            {
+                sounds.Play(sounds.pop);
+                return;
+            }
+            boardView.Shine(cell);     // Empty.
+            sounds.Play(sounds.click);
+        }
+
+        // The scramble at the start also makes connections, but not by the player.
+        void OnConnectionMade()
+        {
+            if (lastTurnedCell != null)
+                sounds.Play(sounds.connect);
         }
 
         // Shows the cell that completed the network. It may have been the scramble itself.
@@ -206,6 +245,7 @@ namespace ScrambledNet.View
             if (lastTurnedCell != null)
                 boardView.Shine(lastTurnedCell);
 
+            sounds.Play(sounds.win);
             isVictoryPending = !session.SolverUsed;
             victoryTimer = VictoryDelay;
         }

@@ -66,7 +66,7 @@ namespace ScrambledNet.Editor
                 EncodingQuality = CoreEncoderSettings.VideoEncodingQuality.High
             };
             movie.ImageInputSettings = new GameViewInputSettings { OutputWidth = 1920, OutputHeight = 1080 };
-            movie.CaptureAudio = false; // The game has no sound yet.
+            movie.CaptureAudio = true;
             movie.OutputFile = currentFile; // The Recorder adds ".mp4".
 
             var settings = ScriptableObject.CreateInstance<RecorderControllerSettings>();

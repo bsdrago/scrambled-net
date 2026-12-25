@@ -34,12 +34,13 @@ namespace ScrambledNet.View
         const int HoldDelay = 400;       // Milliseconds until a held button starts to repeat.
         const int HoldInterval = 80;
         const string HiddenClass = "hidden";
-        const string CurrentLevelClass = "level-current";
+        const string CurrentClass = "current";
         const string SourceCodeUrl = "https://github.com/bsdrago/scrambled-net";
         const string PublisherUrl = "https://www.xuti.net";
 
         public event Action<SkillLevel> NewGameRequested;
         public event Action<bool> AnimationChanged;
+        public event Action<SoundMode> SoundChanged;
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
@@ -57,6 +58,7 @@ namespace ScrambledNet.View
         VisualElement root;
         int uiVersion;
         SkillLevel level;
+        SoundMode soundMode = SoundMode.Full;
         bool isAnimated = true;
         bool isRotationLocked = true;
         bool isSizeCustom;
@@ -143,6 +145,9 @@ namespace ScrambledNet.View
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
                 OnClick(GetLevelButton(choice), () => NewGameRequested?.Invoke(choice));
 
+            foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
+                OnClick(GetSoundButton(mode), () => ChangeSound(mode));
+
             OnToggle("menu-animation", isAnimated, value =>
             {
                 isAnimated = value;
@@ -199,6 +204,13 @@ namespace ScrambledNet.View
             victoryText.RefreshString();
             sparesText.RefreshString();
             Show(ScreenId.Victory);
+        }
+
+        void ChangeSound(SoundMode mode)
+        {
+            soundMode = mode;
+            Refresh();
+            SoundChanged?.Invoke(mode);
         }
 
         public void SetSizeLimit(Vector2Int limit)
@@ -261,7 +273,9 @@ namespace ScrambledNet.View
             }
 
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
-                root.Q(GetLevelButton(choice)).EnableInClassList(CurrentLevelClass, choice == level);
+                root.Q(GetLevelButton(choice)).EnableInClassList(CurrentClass, choice == level);
+            foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
+                root.Q(GetSoundButton(mode)).EnableInClassList(CurrentClass, mode == soundMode);
 
             SetVisible("rules-master", level == SkillLevel.Master);
             SetVisible("rules-insane", level == SkillLevel.Insane);
@@ -309,6 +323,11 @@ namespace ScrambledNet.View
             var toggle = root.Q<Toggle>(toggleName);
             toggle.SetValueWithoutNotify(value);
             toggle.RegisterValueChangedCallback(change => action(change.newValue));
+        }
+
+        static string GetSoundButton(SoundMode mode)
+        {
+            return "sound-" + mode.ToString().ToLowerInvariant();
         }
 
         static string GetLevelButton(SkillLevel choice)
