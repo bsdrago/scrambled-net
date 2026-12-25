@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463712486
   - rid: 7277200757699380095
   - rid: 7277200757699380096
+  - rid: 7277200757699380198
+  - rid: 7277200757699380199
   references:
     version: 2
     RefIds:
@@ -1055,3 +1057,17 @@ MonoBehaviour:
         m_Value: 'Ginawa gamit ang Unity engine, na hindi open source.
 
           Ang pangalan at logo ng XUTI.NET ay pag-aari ng mga may-ari nito.'
+    - rid: 7277200757699380198
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Burahin ang mga record
+    - rid: 7277200757699380199
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Burahin lahat? Pindutin ulit

@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463712360
   - rid: 7277200757699380083
   - rid: 7277200757699380084
+  - rid: 7277200757699380190
+  - rid: 7277200757699380191
   references:
     version: 2
     RefIds:
@@ -1046,3 +1048,17 @@ MonoBehaviour:
         m_Value: 'Gemaak met die Unity-enjin, wat nie oopbron is nie.
 
           Die naam en logo van XUTI.NET behoort aan hul eienaars.'
+    - rid: 7277200757699380190
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Vee rekords uit
+    - rid: 7277200757699380191
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Vee alles uit? Druk weer

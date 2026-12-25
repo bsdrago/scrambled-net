@@ -121,6 +121,8 @@ namespace ScrambledNet.Core
             return a.level.CompareTo(b.level);
         }
 
+        public void Clear() => scores.Clear();
+
         // The text may come from another version of the game, or be damaged.
         public void Repair()
         {

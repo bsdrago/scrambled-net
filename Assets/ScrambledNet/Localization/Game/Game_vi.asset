@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463449699
   - rid: 7277200757699380085
   - rid: 7277200757699380086
+  - rid: 7277200757699380192
+  - rid: 7277200757699380193
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "L\xE0m b\u1EB1ng engine Unity, kh\xF4ng ph\u1EA3i m\xE3 ngu\u1ED3n m\u1EDF.\nT\xEAn v\xE0 logo XUTI.NET thu\u1ED9c v\u1EC1 ch\u1EE7 s\u1EDF h\u1EEFu c\u1EE7a ch\xFAng."
+    - rid: 7277200757699380192
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "X\xF3a k\u1EF7 l\u1EE5c"
+    - rid: 7277200757699380193
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "X\xF3a t\u1EA5t c\u1EA3? Nh\u1EA5n l\u1EA7n n\u1EEFa"

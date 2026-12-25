@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757699379926
   - rid: 7277200757699380135
   - rid: 7277200757699380136
+  - rid: 7277200757699380222
+  - rid: 7277200757699380223
   references:
     version: 2
     RefIds:
@@ -1055,3 +1057,17 @@ MonoBehaviour:
         m_Value: 'Dibuat dengan enjin Unity, yang bukan sumber terbuka.
 
           Nama dan logo XUTI.NET ialah milik pemiliknya.'
+    - rid: 7277200757699380222
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Padam rekod
+    - rid: 7277200757699380223
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Padam semua? Tekan sekali lagi

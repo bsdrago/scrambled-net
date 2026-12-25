@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757699379800
   - rid: 7277200757699380127
   - rid: 7277200757699380128
+  - rid: 7277200757699380218
+  - rid: 7277200757699380219
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Izra\u0111eno u pogonu Unity, koji nije otvorenog koda.\nNaziv i logotip XUTI.NET pripadaju svojim vlasnicima."
+    - rid: 7277200757699380218
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Izbri\u0161i rekorde"
+    - rid: 7277200757699380219
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Izbrisati sve? Pritisnite ponovno

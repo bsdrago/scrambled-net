@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463712234
   - rid: 7277200757699380063
   - rid: 7277200757699380064
+  - rid: 7277200757699380178
+  - rid: 7277200757699380179
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Veidots ar Unity dzini, kas nav atv\u0113rt\u0101 pirmkoda.\nXUTI.NET nosaukums un logotips pieder to \u012Bpa\u0161niekiem."
+    - rid: 7277200757699380178
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dz\u0113st rekordus"
+    - rid: 7277200757699380179
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dz\u0113st visu? Nospied v\u0113lreiz"

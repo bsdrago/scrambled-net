@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463450203
   - rid: 7277200757699380099
   - rid: 7277200757699380100
+  - rid: 7277200757699380160
+  - rid: 7277200757699380161
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Creat cu motorul Unity, care nu este open source.\nNumele \u0219i logoul XUTI.NET apar\u021Bin proprietarilor lor."
+    - rid: 7277200757699380160
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0218terge recordurile"
+    - rid: 7277200757699380161
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0218tergi tot? Apas\u0103 din nou"

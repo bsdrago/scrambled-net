@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463712108
   - rid: 7277200757699380131
   - rid: 7277200757699380132
+  - rid: 7277200757699380174
+  - rid: 7277200757699380175
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Vytvoren\xE9 v engine Unity, ktor\xFD nie je open source.\nN\xE1zov a logo XUTI.NET patria ich vlastn\xEDkom."
+    - rid: 7277200757699380174
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vymaza\u0165 rekordy"
+    - rid: 7277200757699380175
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vymaza\u0165 v\u0161etko? Stla\u010Dte znova"

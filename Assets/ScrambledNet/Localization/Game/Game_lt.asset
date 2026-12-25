@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463712612
   - rid: 7277200757699380111
   - rid: 7277200757699380112
+  - rid: 7277200757699380204
+  - rid: 7277200757699380205
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Sukurta su \u201EUnity\u201C varikliu, kuris n\u0117ra atvirojo kodo.\nXUTI.NET pavadinimas ir logotipas priklauso j\u0173 savininkams."
+    - rid: 7277200757699380204
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161trinti rekordus"
+    - rid: 7277200757699380205
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161trinti visk\u0105? Paspauskite dar kart\u0105"

@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463449825
   - rid: 7277200757699380087
   - rid: 7277200757699380088
+  - rid: 7277200757699380154
+  - rid: 7277200757699380155
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Tehty Unity-pelimoottorilla, joka ei ole avointa l\xE4hdekoodia.\nXUTI.NET-nimi ja -logo kuuluvat omistajilleen."
+    - rid: 7277200757699380154
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Poista enn\xE4tykset"
+    - rid: 7277200757699380155
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Poistetaanko kaikki? Paina uudelleen

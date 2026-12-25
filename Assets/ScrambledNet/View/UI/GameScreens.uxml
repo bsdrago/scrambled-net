@@ -288,11 +288,14 @@
                 </ui:VisualElement>
                 <ui:ScrollView name="records-list" horizontal-scroller-visibility="Hidden" />
             </ui:VisualElement>
-            <ui:Button name="records-back" class="button main">
-                <Bindings>
-                    <loc:LocalizedString property="text" table="Game" entry="about.back" />
-                </Bindings>
-            </ui:Button>
+            <ui:VisualElement class="row">
+                <ui:Button name="records-erase" class="button" />
+                <ui:Button name="records-back" class="button main">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>
 

@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463711840
   - rid: 7277200757699380133
   - rid: 7277200757699380134
+  - rid: 7277200757699380176
+  - rid: 7277200757699380177
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Laget med Unity-motoren, som ikke har \xE5pen kildekode.\nNavnet og logoen XUTI.NET tilh\xF8rer eierne."
+    - rid: 7277200757699380176
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Slett rekordene
+    - rid: 7277200757699380177
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Slette alle? Trykk igjen

@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757409186663
   - rid: 7277200757699380077
   - rid: 7277200757699380078
+  - rid: 7277200757699380148
+  - rid: 7277200757699380149
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Stworzono na silniku Unity, kt\xF3ry nie jest open source.\nNazwa i logo XUTI.NET nale\u017C\u0105 do ich w\u0142a\u015Bcicieli."
+    - rid: 7277200757699380148
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Usu\u0144 rekordy"
+    - rid: 7277200757699380149
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Usun\u0105\u0107 wszystko? Naci\u015Bnij ponownie"

@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463450594
   - rid: 7277200757699380129
   - rid: 7277200757699380130
+  - rid: 7277200757699380220
+  - rid: 7277200757699380221
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Skapat med Unity-motorn, som inte har \xF6ppen k\xE4llkod.\nNamnet och logotypen XUTI.NET tillh\xF6r sina \xE4gare."
+    - rid: 7277200757699380220
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Radera rekorden
+    - rid: 7277200757699380221
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Radera alla? Tryck igen

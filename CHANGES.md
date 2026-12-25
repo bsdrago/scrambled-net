@@ -39,7 +39,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 
 - The full user's manual (*Help*). Two of its hints are in *How to play*.
 - The original Chinese texts. The Chinese of this version was written again.
-- The date of each record, and the command that resets all records.
+- The date of each record.
 
 ### For developers
 
@@ -86,7 +86,7 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 
 - O manual completo do usuário (*Help*). Duas das dicas dele estão em *Como jogar*.
 - Os textos originais em chinês. O chinês desta versão foi escrito de novo.
-- A data de cada recorde e o comando que apaga todos os recordes.
+- A data de cada recorde.
 
 ### Para desenvolvedores
 

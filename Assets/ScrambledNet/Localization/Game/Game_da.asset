@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463450077
   - rid: 7277200757699380093
   - rid: 7277200757699380094
+  - rid: 7277200757699380196
+  - rid: 7277200757699380197
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Lavet med Unity-motoren, som ikke er open source.\nNavnet og logoet XUTI.NET tilh\xF8rer deres ejere."
+    - rid: 7277200757699380196
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Slet rekorderne
+    - rid: 7277200757699380197
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Slet alle? Tryk igen

@@ -657,6 +657,16 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924422951181647872
+    m_Key: records.erase
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924422951181647873
+    m_Key: records.erase.confirm
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

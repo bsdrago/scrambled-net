@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757013348586
   - rid: 7277200757699380121
   - rid: 7277200757699380122
+  - rid: 7277200757699380166
+  - rid: 7277200757699380167
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Erstellt mit der Unity-Engine, die nicht quelloffen ist.\nName und Logo von XUTI.NET geh\xF6ren ihren Eigent\xFCmern."
+    - rid: 7277200757699380166
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekorde l\xF6schen"
+    - rid: 7277200757699380167
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alles l\xF6schen? Noch einmal dr\xFCcken"

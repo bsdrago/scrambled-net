@@ -143,6 +143,17 @@ namespace ScrambledNet.Tests
         }
 
         [Test]
+        public void Clear_ForgetsEveryBoard()
+        {
+            var highScores = new HighScores();
+            highScores.scores.Add(Score(SkillLevel.Novice, 5, 10));
+            highScores.scores.Add(Score(SkillLevel.Insane, 8, 8));
+            highScores.Clear();
+            Assert.IsEmpty(highScores.scores);
+            Assert.IsNull(highScores.Find(SkillLevel.Novice, 5, 10));
+        }
+
+        [Test]
         public void Repair_RemovesOnlyWhatIsDamaged()
         {
             var highScores = new HighScores();

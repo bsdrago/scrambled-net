@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757409186537
   - rid: 7277200757699380071
   - rid: 7277200757699380072
+  - rid: 7277200757699380184
+  - rid: 7277200757699380185
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Vytvo\u0159eno v enginu Unity, kter\xFD nen\xED open source.\nN\xE1zev a logo XUTI.NET pat\u0159\xED jejich vlastn\xEDk\u016Fm."
+    - rid: 7277200757699380184
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Smazat rekordy
+    - rid: 7277200757699380185
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Smazat v\u0161e? Stiskn\u011Bte znovu"

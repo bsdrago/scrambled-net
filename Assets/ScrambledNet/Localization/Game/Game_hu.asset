@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757409186411
   - rid: 7277200757699380067
   - rid: 7277200757699380068
+  - rid: 7277200757699380182
+  - rid: 7277200757699380183
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "A Unity motorral k\xE9sz\xFClt, amely nem ny\xEDlt forr\xE1sk\xF3d\xFA.\nAz XUTI.NET n\xE9v \xE9s log\xF3 a tulajdonosaik\xE9."
+    - rid: 7277200757699380182
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rekordok t\xF6rl\xE9se"
+    - rid: 7277200757699380183
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mindent t\xF6r\xF6lsz? Nyomd meg \xFAjra"

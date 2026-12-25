@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200742937002340
   - rid: 7277200757699380059
   - rid: 7277200757699380060
+  - rid: 7277200757699380162
+  - rid: 7277200757699380163
   references:
     version: 2
     RefIds:
@@ -1055,3 +1057,17 @@ MonoBehaviour:
         m_Value: 'Made with the Unity engine, which is not open source.
 
           The XUTI.NET name and logo belong to their owners.'
+    - rid: 7277200757699380162
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Erase the records
+    - rid: 7277200757699380163
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Erase all? Press again

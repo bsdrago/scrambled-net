@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200742937002486
   - rid: 7277200757699380069
   - rid: 7277200757699380070
+  - rid: 7277200757699380146
+  - rid: 7277200757699380147
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Hecho con el motor Unity, que no es de c\xF3digo abierto.\nEl nombre y el logotipo XUTI.NET pertenecen a sus due\xF1os."
+    - rid: 7277200757699380146
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Borrar los r\xE9cords"
+    - rid: 7277200757699380147
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xBFBorrar todo? Pulsa otra vez"

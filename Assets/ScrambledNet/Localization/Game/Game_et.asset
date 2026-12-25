@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757463712738
   - rid: 7277200757699380113
   - rid: 7277200757699380114
+  - rid: 7277200757699380206
+  - rid: 7277200757699380207
   references:
     version: 2
     RefIds:
@@ -1044,3 +1046,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Tehtud Unity m\xE4ngumootoriga, mis ei ole avatud l\xE4htekoodiga.\nXUTI.NET-i nimi ja logo kuuluvad nende omanikele."
+    - rid: 7277200757699380206
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Kustuta rekordid
+    - rid: 7277200757699380207
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kas kustutada k\xF5ik? Vajuta uuesti"

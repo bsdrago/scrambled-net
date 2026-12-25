@@ -55,6 +55,7 @@ namespace ScrambledNet.View
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
         readonly LocalizedString recordText = new LocalizedString();
+        readonly LocalizedString eraseText = new LocalizedString();
         readonly LocalizedString columnsText = new LocalizedString();
         readonly LocalizedString rowsText = new LocalizedString();
         readonly StringVariable time = new StringVariable();
@@ -82,6 +83,7 @@ namespace ScrambledNet.View
         ScreenId afterThemes = ScreenId.Menu;
         ScreenId afterLanguages = ScreenId.Menu;
         bool isFirstTime;
+        bool isErasing;
         Rect safeArea;
         Vector2Int sizeLimit = new Vector2Int(BoardSize.Maximum, BoardSize.Maximum);
 
@@ -127,6 +129,7 @@ namespace ScrambledNet.View
             recordText.LocalVariables.Add(bestClicks, "clicks");
             recordText.LocalVariables.Add(boardSize, "size");
             recordText.SetReference(Table, "win.best");
+            eraseText.SetReference(Table, "records.erase");
             columnsText.LocalVariables.Add(columns, "columns");
             columnsText.LocalVariables.Add(maxColumns, "max");
             columnsText.SetReference(Table, "menu.columns");
@@ -172,6 +175,8 @@ namespace ScrambledNet.View
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
             OnClick("about-publisher", () => Application.OpenURL(PublisherUrl));
             OnClick("records-back", () => Show(ScreenId.Menu));
+            OnClick("records-erase", EraseRecords);
+            root.Q<Button>("records-erase").SetBinding("text", eraseText);
             OnClick("help-back", () => Show(ScreenId.Menu));
             OnClick("about-back", () => Show(ScreenId.Menu));
             OnClick("keys-back", CloseKeys);
@@ -501,13 +506,34 @@ namespace ScrambledNet.View
 
         void ShowRecords()
         {
+            AskToErase(false);
             var list = root.Q("records-list");
             list.Clear();
             foreach (HighScore score in HighScores.GetSorted())
                 list.Add(CreateRecordRow(score));
             root.Q("records-empty").EnableInClassList(HiddenClass, list.childCount > 0);
             root.Q("records-table").EnableInClassList(HiddenClass, list.childCount == 0);
+            SetVisible("records-erase", list.childCount > 0);
             Show(ScreenId.Records);
+        }
+
+        // There is no way back, so the first press only asks.
+        void EraseRecords()
+        {
+            if (!isErasing)
+            {
+                AskToErase(true);
+                return;
+            }
+            HighScores.Clear();
+            SaveStore.WriteHighScores(HighScores);
+            ShowRecords();
+        }
+
+        void AskToErase(bool isAsking)
+        {
+            isErasing = isAsking;
+            eraseText.SetReference(Table, isAsking ? "records.erase.confirm" : "records.erase");
         }
 
         static VisualElement CreateRecordRow(HighScore score)

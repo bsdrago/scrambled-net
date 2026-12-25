@@ -145,6 +145,8 @@ MonoBehaviour:
   - rid: 7277200757013348964
   - rid: 7277200757699380109
   - rid: 7277200757699380110
+  - rid: 7277200757699380202
+  - rid: 7277200757699380203
   references:
     version: 2
     RefIds:
@@ -1053,3 +1055,17 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Creato con il motore Unity, che non \xE8 open source.\nIl nome e il logo XUTI.NET appartengono ai rispettivi proprietari."
+    - rid: 7277200757699380202
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647872
+        m_Metadata:
+          m_Items: []
+        m_Value: Cancella i record
+    - rid: 7277200757699380203
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924422951181647873
+        m_Metadata:
+          m_Items: []
+        m_Value: Cancellare tutto? Premi di nuovo
