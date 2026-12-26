@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "Provjeravamo va\u0161 rezultat..."
+        m_Value: "Provjeravamo va\u0161 rezultat... To mo\u017Ee potrajati do 1 minute."
     - rid: 7277200758906815341
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

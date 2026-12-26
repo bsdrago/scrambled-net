@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "Kontrolujeme v\xE1\u0161 v\xFDsledek..."
+        m_Value: "Kontrolujeme v\xE1\u0161 v\xFDsledek... M\u016F\u017Ee to trvat a\u017E 1 minutu."
     - rid: 7277200758906814891
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

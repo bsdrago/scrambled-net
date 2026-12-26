@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "\uACB0\uACFC\uB97C \uD655\uC778\uD558\uB294 \uC911..."
+        m_Value: "\uACB0\uACFC\uB97C \uD655\uC778\uD558\uB294 \uC911... \uCD5C\uB300 1\uBD84 \uC815\uB3C4 \uAC78\uB9B4 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
     - rid: 7277200758906815041
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

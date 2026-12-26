@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Comprovant el teu resultat...
+        m_Value: Comprovant el teu resultat... Pot trigar fins a 1 minut.
     - rid: 7277200758906815236
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

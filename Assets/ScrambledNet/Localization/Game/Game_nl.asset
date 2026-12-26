@@ -1242,7 +1242,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Je resultaat wordt gecontroleerd...
+        m_Value: Je resultaat wordt gecontroleerd... Dit kan tot 1 minuut duren.
     - rid: 7277200758906815131
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

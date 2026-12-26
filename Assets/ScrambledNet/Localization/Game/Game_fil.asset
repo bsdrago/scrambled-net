@@ -1242,7 +1242,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Sinusuri ang resulta mo...
+        m_Value: Sinusuri ang resulta mo... Maaaring tumagal ito nang hanggang 1 minuto.
     - rid: 7277200758906815071
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

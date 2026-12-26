@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Conferindo o seu resultado...
+        m_Value: "Conferindo o seu resultado... Pode demorar at\xE9 1 minuto."
     - rid: 7277200758906815311
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

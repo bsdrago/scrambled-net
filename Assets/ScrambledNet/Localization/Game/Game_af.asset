@@ -1233,7 +1233,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Jou resultaat word nagegaan...
+        m_Value: Jou resultaat word nagegaan... Dit kan tot 1 minuut duur.
     - rid: 7277200758906814981
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

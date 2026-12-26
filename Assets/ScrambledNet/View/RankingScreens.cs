@@ -325,7 +325,14 @@ namespace ScrambledNet.View
                 list.Add(hint);
             }
             if (mine != null)
-                list.schedule.Execute(() => list.ScrollTo(mine)).StartingIn(50);
+            {
+                // The list may be built again before this runs, and then the row is gone.
+                list.schedule.Execute(() =>
+                {
+                    if (list.Contains(mine))
+                        list.ScrollTo(mine);
+                }).StartingIn(50);
+            }
 
             int index = Array.FindIndex(entries, entry => entry.player == Ranking.Profile.player);
             return ShowStatus(index);

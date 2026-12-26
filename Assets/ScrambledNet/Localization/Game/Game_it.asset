@@ -1240,7 +1240,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Controllo del tuo risultato...
+        m_Value: "Controllo del tuo risultato... Pu\xF2 richiedere fino a 1 minuto."
     - rid: 7277200758906815191
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "P\u0101rbaud\u0101m j\u016Bsu rezult\u0101tu..."
+        m_Value: "P\u0101rbaud\u0101m j\u016Bsu rezult\u0101tu... Tas var ilgt l\u012Bdz 1 min\u016Btei."
     - rid: 7277200758906814831
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

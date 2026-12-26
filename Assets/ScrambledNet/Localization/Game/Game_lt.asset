@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "Tikrinamas j\u016Bs\u0173 rezultatas..."
+        m_Value: "Tikrinamas j\u016Bs\u0173 rezultatas... Tai gali u\u017Etrukti iki 1 minut\u0117s."
     - rid: 7277200758906815206
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

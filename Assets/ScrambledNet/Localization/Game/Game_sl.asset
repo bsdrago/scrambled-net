@@ -1233,7 +1233,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "Preverjamo va\u0161 rezultat..."
+        m_Value: "Preverjamo va\u0161 rezultat... To lahko traja do 1 minute."
     - rid: 7277200758906815251
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

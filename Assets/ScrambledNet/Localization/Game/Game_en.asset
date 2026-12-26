@@ -1242,7 +1242,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Checking your result...
+        m_Value: Checking your result... This may take up to 1 minute.
     - rid: 7277200758906815116
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

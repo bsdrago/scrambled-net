@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: "V\xE9rification de votre r\xE9sultat..."
+        m_Value: "V\xE9rification de votre r\xE9sultat... Cela peut prendre jusqu'\xE0 1 minute."
     - rid: 7277200758906815086
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:

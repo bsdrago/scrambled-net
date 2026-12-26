@@ -1231,7 +1231,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717835
         m_Metadata:
           m_Items: []
-        m_Value: Kontrollerar ditt resultat...
+        m_Value: Kontrollerar ditt resultat... Det kan ta upp till 1 minut.
     - rid: 7277200758906815356
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
