@@ -28,6 +28,7 @@ namespace ScrambledNet.Core
 
         Cell lastClickedCell;
         AutoSolver solver;
+        MoveLog moveLog;     // Null when this game cannot be played again.
 
         public Board Board { get; private set; }
         public Direction[,] Solution { get; private set; }
@@ -38,6 +39,19 @@ namespace ScrambledNet.Core
         public bool IsSolved { get; private set; }
         public bool SolverUsed { get; set; }
         public bool IsSolving => solver != null;
+
+        public bool IsTurning
+        {
+            get
+            {
+                foreach (Cell cell in Board.Cells)
+                {
+                    if (cell.IsTurning)
+                        return true;
+                }
+                return false;
+            }
+        }
 
         // Starts a game with the size of the level.
         public void StartGame(SkillLevel level, bool portrait, Random random)
@@ -67,6 +81,7 @@ namespace ScrambledNet.Core
             SolverUsed = false;
             solver = null;
             lastClickedCell = null;
+            moveLog = new MoveLog(PackCells());
             State = GameState.Running;
         }
 
@@ -82,11 +97,18 @@ namespace ScrambledNet.Core
                 clicks = Clicks,
                 elapsedTime = ElapsedTime,
                 solverUsed = SolverUsed,
-                cells = new int[Board.Width * Board.Height]
+                cells = PackCells()
             };
-            foreach (Cell cell in Board.Cells)
-                saved.cells[IndexOf(cell)] = SavedGame.Pack(cell, Solution[cell.X, cell.Y]);
+            moveLog?.Write(saved);
             return saved;
+        }
+
+        int[] PackCells()
+        {
+            var cells = new int[Board.Width * Board.Height];
+            foreach (Cell cell in Board.Cells)
+                cells[IndexOf(cell)] = SavedGame.Pack(cell, Solution[cell.X, cell.Y]);
+            return cells;
         }
 
         // Continues a saved game. Returns false, and changes nothing, if it cannot be used.
@@ -110,13 +132,14 @@ namespace ScrambledNet.Core
             SolverUsed = saved.solverUsed;
             solver = null;
             lastClickedCell = saved.lastClicked < 0 ? null : CellAt(saved.lastClicked);
+            moveLog = saved.solverUsed ? null : MoveLog.Read(saved);
             State = GameState.Running;
             return true;
         }
 
         int IndexOf(Cell cell) => cell.X * Board.Height + cell.Y;
 
-        Cell CellAt(int index) => Board[index / Board.Height, index % Board.Height];
+        public Cell CellAt(int index) => Board[index / Board.Height, index % Board.Height];
 
         public void Pause()
         {
@@ -136,6 +159,7 @@ namespace ScrambledNet.Core
             if (Board == null || IsSolving)
                 return;
             SolverUsed = true;
+            moveLog = null;
             solver = new AutoSolver(Board, Solution);
         }
 
@@ -150,6 +174,8 @@ namespace ScrambledNet.Core
             if (State != GameState.Running || IsSolving || cell.IsEmpty || cell.IsLocked)
                 return false;
 
+            if (!IsSolved)
+                moveLog?.AddTurn(IndexOf(cell), quarterTurn, ElapsedTime);
             cell.Turn(quarterTurn);
             NetworkTracer.UpdateConnections(Board);
 
@@ -168,6 +194,8 @@ namespace ScrambledNet.Core
             if (State != GameState.Running || IsSolving || cell.IsEmpty)
                 return false;
 
+            if (!IsSolved)
+                moveLog?.AddLock(IndexOf(cell), ElapsedTime);
             cell.IsLocked = !cell.IsLocked;
             return true;
         }

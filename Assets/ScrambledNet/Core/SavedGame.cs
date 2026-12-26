@@ -46,6 +46,11 @@ namespace ScrambledNet.Core
         public bool wideWindow;        // The shape of the window for which the board was made.
         public int[] cells;
 
+        // The first board and the moves, for MoveLog. Empty when the game cannot be played again.
+        public int[] startCells;
+        public int[] moves;
+        public int[] times;
+
         // The text may come from an older version of the game, or be damaged.
         public bool IsValid
         {
@@ -61,6 +66,19 @@ namespace ScrambledNet.Core
                     && server >= 0 && server < count
                     && lastClicked >= -1 && lastClicked < count
                     && clicks >= 0 && elapsedTime >= 0f;
+            }
+        }
+
+        public bool HasMoves
+        {
+            get
+            {
+                int count = width * height;
+                return startCells != null && startCells.Length == count
+                    && moves != null && times != null && moves.Length == times.Length
+                    && moves.Length <= MoveLog.MaximumMoves
+                    && Array.TrueForAll(moves, move => move >= 0 && MoveLog.GetCell(move) < count)
+                    && Array.TrueForAll(times, time => time >= 0);
             }
         }
 
