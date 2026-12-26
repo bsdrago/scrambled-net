@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489113
   - rid: 7277200763454489114
   - rid: 7277200763454489338
+  - rid: 7277200763454489381
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Este resultado non entrou na clasificaci\xF3n"
+        m_Value: "Este taboleiro xogouse sen conexi\xF3n. Xoga de novo con internet para entrar na clasificaci\xF3n."
     - rid: 7277200763454488782
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Pol\xEDtica de privacidade"
+    - rid: 7277200763454489381
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sen conexi\xF3n: os resultados non entran na clasificaci\xF3n."

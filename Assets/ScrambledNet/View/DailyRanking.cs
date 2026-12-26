@@ -82,6 +82,17 @@ namespace ScrambledNet.View
             return result != null && result.day == current.day && DailyChallenge.HasTrueBoard(result, current.seed);
         }
 
+        // A board from the date, although the real one of that day is already known.
+        public bool IsOutside(SavedGame game)
+        {
+            return client != null && game != null && game.day == current.day && !CanEnter(game);
+        }
+
+        public bool CanKeep(SavedGame result, SavedGame old)
+        {
+            return DailyChallenge.CanKeep(result, old, client != null && current.day == result.day ? current.seed : null);
+        }
+
         public bool WasSent(int day, SkillLevel level) => current.day == day && current.WasSent(level);
 
         // Everything that was sent is erased, now or when there is a connection.

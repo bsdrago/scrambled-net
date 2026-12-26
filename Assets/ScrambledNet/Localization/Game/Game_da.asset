@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489001
   - rid: 7277200763454489002
   - rid: 7277200763454489324
+  - rid: 7277200763454489357
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Resultatet kom ikke med p\xE5 ranglisten"
+        m_Value: "Denne bane blev spillet uden forbindelse. Spil igen online for at komme p\xE5 ranglisten."
     - rid: 7277200763454488684
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Privatlivspolitik
+    - rid: 7277200763454489357
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ingen forbindelse: resultaterne kommer ikke p\xE5 ranglisten."

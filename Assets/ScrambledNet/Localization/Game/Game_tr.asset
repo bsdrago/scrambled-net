@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488889
   - rid: 7277200763454488890
   - rid: 7277200763454489310
+  - rid: 7277200763454489364
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Bu sonu\xE7 s\u0131ralamaya girmedi"
+        m_Value: "Bu tahta ba\u011Flant\u0131 olmadan oynand\u0131. S\u0131ralamaya girmek i\xE7in \xE7evrimi\xE7i olarak tekrar oynay\u0131n."
     - rid: 7277200763454488586
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Gizlilik politikas\u0131"
+    - rid: 7277200763454489364
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u011Flant\u0131 yok: sonu\xE7lar s\u0131ralamaya girmez."

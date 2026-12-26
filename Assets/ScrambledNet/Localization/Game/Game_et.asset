@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489041
   - rid: 7277200763454489042
   - rid: 7277200763454489329
+  - rid: 7277200763454489368
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: See tulemus ei ole edetabelis
+        m_Value: "See laud m\xE4ngiti ilma \xFChenduseta. M\xE4ngi uuesti v\xF5rgus, et p\xE4\xE4seda edetabelisse."
     - rid: 7277200763454488719
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Privaatsuspoliitika
+    - rid: 7277200763454489368
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDChendus puudub: tulemused ei p\xE4\xE4se edetabelisse."

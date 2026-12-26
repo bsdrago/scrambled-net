@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488929
   - rid: 7277200763454488930
   - rid: 7277200763454489315
+  - rid: 7277200763454489342
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "\u0160is rezult\u0101ts nav iek\u013Cauts rang\u0101"
+        m_Value: "\u0160is laukums izsp\u0113l\u0113ts bez savienojuma. Sp\u0113l\u0113jiet v\u0113lreiz tie\u0161saist\u0113, lai iek\u013C\u016Btu rang\u0101."
     - rid: 7277200763454488621
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Priv\u0101tuma politika"
+    - rid: 7277200763454489342
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nav savienojuma: rezult\u0101ti netiks iek\u013Cauti rang\u0101."

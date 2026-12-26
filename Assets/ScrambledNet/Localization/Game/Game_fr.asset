@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488849
   - rid: 7277200763454488850
   - rid: 7277200763454489305
+  - rid: 7277200763454489359
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Ce r\xE9sultat n'est pas dans le classement"
+        m_Value: "Cette grille a \xE9t\xE9 jou\xE9e sans connexion. Rejouez en ligne pour entrer dans le classement."
     - rid: 7277200758906815463
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Politique de confidentialit\xE9"
+    - rid: 7277200763454489359
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pas de connexion : les r\xE9sultats n'entrent pas dans le classement."

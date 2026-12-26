@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488913
   - rid: 7277200763454488914
   - rid: 7277200763454489313
+  - rid: 7277200763454489378
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Tento v\xFDsledok nie je v rebr\xED\u010Dku"
+        m_Value: "T\xE1to doska bola odohran\xE1 bez pripojenia. Zahrajte si znova online, aby ste sa dostali do rebr\xED\u010Dka."
     - rid: 7277200763454488607
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Z\xE1sady ochrany s\xFAkromia"
+    - rid: 7277200763454489378
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bez pripojenia: v\xFDsledky sa do rebr\xED\u010Dka nedostan\xFA."

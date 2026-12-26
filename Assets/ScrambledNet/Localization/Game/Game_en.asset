@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488865
   - rid: 7277200763454488866
   - rid: 7277200763454489307
+  - rid: 7277200763454489361
   references:
     version: 2
     RefIds:
@@ -1262,7 +1263,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: This result is not in the ranking
+        m_Value: This board was played without a connection. Play it again online to enter the ranking.
     - rid: 7277200758906815477
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1375,3 +1376,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Privacy policy
+    - rid: 7277200763454489361
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'No connection: results will not enter the ranking.'

@@ -57,6 +57,13 @@ namespace ScrambledNet.Core
                 && saved.server == real.server && saved.startCells.AsSpan().SequenceEqual(real.startCells);
         }
 
+        // The first result on the real board counts. One on the board of the date gives its place to it,
+        // because it was another board. The seed is null while nobody knows it.
+        public static bool CanKeep(SavedGame result, SavedGame old, long? seed)
+        {
+            return old == null || seed != null && !HasTrueBoard(old, seed.Value) && HasTrueBoard(result, seed.Value);
+        }
+
         /// <summary>
         /// SplitMix64. The numbers of System.Random may change between versions of .NET,
         /// and then two players would have different boards on the same day.

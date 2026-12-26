@@ -83,6 +83,9 @@ namespace ScrambledNet.Core
             }
         }
 
+        // False for a board that was only opened.
+        public bool HasBegun => clicks > 0 || moves is { Length: > 0 };
+
         public static int Pack(Cell cell, Direction solution)
         {
             int bits = (int)cell.Connections | (int)solution << SolutionShift;

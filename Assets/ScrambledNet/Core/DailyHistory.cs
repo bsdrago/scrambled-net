@@ -50,6 +50,13 @@ namespace ScrambledNet.Core
             entries.RemoveAll(entry => entry.day < firstDay || entry.day > lastDay);
         }
 
+        // For a result that gave its place to another one of the same day.
+        public void Replace(int day, SkillLevel level, int clicks, float time)
+        {
+            entries.RemoveAll(entry => entry.day == day && entry.Level == level);
+            Add(day, level, clicks, time);
+        }
+
         // Today still counts as possible, so the streak only ends when a whole day was missed.
         public int GetStreak(int today)
         {

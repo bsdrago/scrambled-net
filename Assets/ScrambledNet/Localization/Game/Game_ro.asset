@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488857
   - rid: 7277200763454488858
   - rid: 7277200763454489306
+  - rid: 7277200763454489360
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Acest rezultat nu a intrat \xEEn clasament"
+        m_Value: "Aceast\u0103 tabl\u0103 a fost jucat\u0103 f\u0103r\u0103 conexiune. Joac\u0103 din nou online pentru a intra \xEEn clasament."
     - rid: 7277200758906815470
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Politica de confiden\u021Bialitate"
+    - rid: 7277200763454489360
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "F\u0103r\u0103 conexiune: rezultatele nu intr\u0103 \xEEn clasament."

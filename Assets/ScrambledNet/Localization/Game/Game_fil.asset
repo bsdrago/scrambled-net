@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489009
   - rid: 7277200763454489010
   - rid: 7277200763454489325
+  - rid: 7277200763454489358
   references:
     version: 2
     RefIds:
@@ -1262,7 +1263,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: Hindi napasama sa ranking ang resultang ito
+        m_Value: Nilaro ang board na ito nang walang koneksiyon. Maglaro muli online para makapasok sa ranking.
     - rid: 7277200763454488691
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1375,3 +1376,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Patakaran sa privacy
+    - rid: 7277200763454489358
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Walang koneksiyon: hindi papasok sa ranking ang mga resulta.'

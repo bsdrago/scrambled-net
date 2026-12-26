@@ -355,26 +355,21 @@ namespace ScrambledNet.View
 
         async void OnDailyOpened()
         {
-            await ranking.FindSeed(Today);
+            bool isKnown = await ranking.FindSeed(Today);
+            if (this == null)
+                return;
+            screens.RefreshDaily(isKnown);
             await ranking.SendResults();
         }
 
         // Continues a challenge of today, or begins it. The other games wait in their own places.
         async void OnDailyRequested(SkillLevel newLevel)
         {
-            if (session.Day == Today && session.Level == newLevel && !session.IsSolved)
-            {
-                screens.Close();
-                return;
-            }
             if (isDailyStarting)
                 return;
             SaveGame();
-            if (ContinueGame(SaveStore.ReadDaily(Today, newLevel)))
-            {
-                screens.Close();
+            if (ContinueDaily(SaveStore.ReadDaily(Today, newLevel), false))
                 return;
-            }
 
             isDailyStarting = true;
             int day = Today;
@@ -385,12 +380,27 @@ namespace ScrambledNet.View
             if (this == null || screens.Current != ScreenId.Daily)
                 return;
             SaveGame();
+            if (ContinueDaily(SaveStore.ReadDaily(day, newLevel), true))
+                return;
             screens.Close();
             session.StartDaily(day, newLevel, dailySeed);
             ShowGame(false);
             isStartPending = true;
             if (newLevel > screens.Settings.level && newLevel >= SkillLevel.Master)
                 screens.ShowRules(newLevel);
+        }
+
+        // A board that was only opened gives its place to the real one, so it waits for the seed.
+        bool ContinueDaily(SavedGame saved, bool hasAsked)
+        {
+            if (saved == null || !saved.HasBegun && (!hasAsked || ranking.IsOutside(saved)))
+                return false;
+
+            bool isOpen = session.Day == saved.day && session.Level == (SkillLevel)saved.level && !session.IsSolved;
+            if (!isOpen && !ContinueGame(saved))
+                return false;
+            screens.Close();
+            return true;
         }
 
         void OnMyGameRequested()
@@ -405,14 +415,17 @@ namespace ScrambledNet.View
         // Later games on the same board are only for fun, because the player already knows it.
         void SaveDailyResult()
         {
-            if (session.IsDaily && SaveStore.ReadDailyResult(session.Day, session.Level) == null)
-            {
-                SaveStore.WriteDailyResult(session.Save());
-                screens.DailyHistory.Add(session.Day, session.Level, session.Clicks, session.ElapsedTime);
-                SaveStore.WriteDailyHistory(screens.DailyHistory);
-                _ = ranking.SendResults();
-                screens.Reminder.Plan();
-            }
+            if (!session.IsDaily)
+                return;
+            SavedGame result = session.Save();
+            if (!ranking.CanKeep(result, SaveStore.ReadDailyResult(session.Day, session.Level)))
+                return;
+
+            SaveStore.WriteDailyResult(result);
+            screens.DailyHistory.Replace(session.Day, session.Level, session.Clicks, session.ElapsedTime);
+            SaveStore.WriteDailyHistory(screens.DailyHistory);
+            _ = ranking.SendResults();
+            screens.Reminder.Plan();
         }
 
         void OnAnimationChanged(bool isAnimated)

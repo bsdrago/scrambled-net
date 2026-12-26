@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489097
   - rid: 7277200763454489098
   - rid: 7277200763454489336
+  - rid: 7277200763454489377
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Resultatet kom inte med p\xE5 topplistan"
+        m_Value: "Det h\xE4r br\xE4det spelades utan anslutning. Spela igen online f\xF6r att komma med p\xE5 topplistan."
     - rid: 7277200763454488768
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Integritetspolicy
+    - rid: 7277200763454489377
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ingen anslutning: resultaten kommer inte med p\xE5 topplistan."

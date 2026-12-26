@@ -108,5 +108,36 @@ namespace ScrambledNet.Tests
             saved.startCells[first] ^= 1 << 10;
             Assert.IsFalse(DailyChallenge.HasTrueBoard(saved, Day));
         }
+
+        static SavedGame CreateDaily(long seed)
+        {
+            var session = new GameSession();
+            session.StartDaily(20261226, SkillLevel.Normal, seed);
+            return session.Save();
+        }
+
+        [Test]
+        public void ResultOnTheRealBoard_TakesThePlaceOfTheOther()
+        {
+            SavedGame real = CreateDaily(77), other = CreateDaily(20261226);
+            Assert.IsTrue(DailyChallenge.CanKeep(real, null, 77));
+            Assert.IsTrue(DailyChallenge.CanKeep(other, null, null));
+            Assert.IsTrue(DailyChallenge.CanKeep(real, other, 77));
+            Assert.IsFalse(DailyChallenge.CanKeep(real, real, 77), "Only the first one counts");
+            Assert.IsFalse(DailyChallenge.CanKeep(other, real, 77));
+            Assert.IsFalse(DailyChallenge.CanKeep(other, other, 77));
+            Assert.IsFalse(DailyChallenge.CanKeep(other, other, null), "Nobody knows the real board yet");
+        }
+
+        [Test]
+        public void OpenedBoard_HasNotBegun()
+        {
+            var session = new GameSession();
+            session.StartDaily(20261226, SkillLevel.Normal, 77);
+            session.Tick(5f);
+            Assert.IsFalse(session.Save().HasBegun);
+            session.ToggleLock(session.Board[0, 0]);
+            Assert.IsTrue(session.Save().HasBegun);
+        }
     }
 }

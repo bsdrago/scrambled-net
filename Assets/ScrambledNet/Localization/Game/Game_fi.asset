@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488833
   - rid: 7277200763454488834
   - rid: 7277200763454489303
+  - rid: 7277200763454489354
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "T\xE4m\xE4 tulos ei ole tulostaululla"
+        m_Value: "T\xE4m\xE4 lauta pelattiin ilman yhteytt\xE4. Pelaa uudelleen verkossa p\xE4\xE4st\xE4ksesi tulostaululle."
     - rid: 7277200758906815449
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Tietosuojak\xE4yt\xE4nt\xF6"
+    - rid: 7277200763454489354
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ei yhteytt\xE4: tulokset eiv\xE4t p\xE4\xE4se tulostaululle."

@@ -92,6 +92,8 @@ namespace ScrambledNet.View
         SkillLevel rulesLevel;
         bool hasRecord;
         bool hasDailyResult;
+        bool isOutside;             // Its board did not come from the server.
+        readonly LocalizedString dailyNotice = new();
         bool isNewRecord;
         ColorEditor colorEditor;
         KeyBindings keyBindings;
@@ -208,6 +210,8 @@ namespace ScrambledNet.View
             OnClick("daily-history", ShowHistory);
             OnClick("history-back", ShowDaily);
             OnClick("victory-ranking", () => rankingScreens.Open(Settings.DailyLevel));
+            dailyNotice.SetReference(Table, "ranking.out");
+            root.Q<Label>("daily-notice").SetBinding("text", dailyNotice);
             OnClick("daily-ranking", () => rankingScreens.Open(Settings.DailyLevel));
             OnClick("about-games", () => Application.OpenURL(
                 Application.platform == RuntimePlatform.Android ? PhoneGamesUrl : GamesUrl));
@@ -690,6 +694,8 @@ namespace ScrambledNet.View
             SavedGame result = session.IsDaily && session.Day == today
                 ? SaveStore.ReadDailyResult(today, session.Level) : null;
             hasDailyResult = result != null;
+            isOutside = hasDailyResult && Ranking.IsAvailable && Ranking.Profile.choice != RankingChoice.StayOut
+                && !Ranking.CanEnter(result);
             if (!hasDailyResult)
                 return;
             dailyClicks.Value = result.clicks;
@@ -734,6 +740,34 @@ namespace ScrambledNet.View
             CountStreak();
             int day = DailyChallenge.GetDay(DateTime.UtcNow);
             root.Q<Label>("daily-day").text = FormatDay(day);
+            FillDailyList(day);
+            SetVisible("daily-notice", false);
+            Show(ScreenId.Daily);
+            DailyOpened?.Invoke();
+        }
+
+        // After the answer about the seed of today.
+        public void RefreshDaily(bool isSeedKnown)
+        {
+            if (Current != ScreenId.Daily || !Ranking.IsAvailable || Ranking.Profile.choice == RankingChoice.StayOut)
+                return;
+
+            int day = DailyChallenge.GetDay(DateTime.UtcNow);
+            bool hasOutside = false;
+            foreach (SkillLevel level in Enum.GetValues(typeof(SkillLevel)))
+            {
+                SavedGame begun = SaveStore.ReadDaily(day, level);
+                hasOutside |= Ranking.IsOutside(SaveStore.ReadDailyResult(day, level))
+                    || begun is { HasBegun: true } && Ranking.IsOutside(begun);
+            }
+            if (hasOutside)
+                FillDailyList(day);
+            SetVisible("daily-notice", hasOutside || !isSeedKnown);
+            dailyNotice.SetReference(Table, isSeedKnown ? "ranking.out" : "ranking.unofficial");
+        }
+
+        void FillDailyList(int day)
+        {
             var list = root.Q("daily-list");
             list.Clear();
             bool hasNext = false;
@@ -741,13 +775,11 @@ namespace ScrambledNet.View
             {
                 SavedGame result = SaveStore.ReadDailyResult(day, level);
                 bool hasBegun = SaveStore.ReadDaily(day, level) != null;
-                bool isNext = result == null && !hasNext;
+                bool isNext = (result == null || Ranking.IsOutside(result)) && !hasNext;
                 hasNext |= isNext;
                 list.Add(CreateDailyRow(level, result, hasBegun, isNext));
             }
             root.Q("daily-back").EnableInClassList("main", !hasNext);
-            Show(ScreenId.Daily);
-            DailyOpened?.Invoke();
         }
 
         VisualElement CreateDailyRow(SkillLevel level, SavedGame result, bool hasBegun, bool isNext)
@@ -815,7 +847,8 @@ namespace ScrambledNet.View
             SetVisible("victory-new", !isDaily);
             SetVisible("victory-daily", isDaily);
             SetVisible("victory-mine", isDaily);
-            bool isInviting = rankingScreens.IsInviting;
+            bool isInviting = rankingScreens.IsInviting && !isOutside;
+            SetVisible("victory-outside", hasDailyResult && isOutside);
             SetVisible("victory-invitation", hasDailyResult && isInviting);
             SetVisible("victory-ranking", hasDailyResult && rankingScreens.IsAvailable
                 && (isInviting || Ranking.Profile.HasJoined));

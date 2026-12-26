@@ -106,5 +106,17 @@ namespace ScrambledNet.Tests
             Assert.IsEmpty(new DailyHistory().GetSorted());
             Assert.AreEqual(0, Create().entries.Count);
         }
+
+        [Test]
+        public void ReplacedResult_KeepsTheStreak()
+        {
+            var history = new DailyHistory();
+            history.Add(20261225, SkillLevel.Novice, 30, 40f);
+            history.Add(20261226, SkillLevel.Novice, 50, 60f);
+            history.Replace(20261226, SkillLevel.Novice, 20, 25f);
+            Assert.AreEqual(2, history.entries.Count);
+            Assert.AreEqual(20, history.GetSorted()[0].clicks);
+            Assert.AreEqual(2, history.GetStreak(20261226));
+        }
     }
 }

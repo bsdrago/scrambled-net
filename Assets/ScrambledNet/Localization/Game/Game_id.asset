@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488817
   - rid: 7277200763454488818
   - rid: 7277200763454489301
+  - rid: 7277200763454489350
   references:
     version: 2
     RefIds:
@@ -1262,7 +1263,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: Hasil ini tidak masuk peringkat
+        m_Value: Papan ini dimainkan tanpa koneksi. Mainkan lagi secara online untuk masuk peringkat.
     - rid: 7277200758906815435
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1375,3 +1376,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Kebijakan privasi
+    - rid: 7277200763454489350
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Tidak ada koneksi: hasil tidak masuk peringkat.'

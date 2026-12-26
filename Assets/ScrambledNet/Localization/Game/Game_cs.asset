@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488953
   - rid: 7277200763454488954
   - rid: 7277200763454489318
+  - rid: 7277200763454489346
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Tento v\xFDsledek nen\xED v \u017Eeb\u0159\xED\u010Dku"
+        m_Value: "Tato deska byla odehr\xE1na bez p\u0159ipojen\xED. Zahrajte si znovu online, abyste se dostali do \u017Eeb\u0159\xED\u010Dku."
     - rid: 7277200763454488642
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Z\xE1sady ochrany soukrom\xED"
+    - rid: 7277200763454489346
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bez p\u0159ipojen\xED: v\xFDsledky se do \u017Eeb\u0159\xED\u010Dku nedostanou."

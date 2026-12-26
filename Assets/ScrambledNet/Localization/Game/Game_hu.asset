@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488945
   - rid: 7277200763454488946
   - rid: 7277200763454489317
+  - rid: 7277200763454489344
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Ez az eredm\xE9ny nincs a ranglist\xE1n"
+        m_Value: "Ezt a t\xE1bl\xE1t kapcsolat n\xE9lk\xFCl j\xE1tszottad. J\xE1tszd \xFAjra online, hogy felker\xFClj a ranglist\xE1ra."
     - rid: 7277200763454488635
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Adatv\xE9delmi ir\xE1nyelvek"
+    - rid: 7277200763454489344
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nincs kapcsolat: az eredm\xE9nyek nem ker\xFClnek fel a ranglist\xE1ra."

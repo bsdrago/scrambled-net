@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488881
   - rid: 7277200763454488882
   - rid: 7277200763454489309
+  - rid: 7277200763454489372
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: Dieses Ergebnis ist nicht in der Rangliste
+        m_Value: Dieses Brett wurde ohne Verbindung gespielt. Spiele es online noch einmal, um in die Rangliste zu kommen.
     - rid: 7277200763454488579
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Datenschutzerkl\xE4rung"
+    - rid: 7277200763454489372
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Keine Verbindung: Ergebnisse kommen nicht in die Rangliste.'

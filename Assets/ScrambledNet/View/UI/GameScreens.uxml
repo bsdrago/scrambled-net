@@ -243,6 +243,11 @@
             <ui:Label name="victory-record" class="text" />
             <ui:Label name="victory-daily-result" class="text" />
             <ui:Label name="victory-streak" class="text" />
+            <ui:Label name="victory-outside" class="text new-record hidden">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="ranking.out" />
+                </Bindings>
+            </ui:Label>
             <ui:Label name="victory-invitation" class="text new-record">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="ranking.ask" />
@@ -309,6 +314,7 @@
                     <loc:LocalizedString property="text" table="Game" entry="daily.info" />
                 </Bindings>
             </ui:Label>
+            <ui:Label name="daily-notice" class="text new-record hidden" />
             <ui:VisualElement name="daily-table">
                 <ui:VisualElement class="record-row record-header">
                     <ui:Label class="record-cell daily-level">

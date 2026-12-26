@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488873
   - rid: 7277200763454488874
   - rid: 7277200763454489308
+  - rid: 7277200763454489362
   references:
     version: 2
     RefIds:
@@ -1262,7 +1263,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: Dit resultaat staat niet in de ranglijst
+        m_Value: Dit bord is zonder verbinding gespeeld. Speel het online opnieuw om in de ranglijst te komen.
     - rid: 7277200758906815484
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1375,3 +1376,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Privacybeleid
+    - rid: 7277200763454489362
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Geen verbinding: resultaten komen niet in de ranglijst.'

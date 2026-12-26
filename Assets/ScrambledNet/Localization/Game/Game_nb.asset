@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488921
   - rid: 7277200763454488922
   - rid: 7277200763454489314
+  - rid: 7277200763454489379
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Resultatet kom ikke med p\xE5 ranglisten"
+        m_Value: "Dette brettet ble spilt uten forbindelse. Spill igjen p\xE5 nett for \xE5 komme p\xE5 ranglisten."
     - rid: 7277200763454488614
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Personvernerkl\xE6ring"
+    - rid: 7277200763454489379
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ingen forbindelse: resultatene kommer ikke p\xE5 ranglisten."

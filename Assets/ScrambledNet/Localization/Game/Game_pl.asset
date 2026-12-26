@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454488809
   - rid: 7277200763454488810
   - rid: 7277200763454489300
+  - rid: 7277200763454489349
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Ten wynik nie wszed\u0142 do rankingu"
+        m_Value: "Ta plansza zosta\u0142a rozegrana bez po\u0142\u0105czenia. Zagraj ponownie online, aby wej\u015B\u0107 do rankingu."
     - rid: 7277200758906815428
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Polityka prywatno\u015Bci"
+    - rid: 7277200763454489349
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Brak po\u0142\u0105czenia: wyniki nie wejd\u0105 do rankingu."

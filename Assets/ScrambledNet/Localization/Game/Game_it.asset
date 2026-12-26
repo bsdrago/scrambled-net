@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489025
   - rid: 7277200763454489026
   - rid: 7277200763454489327
+  - rid: 7277200763454489366
   references:
     version: 2
     RefIds:
@@ -1260,7 +1261,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "Questo risultato non \xE8 in classifica"
+        m_Value: "Questo tabellone \xE8 stato giocato senza connessione. Gioca di nuovo online per entrare in classifica."
     - rid: 7277200763454488705
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1373,3 +1374,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Informativa sulla privacy
+    - rid: 7277200763454489366
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Nessuna connessione: i risultati non entrano in classifica.'

@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489057
   - rid: 7277200763454489058
   - rid: 7277200763454489331
+  - rid: 7277200763454489370
   references:
     version: 2
     RefIds:
@@ -1253,7 +1254,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: Ta rezultat ni na lestvici
+        m_Value: "Ta plo\u0161\u010Da je bila odigrana brez povezave. Igrajte znova s povezavo, da pridete na lestvico."
     - rid: 7277200763454488733
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1366,3 +1367,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Pravilnik o zasebnosti
+    - rid: 7277200763454489370
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Ni povezave: rezultati ne pridejo na lestvico.'

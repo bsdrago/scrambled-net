@@ -185,6 +185,7 @@ MonoBehaviour:
   - rid: 7277200763454489033
   - rid: 7277200763454489034
   - rid: 7277200763454489328
+  - rid: 7277200763454489367
   references:
     version: 2
     RefIds:
@@ -1251,7 +1252,7 @@ MonoBehaviour:
         m_KeyId: 924487956656717838
         m_Metadata:
           m_Items: []
-        m_Value: "\u0160is rezultatas nepateko \u012F reiting\u0105"
+        m_Value: "\u0160i lenta su\u017Eaista be ry\u0161io. \u017Daiskite dar kart\u0105 prisijung\u0119, kad patektum\u0117te \u012F reiting\u0105."
     - rid: 7277200763454488712
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1364,3 +1365,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Privatumo politika
+    - rid: 7277200763454489367
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924646829216661504
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\u0117ra ry\u0161io: rezultatai nepateks \u012F reiting\u0105."
