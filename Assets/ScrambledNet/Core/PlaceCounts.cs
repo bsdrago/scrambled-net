@@ -46,6 +46,8 @@ namespace ScrambledNet.Core
             counts.Insert(~index, 1);
         }
 
+        public bool Contains(int value) => values.BinarySearch(value) >= 0;
+
         // The best place is 1. Equal results share a place.
         public int GetPlace(int value)
         {

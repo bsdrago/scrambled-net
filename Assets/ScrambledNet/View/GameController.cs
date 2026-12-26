@@ -67,6 +67,7 @@ namespace ScrambledNet.View
             screens.HighScores = highScores;
             screens.DailyHistory = SaveStore.ReadDailyHistory();
             ranking = new DailyRanking(RankingService.Load());
+            screens.Ranking = ranking;
         }
 
         void OnEnable()
@@ -219,7 +220,11 @@ namespace ScrambledNet.View
                 screens.CloseKeys();
             else if (screens.Current == ScreenId.Languages)
                 screens.CloseLanguages();
-            else if (screens.Current == ScreenId.History)
+            else if (screens.Current == ScreenId.Join)
+                screens.CloseJoin();
+            else if (screens.Current == ScreenId.Countries)
+                screens.CloseCountries();
+            else if (screens.Current is ScreenId.History or ScreenId.Ranking)
                 screens.ShowDaily();
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help

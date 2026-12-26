@@ -39,6 +39,9 @@ namespace ScrambledNet.View
         public int openDaily = NoDaily;   // The level of the daily challenge that was open.
         public Vector2Int chosenSize;     // It may be larger than the limit of the window now.
 
+        // Where the ranking opens.
+        public SkillLevel DailyLevel => openDaily == NoDaily ? SkillLevel.Novice : (SkillLevel)openDaily;
+
         // The text may come from another version of the game, or be damaged.
         public void Repair()
         {

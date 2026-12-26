@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814698
   - rid: 7277200758906814699
   - rid: 7277200758906814700
+  - rid: 7277200758906815149
+  - rid: 7277200758906815150
+  - rid: 7277200758906815151
+  - rid: 7277200758906815152
+  - rid: 7277200758906815153
+  - rid: 7277200758906815154
+  - rid: 7277200758906815155
+  - rid: 7277200758906815156
+  - rid: 7277200758906815157
+  - rid: 7277200758906815158
+  - rid: 7277200758906815159
+  - rid: 7277200758906815160
+  - rid: 7277200758906815161
+  - rid: 7277200758906815162
+  - rid: 7277200758906815163
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "G\xFCn"
+    - rid: 7277200758906815149
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\u0131ralama"
+    - rid: 7277200758906815150
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xFCn\xFCn m\xFCcadelesi s\u0131ralamas\u0131nda g\xF6r\xFCnmek ister misin?"
+    - rid: 7277200758906815151
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sonu\xE7lar\u0131n, se\xE7ti\u011Fin takma ad ve \xFClkeyle herkese a\xE7\u0131k bir s\u0131ralamada g\xF6r\xFCn\xFCr. E-posta ya da \u015Fifre istemiyoruz."
+    - rid: 7277200758906815152
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Takma ad
+    - rid: 7277200758906815153
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xDClke"
+    - rid: 7277200758906815154
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xF6sterme"
+    - rid: 7277200758906815155
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kat\u0131l"
+    - rid: 7277200758906815156
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kat\u0131lma"
+    - rid: 7277200758906815157
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Kaydet
+    - rid: 7277200758906815158
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Oyuncu
+    - rid: 7277200758906815159
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\u0131ran: {place} / {total}"
+    - rid: 7277200758906815160
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Sonucun kontrol ediliyor...
+    - rid: 7277200758906815161
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\u0131ralamaya ba\u011Flan\u0131lam\u0131yor"
+    - rid: 7277200758906815162
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hen\xFCz kimse yok. \u0130lk sen ol!"
+    - rid: 7277200758906815163
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bu sonu\xE7 s\u0131ralamaya girmedi"

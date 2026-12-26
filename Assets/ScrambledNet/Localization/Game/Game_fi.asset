@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814670
   - rid: 7277200758906814671
   - rid: 7277200758906814672
+  - rid: 7277200758906814999
+  - rid: 7277200758906815000
+  - rid: 7277200758906815001
+  - rid: 7277200758906815002
+  - rid: 7277200758906815003
+  - rid: 7277200758906815004
+  - rid: 7277200758906815005
+  - rid: 7277200758906815006
+  - rid: 7277200758906815007
+  - rid: 7277200758906815008
+  - rid: 7277200758906815009
+  - rid: 7277200758906815010
+  - rid: 7277200758906815011
+  - rid: 7277200758906815012
+  - rid: 7277200758906815013
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "P\xE4iv\xE4"
+    - rid: 7277200758906814999
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Tulostaulu
+    - rid: 7277200758906815000
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Haluatko n\xE4ky\xE4 p\xE4iv\xE4n haasteen tulostaululla?"
+    - rid: 7277200758906815001
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tuloksesi n\xE4kyv\xE4t julkisella tulostaululla valitsemallasi nimimerkill\xE4 ja maalla. Emme kysy s\xE4hk\xF6postia emmek\xE4 salasanaa."
+    - rid: 7277200758906815002
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Nimimerkki
+    - rid: 7277200758906815003
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Maa
+    - rid: 7277200758906815004
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4l\xE4 n\xE4yt\xE4"
+    - rid: 7277200758906815005
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Osallistu
+    - rid: 7277200758906815006
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4l\xE4 osallistu"
+    - rid: 7277200758906815007
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Tallenna
+    - rid: 7277200758906815008
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Pelaaja
+    - rid: 7277200758906815009
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Sijoituksesi: {place} / {total}'
+    - rid: 7277200758906815010
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Tulostasi tarkistetaan...
+    - rid: 7277200758906815011
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ei yhteytt\xE4 tulostauluun"
+    - rid: 7277200758906815012
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ei viel\xE4 ket\xE4\xE4n. Ole ensimm\xE4inen!"
+    - rid: 7277200758906815013
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xE4m\xE4 tulos ei ole tulostaululla"

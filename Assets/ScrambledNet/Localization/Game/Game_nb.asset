@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814714
   - rid: 7277200758906814715
   - rid: 7277200758906814716
+  - rid: 7277200758906815374
+  - rid: 7277200758906815375
+  - rid: 7277200758906815376
+  - rid: 7277200758906815377
+  - rid: 7277200758906815378
+  - rid: 7277200758906815379
+  - rid: 7277200758906815380
+  - rid: 7277200758906815381
+  - rid: 7277200758906815382
+  - rid: 7277200758906815383
+  - rid: 7277200758906815384
+  - rid: 7277200758906815385
+  - rid: 7277200758906815386
+  - rid: 7277200758906815387
+  - rid: 7277200758906815388
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dag
+    - rid: 7277200758906815374
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Rangliste
+    - rid: 7277200758906815375
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vil du vises p\xE5 ranglisten for dagens utfordring?"
+    - rid: 7277200758906815376
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Resultatene dine kommer p\xE5 en offentlig rangliste, med kallenavnet og landet du velger. Vi ber ikke om e-post eller passord."
+    - rid: 7277200758906815377
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Kallenavn
+    - rid: 7277200758906815378
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Land
+    - rid: 7277200758906815379
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Ikke vis
+    - rid: 7277200758906815380
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Bli med
+    - rid: 7277200758906815381
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Ikke bli med
+    - rid: 7277200758906815382
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Lagre
+    - rid: 7277200758906815383
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Spiller
+    - rid: 7277200758906815384
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Din plassering: {place} / {total}'
+    - rid: 7277200758906815385
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Kontrollerer resultatet ditt...
+    - rid: 7277200758906815386
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Ingen forbindelse til ranglisten
+    - rid: 7277200758906815387
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ingen enn\xE5. Bli den f\xF8rste!"
+    - rid: 7277200758906815388
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Resultatet kom ikke med p\xE5 ranglisten"

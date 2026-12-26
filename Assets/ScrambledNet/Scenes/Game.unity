@@ -813,6 +813,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 6069ca72104375e45b6333534f108f51, type: 2}
   - {fileID: 11400000, guid: 79464c422f15aa64a97770c884f7bc6f, type: 2}
   actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  countryNames: {fileID: 4900000, guid: b84e6ec1644e9154da85f3c1d9429312, type: 3}
 --- !u!1931382934 &1840659281
 PanelRenderer:
   m_ObjectHideFlags: 0

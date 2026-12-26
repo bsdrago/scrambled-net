@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814774
   - rid: 7277200758906814775
   - rid: 7277200758906814776
+  - rid: 7277200758906815209
+  - rid: 7277200758906815210
+  - rid: 7277200758906815211
+  - rid: 7277200758906815212
+  - rid: 7277200758906815213
+  - rid: 7277200758906815214
+  - rid: 7277200758906815215
+  - rid: 7277200758906815216
+  - rid: 7277200758906815217
+  - rid: 7277200758906815218
+  - rid: 7277200758906815219
+  - rid: 7277200758906815220
+  - rid: 7277200758906815221
+  - rid: 7277200758906815222
+  - rid: 7277200758906815223
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "P\xE4ev"
+    - rid: 7277200758906815209
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Edetabel
+    - rid: 7277200758906815210
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kas soovid ilmuda p\xE4eva v\xE4ljakutse edetabelis?"
+    - rid: 7277200758906815211
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sinu tulemused l\xE4hevad avalikku edetabelisse koos sinu valitud h\xFC\xFCdnime ja riigiga. Me ei k\xFCsi e-posti ega parooli."
+    - rid: 7277200758906815212
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: "H\xFC\xFCdnimi"
+    - rid: 7277200758906815213
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Riik
+    - rid: 7277200758906815214
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4ra n\xE4ita"
+    - rid: 7277200758906815215
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Osale
+    - rid: 7277200758906815216
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4ra osale"
+    - rid: 7277200758906815217
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Salvesta
+    - rid: 7277200758906815218
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE4ngija"
+    - rid: 7277200758906815219
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Sinu koht: {place} / {total}'
+    - rid: 7277200758906815220
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Sinu tulemust kontrollitakse...
+    - rid: 7277200758906815221
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Edetabeliga puudub \xFChendus"
+    - rid: 7277200758906815222
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: Veel mitte kedagi. Ole esimene!
+    - rid: 7277200758906815223
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: See tulemus ei ole edetabelis

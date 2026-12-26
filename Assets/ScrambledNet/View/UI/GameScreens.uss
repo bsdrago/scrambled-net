@@ -174,6 +174,7 @@
 /* The list shrinks and scrolls when it does not fit. */
 #daily-table,
 #history-table,
+#ranking-table,
 #records-table {
     flex-shrink: 1;
     margin-bottom: 10px;
@@ -182,6 +183,7 @@
 #about-list,
 #daily-list,
 #history-list,
+#ranking-list,
 #records-list {
     flex-shrink: 1;
 }
@@ -228,9 +230,11 @@
 #about-list .unity-scroll-view__vertical-scroller,
 #daily-list .unity-scroll-view__vertical-scroller,
 #history-list .unity-scroll-view__vertical-scroller,
+#ranking-list .unity-scroll-view__vertical-scroller,
 #records-list .unity-scroll-view__vertical-scroller,
 #help-list .unity-scroll-view__vertical-scroller,
 #languages-list .unity-scroll-view__vertical-scroller,
+#countries-list .unity-scroll-view__vertical-scroller,
 #theme-list .unity-scroll-view__vertical-scroller,
 #keys-list .unity-scroll-view__vertical-scroller,
 #colors-parts .unity-scroll-view__vertical-scroller {
@@ -245,18 +249,22 @@
 #about-list .unity-scroller__low-button,
 #daily-list .unity-scroller__low-button,
 #history-list .unity-scroller__low-button,
+#ranking-list .unity-scroller__low-button,
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
 #languages-list .unity-scroller__low-button,
+#countries-list .unity-scroller__low-button,
 #theme-list .unity-scroller__low-button,
 #keys-list .unity-scroller__low-button,
 #colors-parts .unity-scroller__low-button,
 #about-list .unity-scroller__high-button,
 #daily-list .unity-scroller__high-button,
 #history-list .unity-scroller__high-button,
+#ranking-list .unity-scroller__high-button,
 #records-list .unity-scroller__high-button,
 #help-list .unity-scroller__high-button,
 #languages-list .unity-scroller__high-button,
+#countries-list .unity-scroller__high-button,
 #theme-list .unity-scroller__high-button,
 #keys-list .unity-scroller__high-button,
 #colors-parts .unity-scroller__high-button {
@@ -266,9 +274,11 @@
 #about-list .unity-scroller__slider,
 #daily-list .unity-scroller__slider,
 #history-list .unity-scroller__slider,
+#ranking-list .unity-scroller__slider,
 #records-list .unity-scroller__slider,
 #help-list .unity-scroller__slider,
 #languages-list .unity-scroller__slider,
+#countries-list .unity-scroller__slider,
 #theme-list .unity-scroller__slider,
 #keys-list .unity-scroller__slider,
 #colors-parts .unity-scroller__slider {
@@ -278,9 +288,11 @@
 #about-list .unity-base-slider__tracker,
 #daily-list .unity-base-slider__tracker,
 #history-list .unity-base-slider__tracker,
+#ranking-list .unity-base-slider__tracker,
 #records-list .unity-base-slider__tracker,
 #help-list .unity-base-slider__tracker,
 #languages-list .unity-base-slider__tracker,
+#countries-list .unity-base-slider__tracker,
 #theme-list .unity-base-slider__tracker,
 #keys-list .unity-base-slider__tracker,
 #colors-parts .unity-base-slider__tracker {
@@ -291,9 +303,11 @@
 #about-list .unity-base-slider__dragger,
 #daily-list .unity-base-slider__dragger,
 #history-list .unity-base-slider__dragger,
+#ranking-list .unity-base-slider__dragger,
 #records-list .unity-base-slider__dragger,
 #help-list .unity-base-slider__dragger,
 #languages-list .unity-base-slider__dragger,
+#countries-list .unity-base-slider__dragger,
 #theme-list .unity-base-slider__dragger,
 #keys-list .unity-base-slider__dragger,
 #colors-parts .unity-base-slider__dragger {
@@ -353,6 +367,7 @@
 /* The list shrinks and scrolls when it does not fit. */
 #help-list,
 #languages-list,
+#countries-list,
 #theme-list,
 #keys-list {
     flex-shrink: 1;
@@ -399,6 +414,7 @@
 }
 
 #languages-list .unity-scroll-view__content-container,
+#countries-list .unity-scroll-view__content-container,
 #theme-list .unity-scroll-view__content-container,
 #colors-parts .unity-scroll-view__content-container {
     flex-direction: row;
@@ -407,6 +423,7 @@
 
 /* Room for the scroller, that floats over the list. */
 #languages-list .unity-scroll-view__content-container,
+#countries-list .unity-scroll-view__content-container,
 #theme-list .unity-scroll-view__content-container {
     padding-right: 18px;
 }
@@ -615,4 +632,85 @@
 .history-day {
     border-top-width: 1px;
     border-color: rgb(50, 58, 76);
+}
+
+.join-info {
+    font-size: 17px;
+}
+
+.join-field {
+    flex-direction: row;
+    align-items: center;
+    align-self: center;
+    width: 100%;
+    max-width: 760px;
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+.join-label {
+    color: rgb(225, 230, 240);
+    width: 34%;
+    white-space: normal;
+}
+
+.join-input {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin: 0;
+}
+
+.join-input > .unity-text-field__input {
+    height: 100%;
+    min-height: 48px;
+    padding: 0 14px;
+    border-width: 1px;
+    border-radius: 6px;
+    border-color: rgb(90, 102, 128);
+    background-color: rgb(16, 20, 30);
+    color: rgb(255, 255, 255);
+}
+
+.ranking-person {
+    flex-grow: 2.4;
+    flex-basis: 0;
+}
+
+.record-row > .ranking-place {
+    flex-grow: 0.6;
+}
+
+.ranking-name {
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ranking-country {
+    font-size: 14px;
+    color: rgb(160, 170, 192);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* The two columns that can give the order. */
+.record-header > .ranking-order {
+    margin: 0 4px;
+}
+
+.ranking-mine {
+    background-color: rgba(46, 142, 84, 0.45);
+    border-radius: 6px;
+}
+
+/* The five levels always share one line. */
+.ranking-choices > .choice {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    margin: 0 2px;
+    padding: 0 4px;
 }

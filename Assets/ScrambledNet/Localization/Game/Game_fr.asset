@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814678
   - rid: 7277200758906814679
   - rid: 7277200758906814680
+  - rid: 7277200758906815074
+  - rid: 7277200758906815075
+  - rid: 7277200758906815076
+  - rid: 7277200758906815077
+  - rid: 7277200758906815078
+  - rid: 7277200758906815079
+  - rid: 7277200758906815080
+  - rid: 7277200758906815081
+  - rid: 7277200758906815082
+  - rid: 7277200758906815083
+  - rid: 7277200758906815084
+  - rid: 7277200758906815085
+  - rid: 7277200758906815086
+  - rid: 7277200758906815087
+  - rid: 7277200758906815088
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Jour
+    - rid: 7277200758906815074
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Classement
+    - rid: 7277200758906815075
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Voulez-vous appara\xEEtre dans le classement du d\xE9fi du jour ?"
+    - rid: 7277200758906815076
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vos r\xE9sultats vont dans un classement public, avec le pseudo et le pays que vous choisissez. Nous ne demandons ni e-mail ni mot de passe."
+    - rid: 7277200758906815077
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Pseudo
+    - rid: 7277200758906815078
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Pays
+    - rid: 7277200758906815079
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Ne pas afficher
+    - rid: 7277200758906815080
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Participer
+    - rid: 7277200758906815081
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Ne pas participer
+    - rid: 7277200758906815082
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Enregistrer
+    - rid: 7277200758906815083
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Joueur
+    - rid: 7277200758906815084
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Votre place : {place} / {total}'
+    - rid: 7277200758906815085
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE9rification de votre r\xE9sultat..."
+    - rid: 7277200758906815086
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Pas de connexion au classement
+    - rid: 7277200758906815087
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: Personne pour l'instant. Soyez le premier !
+    - rid: 7277200758906815088
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ce r\xE9sultat n'est pas dans le classement"

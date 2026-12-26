@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -56,6 +56,7 @@ namespace ScrambledNet.View
         [Tooltip("The first one is used until the player chooses.")]
         [SerializeField] Theme[] themes;
         [SerializeField] InputActionAsset actions;
+        [SerializeField] TextAsset countryNames;
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
@@ -93,6 +94,7 @@ namespace ScrambledNet.View
         ColorEditor colorEditor;
         KeyBindings keyBindings;
         KeyEditor keyEditor;
+        RankingScreens rankingScreens;
         ScreenId afterThemes = ScreenId.Menu;
         ScreenId afterLanguages = ScreenId.Menu;
         bool isFirstTime;
@@ -104,6 +106,7 @@ namespace ScrambledNet.View
         public Settings Settings { get; private set; }
         public HighScores HighScores { get; set; }
         public DailyHistory DailyHistory { get; set; }
+        public DailyRanking Ranking { get; set; }
 
         // The size for the next game, in columns and rows. Null means the size of the level.
         public Vector2Int? CustomSize => Settings.isSizeCustom ? LimitedSize : (Vector2Int?)null;
@@ -113,7 +116,7 @@ namespace ScrambledNet.View
         public bool IsOpen => Current != ScreenId.None;
 
         // The next key is a choice of the player, and not an order to the game.
-        public bool IsReadingKey => keyEditor.IsReading;
+        public bool IsReadingKey => keyEditor.IsReading || rankingScreens.IsTyping;
 
         // A theme that no longer exists is the same as none.
         public Theme CurrentTheme => Settings.themeId == Theme.CustomId && colorEditor.HasCustom
@@ -132,6 +135,8 @@ namespace ScrambledNet.View
             keyBindings.Load(Settings.keys);
             keyEditor = new KeyEditor(keyBindings);
             keyEditor.Changed += OnKeysChanged;
+
+            rankingScreens = new RankingScreens(this, countryNames.text);
 
             // The other texts are bound in the UXML. These ones need the numbers of the game.
             victoryText.LocalVariables.Add(time, "time");
@@ -185,6 +190,8 @@ namespace ScrambledNet.View
             SetUpMenu();
             SetUpThemes();
             keyEditor.SetUp(root);
+            rankingScreens.Ranking = Ranking;
+            rankingScreens.SetUp(root);
 
             OnClick("rules-ok", Close);
             OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
@@ -194,6 +201,8 @@ namespace ScrambledNet.View
             OnClick("daily-back", () => Show(ScreenId.Menu));
             OnClick("daily-history", ShowHistory);
             OnClick("history-back", ShowDaily);
+            OnClick("victory-ranking", () => rankingScreens.Open(Settings.DailyLevel));
+            OnClick("daily-ranking", () => rankingScreens.Open(Settings.DailyLevel));
             OnClick("about-games", () => Application.OpenURL(
                 Application.platform == RuntimePlatform.Android ? PhoneGamesUrl : GamesUrl));
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
@@ -385,6 +394,10 @@ namespace ScrambledNet.View
             LocalizationSettings.SelectedLocale = locale;
             CloseLanguages();
         }
+
+        public void CloseJoin() => rankingScreens.CloseJoin();
+
+        public void CloseCountries() => rankingScreens.CloseCountries();
 
         public void CloseLanguages()
         {
@@ -592,7 +605,7 @@ namespace ScrambledNet.View
 
         static string FormatSize(HighScore score) => $"{score.shortSide} × {score.longSide}";
 
-        static string FormatTime(float elapsedTime)
+        public static string FormatTime(float elapsedTime)
         {
             int seconds = (int)elapsedTime;
             return $"{seconds / 60}:{seconds % 60:00}";
@@ -792,6 +805,12 @@ namespace ScrambledNet.View
             SetVisible("victory-new", !isDaily);
             SetVisible("victory-daily", isDaily);
             SetVisible("victory-mine", isDaily);
+            bool isInviting = rankingScreens.IsInviting;
+            SetVisible("victory-invitation", hasDailyResult && isInviting);
+            SetVisible("victory-ranking", hasDailyResult && rankingScreens.IsAvailable
+                && (isInviting || Ranking.Profile.HasJoined));
+            root.Q("victory-daily").EnableInClassList("main", !isInviting);
+            SetVisible("daily-ranking", rankingScreens.IsAvailable);
             foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
                 root.Q(GetSoundButton(mode)).EnableInClassList(CurrentClass, mode == Settings.soundMode);
 

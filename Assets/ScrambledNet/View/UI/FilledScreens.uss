@@ -101,6 +101,7 @@
 }
 
 .filled #history-table,
+.filled #ranking-table,
 .filled #records-table {
     flex-grow: 1;
 }
@@ -143,6 +144,7 @@
     width: 48.8%;
 }
 
+.filled #countries-list .unity-scroll-view__content-container,
 .filled #languages-list .unity-scroll-view__content-container {
     padding-right: 32px;
 }
@@ -447,4 +449,59 @@
 
 .filled-wide #daily .record-header {
     padding: 4px 8px;
+}
+
+.filled .join-info {
+    font-size: 25px;
+}
+
+.filled .join-label,
+.filled .ranking-name {
+    font-size: 27px;
+}
+
+.filled .ranking-country {
+    font-size: 20px;
+}
+
+.filled .join-input {
+    min-height: 72px;
+    font-size: 27px;
+}
+
+.filled #ranking-list .record-row {
+    padding: 8px;
+}
+
+.filled .ranking-choices > .choice {
+    min-width: 0;
+    font-size: 21px;
+}
+
+.filled-wide .ranking-choices > .choice,
+.filled-wide .record-header > .ranking-order {
+    min-height: 52px;
+}
+
+.filled-wide #ranking-table .record-header {
+    padding: 2px 8px;
+}
+
+.filled-wide #ranking-list .record-row {
+    padding: 3px 8px;
+}
+
+/* Upright, the longest words need more than their share. */
+.filled .ranking-person {
+    flex-grow: 1.8;
+}
+
+.filled .record-header > .ranking-order {
+    margin: 0 2px;
+    padding: 0 2px;
+    font-size: 22px;
+}
+
+.filled-wide .ranking-person {
+    flex-grow: 2.4;
 }

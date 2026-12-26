@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814682
   - rid: 7277200758906814683
   - rid: 7277200758906814684
+  - rid: 7277200758906815089
+  - rid: 7277200758906815090
+  - rid: 7277200758906815091
+  - rid: 7277200758906815092
+  - rid: 7277200758906815093
+  - rid: 7277200758906815094
+  - rid: 7277200758906815095
+  - rid: 7277200758906815096
+  - rid: 7277200758906815097
+  - rid: 7277200758906815098
+  - rid: 7277200758906815099
+  - rid: 7277200758906815100
+  - rid: 7277200758906815101
+  - rid: 7277200758906815102
+  - rid: 7277200758906815103
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Ziua
+    - rid: 7277200758906815089
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Clasament
+    - rid: 7277200758906815090
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vrei s\u0103 apari \xEEn clasamentul provoc\u0103rii zilei?"
+    - rid: 7277200758906815091
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rezultatele tale ajung \xEEntr-un clasament public, cu porecla \u0219i \u021Bara pe care le alegi. Nu cerem e-mail sau parol\u0103."
+    - rid: 7277200758906815092
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: "Porecl\u0103"
+    - rid: 7277200758906815093
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u021Aar\u0103"
+    - rid: 7277200758906815094
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nu ar\u0103ta"
+    - rid: 7277200758906815095
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: "Particip\u0103"
+    - rid: 7277200758906815096
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Nu participa
+    - rid: 7277200758906815097
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Salveaz\u0103"
+    - rid: 7277200758906815098
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Juc\u0103tor"
+    - rid: 7277200758906815099
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Locul t\u0103u: {place} / {total}"
+    - rid: 7277200758906815100
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Verific\u0103m rezultatul t\u0103u..."
+    - rid: 7277200758906815101
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "F\u0103r\u0103 conexiune la clasament"
+    - rid: 7277200758906815102
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xCEnc\u0103 nimeni. Fii primul!"
+    - rid: 7277200758906815103
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Acest rezultat nu a intrat \xEEn clasament"

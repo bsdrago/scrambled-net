@@ -51,6 +51,12 @@ def read_characters(code):
     return {ord(c) for s in read_strings(yaml.safe_load(text)) for c in s if ord(c) > 0x17F}
 
 
+def read_countries(code):
+    lines = (ROOT / "View" / "Countries.txt").read_text(encoding="utf-8").split("\n")
+    line = next(line for line in lines if line.startswith(code + "\t"))
+    return {ord(c) for c in line if ord(c) > 0x17F}
+
+
 def make_font(source, code, characters):
     font = TTFont(source)
     limits = {axis.axisTag: 100 if axis.axisTag == "wdth" else 400 for axis in font["fvar"].axes}
@@ -77,4 +83,4 @@ def make_font(source, code, characters):
 
 folder = pathlib.Path(sys.argv[1])
 for language, (name, title) in LANGUAGES.items():
-    make_font(folder / f"{name}.ttf", language, read_characters(language) | {ord(c) for c in title})
+    make_font(folder / f"{name}.ttf", language, read_characters(language) | read_countries(language) | {ord(c) for c in title})

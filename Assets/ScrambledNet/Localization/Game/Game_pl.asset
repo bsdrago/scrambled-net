@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814658
   - rid: 7277200758906814659
   - rid: 7277200758906814660
+  - rid: 7277200758906814924
+  - rid: 7277200758906814925
+  - rid: 7277200758906814926
+  - rid: 7277200758906814927
+  - rid: 7277200758906814928
+  - rid: 7277200758906814929
+  - rid: 7277200758906814930
+  - rid: 7277200758906814931
+  - rid: 7277200758906814932
+  - rid: 7277200758906814933
+  - rid: 7277200758906814934
+  - rid: 7277200758906814935
+  - rid: 7277200758906814936
+  - rid: 7277200758906814937
+  - rid: 7277200758906814938
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Dzie\u0144"
+    - rid: 7277200758906814924
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Ranking
+    - rid: 7277200758906814925
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Chcesz pojawi\u0107 si\u0119 w rankingu wyzwania dnia?"
+    - rid: 7277200758906814926
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Twoje wyniki trafi\u0105 do publicznej tabeli z wybranym przez ciebie pseudonimem i krajem. Nie prosimy o e-mail ani has\u0142o."
+    - rid: 7277200758906814927
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Pseudonim
+    - rid: 7277200758906814928
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Kraj
+    - rid: 7277200758906814929
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Nie pokazuj
+    - rid: 7277200758906814930
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: "Do\u0142\u0105cz"
+    - rid: 7277200758906814931
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nie do\u0142\u0105czaj"
+    - rid: 7277200758906814932
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Zapisz
+    - rid: 7277200758906814933
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Gracz
+    - rid: 7277200758906814934
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Twoje miejsce: {place} / {total}'
+    - rid: 7277200758906814935
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Sprawdzanie wyniku...
+    - rid: 7277200758906814936
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Brak po\u0142\u0105czenia z rankingiem"
+    - rid: 7277200758906814937
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jeszcze nikogo. B\u0105d\u017A pierwszy!"
+    - rid: 7277200758906814938
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ten wynik nie wszed\u0142 do rankingu"

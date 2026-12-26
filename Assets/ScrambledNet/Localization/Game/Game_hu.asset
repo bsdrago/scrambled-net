@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814726
   - rid: 7277200758906814727
   - rid: 7277200758906814728
+  - rid: 7277200758906814849
+  - rid: 7277200758906814850
+  - rid: 7277200758906814851
+  - rid: 7277200758906814852
+  - rid: 7277200758906814853
+  - rid: 7277200758906814854
+  - rid: 7277200758906814855
+  - rid: 7277200758906814856
+  - rid: 7277200758906814857
+  - rid: 7277200758906814858
+  - rid: 7277200758906814859
+  - rid: 7277200758906814860
+  - rid: 7277200758906814861
+  - rid: 7277200758906814862
+  - rid: 7277200758906814863
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Nap
+    - rid: 7277200758906814849
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Ranglista
+    - rid: 7277200758906814850
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Szeretn\xE9l megjelenni a napi kih\xEDv\xE1s ranglist\xE1j\xE1n?"
+    - rid: 7277200758906814851
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Az eredm\xE9nyeid egy nyilv\xE1nos ranglist\xE1ra ker\xFClnek a v\xE1lasztott becen\xE9vvel \xE9s orsz\xE1ggal. Nem k\xE9r\xFCnk e-mailt \xE9s jelsz\xF3t."
+    - rid: 7277200758906814852
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: "Becen\xE9v"
+    - rid: 7277200758906814853
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "Orsz\xE1g"
+    - rid: 7277200758906814854
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ne l\xE1tsszon"
+    - rid: 7277200758906814855
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: "R\xE9szt veszek"
+    - rid: 7277200758906814856
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nem veszek r\xE9szt"
+    - rid: 7277200758906814857
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ment\xE9s"
+    - rid: 7277200758906814858
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\xE1t\xE9kos"
+    - rid: 7277200758906814859
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Helyez\xE9sed: {place} / {total}"
+    - rid: 7277200758906814860
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Az eredm\xE9nyed ellen\u0151rz\xE9se..."
+    - rid: 7277200758906814861
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nincs kapcsolat a ranglist\xE1val"
+    - rid: 7277200758906814862
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "M\xE9g senki. L\xE9gy te az els\u0151!"
+    - rid: 7277200758906814863
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ez az eredm\xE9ny nincs a ranglist\xE1n"

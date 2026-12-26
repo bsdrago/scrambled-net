@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814802
   - rid: 7277200758906814803
   - rid: 7277200758906814804
+  - rid: 7277200758906815344
+  - rid: 7277200758906815345
+  - rid: 7277200758906815346
+  - rid: 7277200758906815347
+  - rid: 7277200758906815348
+  - rid: 7277200758906815349
+  - rid: 7277200758906815350
+  - rid: 7277200758906815351
+  - rid: 7277200758906815352
+  - rid: 7277200758906815353
+  - rid: 7277200758906815354
+  - rid: 7277200758906815355
+  - rid: 7277200758906815356
+  - rid: 7277200758906815357
+  - rid: 7277200758906815358
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dag
+    - rid: 7277200758906815344
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Topplista
+    - rid: 7277200758906815345
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vill du synas p\xE5 topplistan f\xF6r dagens utmaning?"
+    - rid: 7277200758906815346
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dina resultat hamnar p\xE5 en offentlig topplista, med smeknamnet och landet du v\xE4ljer. Vi ber inte om e-post eller l\xF6senord."
+    - rid: 7277200758906815347
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Smeknamn
+    - rid: 7277200758906815348
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Land
+    - rid: 7277200758906815349
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Visa inte
+    - rid: 7277200758906815350
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xE5 med"
+    - rid: 7277200758906815351
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xE5 inte med"
+    - rid: 7277200758906815352
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Spara
+    - rid: 7277200758906815353
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Spelare
+    - rid: 7277200758906815354
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Din placering: {place} / {total}'
+    - rid: 7277200758906815355
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Kontrollerar ditt resultat...
+    - rid: 7277200758906815356
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Ingen anslutning till topplistan
+    - rid: 7277200758906815357
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ingen \xE4n. Bli f\xF6rst!"
+    - rid: 7277200758906815358
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Resultatet kom inte med p\xE5 topplistan"

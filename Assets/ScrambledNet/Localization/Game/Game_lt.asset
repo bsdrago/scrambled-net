@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814770
   - rid: 7277200758906814771
   - rid: 7277200758906814772
+  - rid: 7277200758906815194
+  - rid: 7277200758906815195
+  - rid: 7277200758906815196
+  - rid: 7277200758906815197
+  - rid: 7277200758906815198
+  - rid: 7277200758906815199
+  - rid: 7277200758906815200
+  - rid: 7277200758906815201
+  - rid: 7277200758906815202
+  - rid: 7277200758906815203
+  - rid: 7277200758906815204
+  - rid: 7277200758906815205
+  - rid: 7277200758906815206
+  - rid: 7277200758906815207
+  - rid: 7277200758906815208
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Diena
+    - rid: 7277200758906815194
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Reitingas
+    - rid: 7277200758906815195
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ar norite b\u016Bti dienos i\u0161\u0161\u016Bkio reitinge?"
+    - rid: 7277200758906815196
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\u016Bs\u0173 rezultatai pateks \u012F vie\u0161\u0105 reiting\u0105 su j\u016Bs\u0173 pasirinktu slapyvard\u017Eiu ir \u0161alimi. Nepra\u0161ome nei el. pa\u0161to, nei slapta\u017Eod\u017Eio."
+    - rid: 7277200758906815197
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Slapyvardis
+    - rid: 7277200758906815198
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0160alis"
+    - rid: 7277200758906815199
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Nerodyti
+    - rid: 7277200758906815200
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Dalyvauti
+    - rid: 7277200758906815201
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Nedalyvauti
+    - rid: 7277200758906815202
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161saugoti"
+    - rid: 7277200758906815203
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Daid\u0117jas"
+    - rid: 7277200758906815204
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\u016Bs\u0173 vieta: {place} / {total}"
+    - rid: 7277200758906815205
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tikrinamas j\u016Bs\u0173 rezultatas..."
+    - rid: 7277200758906815206
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\u0117ra ry\u0161io su reitingu"
+    - rid: 7277200758906815207
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dar nieko n\u0117ra. B\u016Bkite pirmas!"
+    - rid: 7277200758906815208
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0160is rezultatas nepateko \u012F reiting\u0105"

@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814782
   - rid: 7277200758906814783
   - rid: 7277200758906814784
+  - rid: 7277200758906815239
+  - rid: 7277200758906815240
+  - rid: 7277200758906815241
+  - rid: 7277200758906815242
+  - rid: 7277200758906815243
+  - rid: 7277200758906815244
+  - rid: 7277200758906815245
+  - rid: 7277200758906815246
+  - rid: 7277200758906815247
+  - rid: 7277200758906815248
+  - rid: 7277200758906815249
+  - rid: 7277200758906815250
+  - rid: 7277200758906815251
+  - rid: 7277200758906815252
+  - rid: 7277200758906815253
   references:
     version: 2
     RefIds:
@@ -1118,3 +1133,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dan
+    - rid: 7277200758906815239
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Lestvica
+    - rid: 7277200758906815240
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Se \u017Eelite pojaviti na lestvici dnevnega izziva?"
+    - rid: 7277200758906815241
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Va\u0161i rezultati gredo na javno lestvico z vzdevkom in dr\u017Eavo, ki ju izberete. Ne zahtevamo e-po\u0161te ali gesla."
+    - rid: 7277200758906815242
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Vzdevek
+    - rid: 7277200758906815243
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dr\u017Eava"
+    - rid: 7277200758906815244
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ne poka\u017Ei"
+    - rid: 7277200758906815245
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Sodeluj
+    - rid: 7277200758906815246
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Ne sodeluj
+    - rid: 7277200758906815247
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Shrani
+    - rid: 7277200758906815248
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Igralec
+    - rid: 7277200758906815249
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Va\u0161e mesto: {place} / {total}"
+    - rid: 7277200758906815250
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Preverjamo va\u0161 rezultat..."
+    - rid: 7277200758906815251
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Ni povezave z lestvico
+    - rid: 7277200758906815252
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0160e nih\u010De. Bodite prvi!"
+    - rid: 7277200758906815253
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: Ta rezultat ni na lestvici

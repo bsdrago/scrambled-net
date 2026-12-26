@@ -702,6 +702,81 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924487956656717824
+    m_Key: ranking.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717825
+    m_Key: ranking.ask
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717826
+    m_Key: ranking.info
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717827
+    m_Key: ranking.nickname
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717828
+    m_Key: ranking.country
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717829
+    m_Key: ranking.hidden
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717830
+    m_Key: ranking.join
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717831
+    m_Key: ranking.leave
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717832
+    m_Key: ranking.save
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717833
+    m_Key: ranking.player
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717834
+    m_Key: ranking.place
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717835
+    m_Key: ranking.checking
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717836
+    m_Key: ranking.offline
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717837
+    m_Key: ranking.empty
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924487956656717838
+    m_Key: ranking.out
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

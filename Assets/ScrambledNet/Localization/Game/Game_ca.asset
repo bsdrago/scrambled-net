@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814778
   - rid: 7277200758906814779
   - rid: 7277200758906814780
+  - rid: 7277200758906815224
+  - rid: 7277200758906815225
+  - rid: 7277200758906815226
+  - rid: 7277200758906815227
+  - rid: 7277200758906815228
+  - rid: 7277200758906815229
+  - rid: 7277200758906815230
+  - rid: 7277200758906815231
+  - rid: 7277200758906815232
+  - rid: 7277200758906815233
+  - rid: 7277200758906815234
+  - rid: 7277200758906815235
+  - rid: 7277200758906815236
+  - rid: 7277200758906815237
+  - rid: 7277200758906815238
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dia
+    - rid: 7277200758906815224
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: "Classificaci\xF3"
+    - rid: 7277200758906815225
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vols apar\xE8ixer a la classificaci\xF3 del repte del dia?"
+    - rid: 7277200758906815226
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Els teus resultats van a una classificaci\xF3 p\xFAblica, amb el sobrenom i el pa\xEDs que tri\xEFs. No demanem correu ni contrasenya."
+    - rid: 7277200758906815227
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Sobrenom
+    - rid: 7277200758906815228
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pa\xEDs"
+    - rid: 7277200758906815229
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: No mostrar
+    - rid: 7277200758906815230
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Participa
+    - rid: 7277200758906815231
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: No participis
+    - rid: 7277200758906815232
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Desa
+    - rid: 7277200758906815233
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Jugador
+    - rid: 7277200758906815234
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "La teva posici\xF3: {place} / {total}"
+    - rid: 7277200758906815235
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Comprovant el teu resultat...
+    - rid: 7277200758906815236
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sense connexi\xF3 amb la classificaci\xF3"
+    - rid: 7277200758906815237
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Encara ning\xFA. Sigues el primer!"
+    - rid: 7277200758906815238
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Aquest resultat no ha entrat a la classificaci\xF3"

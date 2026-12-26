@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814718
   - rid: 7277200758906814719
   - rid: 7277200758906814720
+  - rid: 7277200758906814819
+  - rid: 7277200758906814820
+  - rid: 7277200758906814821
+  - rid: 7277200758906814822
+  - rid: 7277200758906814823
+  - rid: 7277200758906814824
+  - rid: 7277200758906814825
+  - rid: 7277200758906814826
+  - rid: 7277200758906814827
+  - rid: 7277200758906814828
+  - rid: 7277200758906814829
+  - rid: 7277200758906814830
+  - rid: 7277200758906814831
+  - rid: 7277200758906814832
+  - rid: 7277200758906814833
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Diena
+    - rid: 7277200758906814819
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Rangs
+    - rid: 7277200758906814820
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vai v\u0113laties par\u0101d\u012Bties dienas izaicin\u0101juma rang\u0101?"
+    - rid: 7277200758906814821
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\u016Bsu rezult\u0101ti non\u0101ks publisk\u0101 rang\u0101 ar j\u016Bsu izv\u0113l\u0113to segv\u0101rdu un valsti. M\u0113s nepras\u0101m ne e-pastu, ne paroli."
+    - rid: 7277200758906814822
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: "Segv\u0101rds"
+    - rid: 7277200758906814823
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Valsts
+    - rid: 7277200758906814824
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ner\u0101d\u012Bt"
+    - rid: 7277200758906814825
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: "Piedal\u012Bties"
+    - rid: 7277200758906814826
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nepiedal\u012Bties"
+    - rid: 7277200758906814827
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Saglab\u0101t"
+    - rid: 7277200758906814828
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sp\u0113l\u0113t\u0101js"
+    - rid: 7277200758906814829
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "J\u016Bsu vieta: {place} / {total}"
+    - rid: 7277200758906814830
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\u0101rbaud\u0101m j\u016Bsu rezult\u0101tu..."
+    - rid: 7277200758906814831
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Nav savienojuma ar rangu
+    - rid: 7277200758906814832
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\u0113l neviena. Esiet pirmais!"
+    - rid: 7277200758906814833
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0160is rezult\u0101ts nav iek\u013Cauts rang\u0101"

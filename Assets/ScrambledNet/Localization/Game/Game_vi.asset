@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814746
   - rid: 7277200758906814747
   - rid: 7277200758906814748
+  - rid: 7277200758906814984
+  - rid: 7277200758906814985
+  - rid: 7277200758906814986
+  - rid: 7277200758906814987
+  - rid: 7277200758906814988
+  - rid: 7277200758906814989
+  - rid: 7277200758906814990
+  - rid: 7277200758906814991
+  - rid: 7277200758906814992
+  - rid: 7277200758906814993
+  - rid: 7277200758906814994
+  - rid: 7277200758906814995
+  - rid: 7277200758906814996
+  - rid: 7277200758906814997
+  - rid: 7277200758906814998
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ng\xE0y"
+    - rid: 7277200758906814984
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: "X\u1EBFp h\u1EA1ng"
+    - rid: 7277200758906814985
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "B\u1EA1n c\xF3 mu\u1ED1n xu\u1EA5t hi\u1EC7n tr\xEAn b\u1EA3ng x\u1EBFp h\u1EA1ng th\u1EED th\xE1ch h\u1EB1ng ng\xE0y kh\xF4ng?"
+    - rid: 7277200758906814986
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u1EBFt qu\u1EA3 c\u1EE7a b\u1EA1n s\u1EBD hi\u1EC7n tr\xEAn b\u1EA3ng x\u1EBFp h\u1EA1ng c\xF4ng khai, k\xE8m bi\u1EC7t danh v\xE0 qu\u1ED1c gia b\u1EA1n ch\u1ECDn. Ch\xFAng t\xF4i kh\xF4ng h\u1ECFi email hay m\u1EADt kh\u1EA9u."
+    - rid: 7277200758906814987
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bi\u1EC7t danh"
+    - rid: 7277200758906814988
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "Qu\u1ED1c gia"
+    - rid: 7277200758906814989
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kh\xF4ng hi\u1EC7n"
+    - rid: 7277200758906814990
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Tham gia
+    - rid: 7277200758906814991
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kh\xF4ng tham gia"
+    - rid: 7277200758906814992
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\u01B0u"
+    - rid: 7277200758906814993
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ng\u01B0\u1EDDi ch\u01A1i"
+    - rid: 7277200758906814994
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "H\u1EA1ng c\u1EE7a b\u1EA1n: {place} / {total}"
+    - rid: 7277200758906814995
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0110ang ki\u1EC3m tra k\u1EBFt qu\u1EA3 c\u1EE7a b\u1EA1n..."
+    - rid: 7277200758906814996
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kh\xF4ng k\u1EBFt n\u1ED1i \u0111\u01B0\u1EE3c v\u1EDBi b\u1EA3ng x\u1EBFp h\u1EA1ng"
+    - rid: 7277200758906814997
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ch\u01B0a c\xF3 ai. H\xE3y l\xE0 ng\u01B0\u1EDDi \u0111\u1EA7u ti\xEAn!"
+    - rid: 7277200758906814998
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u1EBFt qu\u1EA3 n\xE0y kh\xF4ng v\xE0o b\u1EA3ng x\u1EBFp h\u1EA1ng"

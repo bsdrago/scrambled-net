@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814806
   - rid: 7277200758906814807
   - rid: 7277200758906814808
+  - rid: 7277200758906815389
+  - rid: 7277200758906815390
+  - rid: 7277200758906815391
+  - rid: 7277200758906815392
+  - rid: 7277200758906815393
+  - rid: 7277200758906815394
+  - rid: 7277200758906815395
+  - rid: 7277200758906815396
+  - rid: 7277200758906815397
+  - rid: 7277200758906815398
+  - rid: 7277200758906815399
+  - rid: 7277200758906815400
+  - rid: 7277200758906815401
+  - rid: 7277200758906815402
+  - rid: 7277200758906815403
   references:
     version: 2
     RefIds:
@@ -1127,3 +1142,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Hari
+    - rid: 7277200758906815389
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Kedudukan
+    - rid: 7277200758906815390
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: Mahu muncul dalam kedudukan cabaran harian?
+    - rid: 7277200758906815391
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: Keputusan anda masuk ke papan kedudukan awam, dengan nama samaran dan negara pilihan anda. Kami tidak meminta e-mel atau kata laluan.
+    - rid: 7277200758906815392
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Nama samaran
+    - rid: 7277200758906815393
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Negara
+    - rid: 7277200758906815394
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Jangan tunjuk
+    - rid: 7277200758906815395
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Sertai
+    - rid: 7277200758906815396
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Jangan sertai
+    - rid: 7277200758906815397
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Simpan
+    - rid: 7277200758906815398
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Pemain
+    - rid: 7277200758906815399
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Tempat anda: {place} / {total}'
+    - rid: 7277200758906815400
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Menyemak keputusan anda...
+    - rid: 7277200758906815401
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Tiada sambungan ke kedudukan
+    - rid: 7277200758906815402
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: Belum ada sesiapa. Jadilah yang pertama!
+    - rid: 7277200758906815403
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: Keputusan ini tidak masuk kedudukan

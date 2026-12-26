@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814730
   - rid: 7277200758906814731
   - rid: 7277200758906814732
+  - rid: 7277200758906814879
+  - rid: 7277200758906814880
+  - rid: 7277200758906814881
+  - rid: 7277200758906814882
+  - rid: 7277200758906814883
+  - rid: 7277200758906814884
+  - rid: 7277200758906814885
+  - rid: 7277200758906814886
+  - rid: 7277200758906814887
+  - rid: 7277200758906814888
+  - rid: 7277200758906814889
+  - rid: 7277200758906814890
+  - rid: 7277200758906814891
+  - rid: 7277200758906814892
+  - rid: 7277200758906814893
   references:
     version: 2
     RefIds:
@@ -1116,3 +1131,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Den
+    - rid: 7277200758906814879
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Deb\u0159\xED\u010Dek"
+    - rid: 7277200758906814880
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: "Chcete se objevit v \u017Eeb\u0159\xED\u010Dku denn\xED v\xFDzvy?"
+    - rid: 7277200758906814881
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: "Va\u0161e v\xFDsledky se zobraz\xED ve ve\u0159ejn\xE9m \u017Eeb\u0159\xED\u010Dku s p\u0159ezd\xEDvkou a zem\xED, kter\xE9 si zvol\xEDte. Nechceme e-mail ani heslo."
+    - rid: 7277200758906814882
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\u0159ezd\xEDvka"
+    - rid: 7277200758906814883
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zem\u011B"
+    - rid: 7277200758906814884
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Nezobrazovat
+    - rid: 7277200758906814885
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Zapojit se
+    - rid: 7277200758906814886
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Nezapojit se
+    - rid: 7277200758906814887
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ulo\u017Eit"
+    - rid: 7277200758906814888
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hr\xE1\u010D"
+    - rid: 7277200758906814889
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: "Va\u0161e m\xEDsto: {place} / {total}"
+    - rid: 7277200758906814890
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kontrolujeme v\xE1\u0161 v\xFDsledek..."
+    - rid: 7277200758906814891
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Deb\u0159\xED\u010Dek nen\xED dostupn\xFD"
+    - rid: 7277200758906814892
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zat\xEDm nikdo. Bu\u010Fte prvn\xED!"
+    - rid: 7277200758906814893
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tento v\xFDsledek nen\xED v \u017Eeb\u0159\xED\u010Dku"

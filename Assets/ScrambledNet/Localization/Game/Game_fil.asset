@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814758
   - rid: 7277200758906814759
   - rid: 7277200758906814760
+  - rid: 7277200758906815059
+  - rid: 7277200758906815060
+  - rid: 7277200758906815061
+  - rid: 7277200758906815062
+  - rid: 7277200758906815063
+  - rid: 7277200758906815064
+  - rid: 7277200758906815065
+  - rid: 7277200758906815066
+  - rid: 7277200758906815067
+  - rid: 7277200758906815068
+  - rid: 7277200758906815069
+  - rid: 7277200758906815070
+  - rid: 7277200758906815071
+  - rid: 7277200758906815072
+  - rid: 7277200758906815073
   references:
     version: 2
     RefIds:
@@ -1127,3 +1142,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Araw
+    - rid: 7277200758906815059
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Ranking
+    - rid: 7277200758906815060
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: Gusto mo bang lumabas sa ranking ng hamon ng araw?
+    - rid: 7277200758906815061
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: Pupunta ang mga resulta mo sa pampublikong ranking, kasama ang palayaw at bansang pipiliin mo. Hindi kami humihingi ng email o password.
+    - rid: 7277200758906815062
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Palayaw
+    - rid: 7277200758906815063
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Bansa
+    - rid: 7277200758906815064
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Huwag ipakita
+    - rid: 7277200758906815065
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Sumali
+    - rid: 7277200758906815066
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Huwag sumali
+    - rid: 7277200758906815067
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: I-save
+    - rid: 7277200758906815068
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Manlalaro
+    - rid: 7277200758906815069
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Puwesto mo: {place} / {total}'
+    - rid: 7277200758906815070
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Sinusuri ang resulta mo...
+    - rid: 7277200758906815071
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Walang koneksiyon sa ranking
+    - rid: 7277200758906815072
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: Wala pa. Ikaw ang mauna!
+    - rid: 7277200758906815073
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: Hindi napasama sa ranking ang resultang ito

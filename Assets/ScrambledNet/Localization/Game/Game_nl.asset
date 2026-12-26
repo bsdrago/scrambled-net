@@ -154,6 +154,21 @@ MonoBehaviour:
   - rid: 7277200758906814690
   - rid: 7277200758906814691
   - rid: 7277200758906814692
+  - rid: 7277200758906815119
+  - rid: 7277200758906815120
+  - rid: 7277200758906815121
+  - rid: 7277200758906815122
+  - rid: 7277200758906815123
+  - rid: 7277200758906815124
+  - rid: 7277200758906815125
+  - rid: 7277200758906815126
+  - rid: 7277200758906815127
+  - rid: 7277200758906815128
+  - rid: 7277200758906815129
+  - rid: 7277200758906815130
+  - rid: 7277200758906815131
+  - rid: 7277200758906815132
+  - rid: 7277200758906815133
   references:
     version: 2
     RefIds:
@@ -1127,3 +1142,108 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dag
+    - rid: 7277200758906815119
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717824
+        m_Metadata:
+          m_Items: []
+        m_Value: Ranglijst
+    - rid: 7277200758906815120
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717825
+        m_Metadata:
+          m_Items: []
+        m_Value: Wil je in de ranglijst van de dagelijkse uitdaging staan?
+    - rid: 7277200758906815121
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717826
+        m_Metadata:
+          m_Items: []
+        m_Value: Je resultaten komen in een openbare ranglijst, met de bijnaam en het land die je kiest. We vragen geen e-mail of wachtwoord.
+    - rid: 7277200758906815122
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717827
+        m_Metadata:
+          m_Items: []
+        m_Value: Bijnaam
+    - rid: 7277200758906815123
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717828
+        m_Metadata:
+          m_Items: []
+        m_Value: Land
+    - rid: 7277200758906815124
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717829
+        m_Metadata:
+          m_Items: []
+        m_Value: Niet tonen
+    - rid: 7277200758906815125
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717830
+        m_Metadata:
+          m_Items: []
+        m_Value: Meedoen
+    - rid: 7277200758906815126
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717831
+        m_Metadata:
+          m_Items: []
+        m_Value: Niet meedoen
+    - rid: 7277200758906815127
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717832
+        m_Metadata:
+          m_Items: []
+        m_Value: Opslaan
+    - rid: 7277200758906815128
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717833
+        m_Metadata:
+          m_Items: []
+        m_Value: Speler
+    - rid: 7277200758906815129
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717834
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Jouw plaats: {place} / {total}'
+    - rid: 7277200758906815130
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717835
+        m_Metadata:
+          m_Items: []
+        m_Value: Je resultaat wordt gecontroleerd...
+    - rid: 7277200758906815131
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717836
+        m_Metadata:
+          m_Items: []
+        m_Value: Geen verbinding met de ranglijst
+    - rid: 7277200758906815132
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717837
+        m_Metadata:
+          m_Items: []
+        m_Value: Nog niemand. Wees de eerste!
+    - rid: 7277200758906815133
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924487956656717838
+        m_Metadata:
+          m_Items: []
+        m_Value: Dit resultaat staat niet in de ranglijst
