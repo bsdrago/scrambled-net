@@ -22,7 +22,7 @@ namespace ScrambledNet.Tests
         static GameSession Start(int day, SkillLevel level = SkillLevel.Normal)
         {
             var session = new GameSession();
-            session.StartDaily(day, level);
+            session.StartDaily(day, level, DailyChallenge.GetOfflineSeed(day));
             return session;
         }
 
@@ -95,17 +95,18 @@ namespace ScrambledNet.Tests
         public void OnlyTheRealBoard_IsAccepted()
         {
             SavedGame saved = Start(Day).Save();
-            Assert.IsTrue(DailyChallenge.HasTrueBoard(saved));
+            Assert.IsTrue(DailyChallenge.HasTrueBoard(saved, Day));
 
-            saved.day = Day - 1;
-            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved));
+            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved, Day + 1));
+            saved.day = 20261301;
+            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved, Day));
             saved.day = 0;
-            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved));
+            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved, Day));
 
             saved = Start(Day).Save();
             int first = Array.FindIndex(saved.startCells, cell => (cell & 15) != 0);
             saved.startCells[first] ^= 1 << 10;
-            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved));
+            Assert.IsFalse(DailyChallenge.HasTrueBoard(saved, Day));
         }
     }
 }

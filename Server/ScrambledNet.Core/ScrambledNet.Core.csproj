@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <!-- The same rules as the game, from the same files. -->
+  <ItemGroup>
+    <Compile Include="../../Assets/ScrambledNet/Core/*.cs" />
+  </ItemGroup>
+
+</Project>

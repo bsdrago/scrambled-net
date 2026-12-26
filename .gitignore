@@ -156,3 +156,9 @@ crashlytics-build.properties
 
 # Videos (local documentation)
 /Videos/
+
+# The ranking server is not made by Unity.
+!/Server/**/*.csproj
+/Server/**/bin/
+/Server/**/obj/
+/Server/data/

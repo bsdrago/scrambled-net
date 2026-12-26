@@ -43,6 +43,15 @@ The license does not cover the Unity engine, its packages or the Unity template 
 
 Unity `7000.0.0b2`, with the Android, Linux and Web modules to build for those platforms (menu *Scrambled Net > Build*).
 
+### Ranking server
+
+`Server` holds a small .NET 10 program for the ranking of the daily challenge, which is not online yet. It plays each game again with the same rules as the app (the files in `Assets/ScrambledNet/Core`), refuses the ones that are not possible, and writes the leaderboards. For now it works only with a folder:
+
+```
+dotnet test Server/ScrambledNet.Server.Tests
+dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
+```
+
 ## Português
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows, Linux e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
@@ -83,3 +92,12 @@ A licença não cobre o motor Unity, seus pacotes nem os arquivos do template da
 ### Como abrir
 
 Unity `7000.0.0b2`, com os módulos Android, Linux e Web para gerar essas versões (menu *Scrambled Net > Build*).
+
+### Servidor do ranking
+
+`Server` tem um pequeno programa em .NET 10 para o ranking do desafio do dia, que ainda não está no ar. Ele joga cada partida de novo com as mesmas regras do aplicativo (os arquivos de `Assets/ScrambledNet/Core`), recusa as que não são possíveis e escreve os placares. Por enquanto, trabalha só com uma pasta:
+
+```
+dotnet test Server/ScrambledNet.Server.Tests
+dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
+```

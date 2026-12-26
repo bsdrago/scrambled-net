@@ -335,7 +335,7 @@ namespace ScrambledNet.View
             if (ContinueGame(SaveStore.ReadDaily(Today, newLevel)))
                 return;
 
-            session.StartDaily(Today, newLevel);
+            session.StartDaily(Today, newLevel, DailyChallenge.GetOfflineSeed(Today));
             ShowGame(false);
             isStartPending = true;
             if (newLevel > screens.Settings.level && newLevel >= SkillLevel.Master)

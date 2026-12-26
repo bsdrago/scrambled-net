@@ -29,22 +29,29 @@ namespace ScrambledNet.Core
                 && dayOfMonth >= 1 && dayOfMonth <= DateTime.DaysInMonth(year, month);
         }
 
-        // Each level has its own board every day.
-        public static Random CreateRandom(int day, SkillLevel level)
+        // For playing without the ranking. Its seed comes from another place, because anyone
+        // could find this one, and practice, before the day begins.
+        public static long GetOfflineSeed(int day)
         {
             if (!IsDay(day))
                 throw new ArgumentOutOfRangeException(nameof(day));
-            return new DailyRandom((ulong)day * 10 + (ulong)level);
+            return day;
         }
 
-        // True if this game began with the real board of its day.
-        public static bool HasTrueBoard(SavedGame saved)
+        // Each level has its own board every day.
+        public static Random CreateRandom(long seed, SkillLevel level)
+        {
+            return new DailyRandom(unchecked((ulong)seed * 10 + (ulong)level));
+        }
+
+        // True if this game began with the real board of its day, made from this seed.
+        public static bool HasTrueBoard(SavedGame saved, long seed)
         {
             if (saved == null || !saved.IsValid || !saved.HasMoves || !IsDay(saved.day))
                 return false;
 
             var session = new GameSession();
-            session.StartDaily(saved.day, (SkillLevel)saved.level);
+            session.StartDaily(saved.day, (SkillLevel)saved.level, seed);
             SavedGame real = session.Save();
             return saved.width == real.width && saved.height == real.height
                 && saved.server == real.server && saved.startCells.AsSpan().SequenceEqual(real.startCells);

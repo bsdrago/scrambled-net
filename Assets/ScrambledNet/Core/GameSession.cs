@@ -60,9 +60,9 @@ namespace ScrambledNet.Core
         public bool IsDaily => Day != 0;
 
         // The board is upright for everyone. The view turns it when the window is wide.
-        public void StartDaily(int day, SkillLevel level)
+        public void StartDaily(int day, SkillLevel level, long seed)
         {
-            StartGame(level, true, DailyChallenge.CreateRandom(day, level));
+            StartGame(level, true, DailyChallenge.CreateRandom(seed, level));
             Day = day;
         }
 
