@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380108
   - rid: 7277200757699380170
   - rid: 7277200757699380171
+  - rid: 7277200758906814525
+  - rid: 7277200758906814526
+  - rid: 7277200758906814528
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\u0938\u092D\u0940 \u092E\u093F\u091F\u093E\u090F\u0901? \u092B\u093F\u0930 \u0938\u0947 \u0926\u092C\u093E\u090F\u0901"
+    - rid: 7277200758906814525
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0906\u091C \u0915\u0940 \u091A\u0941\u0928\u094C\u0924\u0940"
+    - rid: 7277200758906814526
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0939\u0930 \u0926\u093F\u0928, \u0939\u0930 \u0938\u094D\u0924\u0930 \u0915\u0947 \u0932\u093F\u090F \u090F\u0915 \u0928\u092F\u093E \u092C\u094B\u0930\u094D\u0921, \u0938\u092C\u0915\u0947 \u0932\u093F\u090F \u090F\u0915 \u091C\u0948\u0938\u093E\u0964 \u0939\u0930 \u092C\u094B\u0930\u094D\u0921 \u092A\u0930 \u0915\u0947\u0935\u0932 \u0906\u092A\u0915\u093E \u092A\u0939\u0932\u093E \u092A\u0930\u093F\u0923\u093E\u092E \u0917\u093F\u0928\u093E \u091C\u093E\u0924\u093E \u0939\u0948\u0964"
+    - rid: 7277200758906814528
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u092E\u0947\u0930\u0947 \u0916\u0947\u0932 \u092A\u0930 \u0932\u094C\u091F\u0947\u0902"

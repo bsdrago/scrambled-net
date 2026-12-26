@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380114
   - rid: 7277200757699380206
   - rid: 7277200757699380207
+  - rid: 7277200758906814597
+  - rid: 7277200758906814598
+  - rid: 7277200758906814600
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Kas kustutada k\xF5ik? Vajuta uuesti"
+    - rid: 7277200758906814597
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4eva v\xE4ljakutse"
+    - rid: 7277200758906814598
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Iga p\xE4ev uus laud igal tasemel, k\xF5igile sama. Igal laual l\xE4heb arvesse ainult esimene tulemus."
+    - rid: 7277200758906814600
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tagasi minu m\xE4ngu juurde"

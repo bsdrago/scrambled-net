@@ -667,6 +667,21 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924464133303599104
+    m_Key: daily.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924464133303599105
+    m_Key: daily.info
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924464133303599107
+    m_Key: daily.mine
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

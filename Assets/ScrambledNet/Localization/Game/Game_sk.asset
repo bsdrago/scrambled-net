@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380132
   - rid: 7277200757699380174
   - rid: 7277200757699380175
+  - rid: 7277200758906814533
+  - rid: 7277200758906814534
+  - rid: 7277200758906814536
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Vymaza\u0165 v\u0161etko? Stla\u010Dte znova"
+    - rid: 7277200758906814533
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xFDzva d\u0148a"
+    - rid: 7277200758906814534
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ka\u017Ed\xFD de\u0148 nov\xE1 doska pre ka\u017Ed\xFA \xFArove\u0148, rovnak\xE1 pre v\u0161etk\xFDch. Na ka\u017Edej sa po\u010D\xEDta len prv\xFD v\xFDsledok."
+    - rid: 7277200758906814536
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sp\xE4\u0165 k mojej hre"

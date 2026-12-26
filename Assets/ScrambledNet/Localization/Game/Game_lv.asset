@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380064
   - rid: 7277200757699380178
   - rid: 7277200757699380179
+  - rid: 7277200758906814541
+  - rid: 7277200758906814542
+  - rid: 7277200758906814544
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Dz\u0113st visu? Nospied v\u0113lreiz"
+    - rid: 7277200758906814541
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dienas izaicin\u0101jums"
+    - rid: 7277200758906814542
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Katru dienu jauns laukums katram l\u012Bmenim, visiem vien\u0101ds. Katr\u0101 skait\u0101s tikai pirmais rezult\u0101ts."
+    - rid: 7277200758906814544
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atpaka\u013C uz manu sp\u0113li"

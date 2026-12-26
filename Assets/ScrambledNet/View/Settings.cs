@@ -25,6 +25,8 @@ namespace ScrambledNet.View
     [Serializable]
     public sealed class Settings
     {
+        public const int NoDaily = -1;
+
         public SkillLevel level = SkillLevel.Novice;
         public SoundMode soundMode = SoundMode.Full;
         public bool isAnimated = true;
@@ -34,6 +36,7 @@ namespace ScrambledNet.View
         public string keys = "";         // Only what the player changed.
         public bool isRotationLocked = true;
         public bool isSizeCustom;
+        public int openDaily = NoDaily;   // The level of the daily challenge that was open.
         public Vector2Int chosenSize;     // It may be larger than the limit of the window now.
 
         // The text may come from another version of the game, or be damaged.

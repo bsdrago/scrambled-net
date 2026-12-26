@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380110
   - rid: 7277200757699380202
   - rid: 7277200757699380203
+  - rid: 7277200758906814589
+  - rid: 7277200758906814590
+  - rid: 7277200758906814592
   references:
     version: 2
     RefIds:
@@ -1069,3 +1072,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Cancellare tutto? Premi di nuovo
+    - rid: 7277200758906814589
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Sfida del giorno
+    - rid: 7277200758906814590
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: Ogni giorno, un nuovo tabellone per ogni livello, uguale per tutti. Conta solo il tuo primo risultato in ognuno.
+    - rid: 7277200758906814592
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Torna alla mia partita

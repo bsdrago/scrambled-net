@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380072
   - rid: 7277200757699380184
   - rid: 7277200757699380185
+  - rid: 7277200758906814553
+  - rid: 7277200758906814554
+  - rid: 7277200758906814556
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Smazat v\u0161e? Stiskn\u011Bte znovu"
+    - rid: 7277200758906814553
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xFDzva dne"
+    - rid: 7277200758906814554
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ka\u017Ed\xFD den nov\xE1 deska pro ka\u017Edou \xFArove\u0148, stejn\xE1 pro v\u0161echny. Na ka\u017Ed\xE9 se po\u010D\xEDt\xE1 jen prvn\xED v\xFDsledek."
+    - rid: 7277200758906814556
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zp\u011Bt k m\xE9 h\u0159e"

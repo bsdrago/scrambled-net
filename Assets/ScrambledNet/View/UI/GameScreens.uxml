@@ -33,6 +33,16 @@
                             <loc:LocalizedString property="text" table="Game" entry="menu.new" />
                         </Bindings>
                     </ui:Button>
+                    <ui:Button name="menu-mine" class="button hidden">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="daily.mine" />
+                        </Bindings>
+                    </ui:Button>
+                    <ui:Button name="menu-daily" class="button">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="daily.title" />
+                        </Bindings>
+                    </ui:Button>
                     <ui:Button name="menu-solve" class="button">
                         <Bindings>
                             <loc:LocalizedString property="text" table="Game" entry="menu.solve" />
@@ -242,6 +252,16 @@
                         <loc:LocalizedString property="text" table="Game" entry="menu.new" />
                     </Bindings>
                 </ui:Button>
+                <ui:Button name="victory-daily" class="button main hidden">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="daily.title" />
+                    </Bindings>
+                </ui:Button>
+                <ui:Button name="victory-mine" class="button hidden">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="daily.mine" />
+                    </Bindings>
+                </ui:Button>
                 <ui:Button name="victory-continue" class="button">
                     <Bindings>
                         <loc:LocalizedString property="text" table="Game" entry="menu.continue" />
@@ -251,6 +271,53 @@
         </ui:VisualElement>
     </ui:VisualElement>
 
+    <ui:VisualElement name="daily" class="screen hidden">
+        <ui:VisualElement class="box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="daily.title" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="daily-day" class="text" />
+            <ui:Label class="text">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="daily.info" />
+                </Bindings>
+            </ui:Label>
+            <ui:VisualElement name="daily-table">
+                <ui:VisualElement class="record-row record-header">
+                    <ui:Label class="record-cell daily-level">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.level" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.size" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.clicks" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.time" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:ScrollView name="daily-list" horizontal-scroller-visibility="Hidden" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:Button name="daily-back" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
     <ui:VisualElement name="records" class="screen hidden">
         <ui:VisualElement class="box records-box">
             <ui:Label class="title">

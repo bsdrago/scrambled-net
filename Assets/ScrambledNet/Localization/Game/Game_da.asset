@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380094
   - rid: 7277200757699380196
   - rid: 7277200757699380197
+  - rid: 7277200758906814577
+  - rid: 7277200758906814578
+  - rid: 7277200758906814580
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Slet alle? Tryk igen
+    - rid: 7277200758906814577
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Dagens udfordring
+    - rid: 7277200758906814578
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hver dag et nyt br\xE6t for hvert niveau, ens for alle. Kun dit f\xF8rste resultat p\xE5 hvert br\xE6t t\xE6ller."
+    - rid: 7277200758906814580
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Tilbage til mit spil

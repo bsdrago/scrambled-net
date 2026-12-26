@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380122
   - rid: 7277200757699380166
   - rid: 7277200757699380167
+  - rid: 7277200758906814517
+  - rid: 7277200758906814518
+  - rid: 7277200758906814520
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Alles l\xF6schen? Noch einmal dr\xFCcken"
+    - rid: 7277200758906814517
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Tagesaufgabe
+    - rid: 7277200758906814518
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jeden Tag ein neues Spielfeld pro Stufe, f\xFCr alle gleich. Nur dein erstes Ergebnis auf jedem z\xE4hlt."
+    - rid: 7277200758906814520
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zur\xFCck zu meinem Spiel"

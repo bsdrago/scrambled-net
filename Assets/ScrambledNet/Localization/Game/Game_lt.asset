@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380112
   - rid: 7277200757699380204
   - rid: 7277200757699380205
+  - rid: 7277200758906814593
+  - rid: 7277200758906814594
+  - rid: 7277200758906814596
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "I\u0161trinti visk\u0105? Paspauskite dar kart\u0105"
+    - rid: 7277200758906814593
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dienos i\u0161\u0161\u016Bkis"
+    - rid: 7277200758906814594
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kasdien nauja lenta kiekvienam lygiui, visiems vienoda. Kiekvienoje skai\u010Diuojamas tik pirmas rezultatas."
+    - rid: 7277200758906814596
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gr\u012F\u017Eti \u012F mano \u017Eaidim\u0105"

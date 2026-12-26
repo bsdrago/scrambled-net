@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380078
   - rid: 7277200757699380148
   - rid: 7277200757699380149
+  - rid: 7277200758906814481
+  - rid: 7277200758906814482
+  - rid: 7277200758906814484
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Usun\u0105\u0107 wszystko? Naci\u015Bnij ponownie"
+    - rid: 7277200758906814481
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Wyzwanie dnia
+    - rid: 7277200758906814482
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Codziennie nowa plansza na ka\u017Cdym poziomie, taka sama dla wszystkich. Na ka\u017Cdej liczy si\u0119 tylko pierwszy wynik."
+    - rid: 7277200758906814484
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wr\xF3\u0107 do mojej gry"

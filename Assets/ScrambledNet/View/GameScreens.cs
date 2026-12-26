@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -42,6 +42,8 @@ namespace ScrambledNet.View
         const string PhoneGamesUrl = "https://play.google.com/store/apps/developer?id=XuTi+Game+Development";
 
         public event Action<SkillLevel> NewGameRequested;
+        public event Action<SkillLevel> DailyRequested;
+        public event Action MyGameRequested;
         public event Action SolveRequested;
         public event Action StopRequested;
         public event Action<bool> AnimationChanged;
@@ -75,6 +77,8 @@ namespace ScrambledNet.View
         int focusFrame = -1;     // When the main button takes the focus. Negative for never.
         bool isSolving;
         bool isSolved;
+        bool isDaily;
+        SkillLevel rulesLevel;
         bool hasRecord;
         bool isNewRecord;
         ColorEditor colorEditor;
@@ -169,7 +173,10 @@ namespace ScrambledNet.View
 
             OnClick("rules-ok", Close);
             OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
+            OnClick("victory-daily", ShowDaily);
+            OnClick("victory-mine", () => MyGameRequested?.Invoke());
             OnClick("victory-continue", Close);
+            OnClick("daily-back", () => Show(ScreenId.Menu));
             OnClick("about-games", () => Application.OpenURL(
                 Application.platform == RuntimePlatform.Android ? PhoneGamesUrl : GamesUrl));
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
@@ -201,6 +208,8 @@ namespace ScrambledNet.View
         {
             OnClick("menu-continue", Close);
             OnClick("menu-new", () => NewGameRequested?.Invoke(Settings.level));
+            OnClick("menu-daily", ShowDaily);
+            OnClick("menu-mine", () => MyGameRequested?.Invoke());
             OnClick("menu-solve", () => SolveRequested?.Invoke());
             OnClick("menu-stop", () => StopRequested?.Invoke());
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
@@ -275,7 +284,7 @@ namespace ScrambledNet.View
 
         public void ShowRules(SkillLevel newLevel)
         {
-            Settings.level = newLevel;
+            rulesLevel = newLevel;
             Show(ScreenId.Rules);
         }
 
@@ -589,7 +598,7 @@ namespace ScrambledNet.View
 
         void RefreshSolverButtons()
         {
-            SetVisible("menu-solve", !isSolving && !isSolved);
+            SetVisible("menu-solve", !isSolving && !isSolved && !isDaily);
             SetVisible("menu-stop", isSolving);
         }
 
@@ -629,9 +638,57 @@ namespace ScrambledNet.View
             rowsText.RefreshString();
         }
 
-        public void SetLevel(SkillLevel newLevel)
+        // One row for each level: the button, the size, and the result that counts.
+        public void ShowDaily()
         {
-            Settings.level = newLevel;
+            int day = DailyChallenge.GetDay(DateTime.UtcNow);
+            root.Q<Label>("daily-day").text = $"{day / 10000}-{day / 100 % 100:00}-{day % 100:00}";
+            var list = root.Q("daily-list");
+            list.Clear();
+            bool hasNext = false;
+            foreach (SkillLevel level in Enum.GetValues(typeof(SkillLevel)))
+            {
+                SavedGame result = SaveStore.ReadDailyResult(day, level);
+                bool hasBegun = SaveStore.ReadDaily(day, level) != null;
+                bool isNext = result == null && !hasNext;
+                hasNext |= isNext;
+                list.Add(CreateDailyRow(level, result, hasBegun, isNext));
+            }
+            root.Q("daily-back").EnableInClassList("main", !hasNext);
+            Show(ScreenId.Daily);
+        }
+
+        VisualElement CreateDailyRow(SkillLevel level, SavedGame result, bool hasBegun, bool isNext)
+        {
+            var row = new VisualElement();
+            row.AddToClassList("record-row");
+            row.AddToClassList("daily-row");
+            row.EnableInClassList("record-classic", result != null);
+
+            var button = new Button(() => DailyRequested?.Invoke(level)) { name = "daily-" + (int)level };
+            button.AddToClassList("button");
+            button.AddToClassList("daily-level");
+            button.EnableInClassList("main", isNext);
+            button.EnableInClassList(CurrentClass, hasBegun);
+            var levelText = new LocalizedString();
+            levelText.SetReference(Table, GetLevelKey(level));
+            button.SetBinding("text", levelText);
+            row.Add(button);
+
+            BoardSize size = BoardSize.For(level);
+            AddRecordCell(row, $"{size.Minor} × {size.Major}");
+            AddRecordCell(row, result == null ? "-" : result.clicks.ToString());
+            AddRecordCell(row, result == null ? "-" : FormatTime(result.elapsedTime));
+            return row;
+        }
+
+        // The challenge does not change the level that the player chose.
+        public void SetGame(SkillLevel newLevel, bool isNowDaily)
+        {
+            isDaily = isNowDaily;
+            Settings.openDaily = isNowDaily ? (int)newLevel : Settings.NoDaily;
+            if (!isNowDaily)
+                Settings.level = newLevel;
             SaveStore.WriteSettings(Settings);
             Refresh();
         }
@@ -654,13 +711,23 @@ namespace ScrambledNet.View
                     SetVisible(screen.ToString().ToLowerInvariant(), screen == Current);
             }
 
+            // A new game would replace the one that waits while the player is in the challenge.
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
-                root.Q(GetLevelButton(choice)).EnableInClassList(CurrentClass, choice == Settings.level);
+            {
+                VisualElement button = root.Q(GetLevelButton(choice));
+                button.EnableInClassList(CurrentClass, choice == Settings.level);
+                button.SetEnabled(!isDaily);
+            }
+            SetVisible("menu-new", !isDaily);
+            SetVisible("menu-mine", isDaily);
+            SetVisible("victory-new", !isDaily);
+            SetVisible("victory-daily", isDaily);
+            SetVisible("victory-mine", isDaily);
             foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
                 root.Q(GetSoundButton(mode)).EnableInClassList(CurrentClass, mode == Settings.soundMode);
 
-            SetVisible("rules-master", Settings.level == SkillLevel.Master);
-            SetVisible("rules-insane", Settings.level == SkillLevel.Insane);
+            SetVisible("rules-master", rulesLevel == SkillLevel.Master);
+            SetVisible("rules-insane", rulesLevel == SkillLevel.Insane);
             SetVisible("victory-spares", spares.Value > 0);
             SetVisible("victory-record", hasRecord);
             root.Q("victory-record").EnableInClassList("new-record", isNewRecord);
@@ -693,7 +760,8 @@ namespace ScrambledNet.View
         void FocusMainButton()
         {
             focusFrame = -1;
-            root.Q(Current.ToString().ToLowerInvariant()).Q<Button>(null, "main").Focus();
+            root.Q(Current.ToString().ToLowerInvariant()).Query<Button>(null, "main")
+                .Where(button => !button.ClassListContains(HiddenClass)).First().Focus();
         }
 
         void SetVisible(string elementName, bool isVisible)

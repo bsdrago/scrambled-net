@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380134
   - rid: 7277200757699380176
   - rid: 7277200757699380177
+  - rid: 7277200758906814537
+  - rid: 7277200758906814538
+  - rid: 7277200758906814540
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Slette alle? Trykk igjen
+    - rid: 7277200758906814537
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Dagens utfordring
+    - rid: 7277200758906814538
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hver dag et nytt brett for hvert niv\xE5, likt for alle. Bare det f\xF8rste resultatet ditt p\xE5 hvert brett teller."
+    - rid: 7277200758906814540
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Tilbake til spillet mitt

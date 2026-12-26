@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380070
   - rid: 7277200757699380146
   - rid: 7277200757699380147
+  - rid: 7277200758906814477
+  - rid: 7277200758906814478
+  - rid: 7277200758906814480
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\xBFBorrar todo? Pulsa otra vez"
+    - rid: 7277200758906814477
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "Desaf\xEDo del d\xEDa"
+    - rid: 7277200758906814478
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cada d\xEDa, un tablero nuevo por nivel, igual para todos. Solo cuenta tu primer resultado en cada uno."
+    - rid: 7277200758906814480
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Volver a mi partida

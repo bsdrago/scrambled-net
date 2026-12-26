@@ -54,6 +54,18 @@ namespace ScrambledNet.Core
         }
 
         // Starts a game with the size of the level.
+        // The day of the daily challenge, or zero in the other games.
+        public int Day { get; private set; }
+
+        public bool IsDaily => Day != 0;
+
+        // The board is upright for everyone. The view turns it when the window is wide.
+        public void StartDaily(int day, SkillLevel level)
+        {
+            StartGame(level, true, DailyChallenge.CreateRandom(day, level));
+            Day = day;
+        }
+
         public void StartGame(SkillLevel level, bool portrait, Random random)
         {
             BoardSize size = BoardSize.For(level);
@@ -68,6 +80,7 @@ namespace ScrambledNet.Core
         {
             LevelRules rules = LevelRules.For(level);
             Level = level;
+            Day = 0;
             Board = new Board(width, height, rules.Wraps);
             var generator = new BoardGenerator(random);
             generator.Generate(Board, rules);
@@ -97,6 +110,7 @@ namespace ScrambledNet.Core
                 clicks = Clicks,
                 elapsedTime = ElapsedTime,
                 solverUsed = SolverUsed,
+                day = Day,
                 cells = PackCells()
             };
             moveLog?.Write(saved);
@@ -118,6 +132,7 @@ namespace ScrambledNet.Core
                 return false;
 
             Level = (SkillLevel)saved.level;
+            Day = saved.day;
             Board = new Board(saved.width, saved.height, LevelRules.For(Level).Wraps);
             Solution = new Direction[saved.width, saved.height];
             foreach (Cell cell in Board.Cells)
@@ -156,7 +171,7 @@ namespace ScrambledNet.Core
         // From here on the game is not worth a record, even if the player stops the solver.
         public void StartSolver()
         {
-            if (Board == null || IsSolving)
+            if (Board == null || IsSolving || IsDaily)
                 return;
             SolverUsed = true;
             moveLog = null;

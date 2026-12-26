@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380128
   - rid: 7277200757699380218
   - rid: 7277200757699380219
+  - rid: 7277200758906814621
+  - rid: 7277200758906814622
+  - rid: 7277200758906814624
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Izbrisati sve? Pritisnite ponovno
+    - rid: 7277200758906814621
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Izazov dana
+    - rid: 7277200758906814622
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Svaki dan nova plo\u010Da za svaku razinu, ista za sve. Na svakoj se ra\u010Duna samo prvi rezultat."
+    - rid: 7277200758906814624
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Natrag na moju igru

@@ -77,6 +77,8 @@ namespace ScrambledNet.View
             screens.SolveRequested += OnSolveRequested;
             screens.StopRequested += OnStopRequested;
             screens.NewGameRequested += OnNewGameRequested;
+            screens.DailyRequested += OnDailyRequested;
+            screens.MyGameRequested += OnMyGameRequested;
             screens.AnimationChanged += OnAnimationChanged;
             screens.SoundChanged += OnSoundChanged;
             screens.ThemeChanged += OnThemeChanged;
@@ -95,6 +97,8 @@ namespace ScrambledNet.View
             screens.SolveRequested -= OnSolveRequested;
             screens.StopRequested -= OnStopRequested;
             screens.NewGameRequested -= OnNewGameRequested;
+            screens.DailyRequested -= OnDailyRequested;
+            screens.MyGameRequested -= OnMyGameRequested;
             screens.AnimationChanged -= OnAnimationChanged;
             screens.SoundChanged -= OnSoundChanged;
             screens.ThemeChanged -= OnThemeChanged;
@@ -108,20 +112,25 @@ namespace ScrambledNet.View
             signalView.enabled = settings.isAnimated;
             OnThemeChanged(screens.CurrentTheme);
 
-            if (seed == 0 && ContinueGame(SaveStore.ReadGame()))
+            if (seed == 0 && (settings.openDaily != Settings.NoDaily
+                    && ContinueGame(SaveStore.ReadDaily(Today, (SkillLevel)settings.openDaily))
+                || ContinueGame(SaveStore.ReadGame())))
+            {
+                screens.ShowFirst(ScreenId.Paused);
                 return;
+            }
             StartGame(seed == 0 && SaveStore.HasSettings ? settings.level : level);
             screens.ShowFirst(ScreenId.Welcome);
         }
 
-        // Opens the game that was left, paused: the clock waits for the player.
+        static int Today => DailyChallenge.GetDay(System.DateTime.UtcNow);
+
         bool ContinueGame(SavedGame saved)
         {
             if (!session.Restore(saved))
                 return false;
 
             ShowGame(saved.wideWindow);
-            screens.ShowFirst(ScreenId.Paused);
             return true;
         }
 
@@ -147,7 +156,7 @@ namespace ScrambledNet.View
             isStartPending = false;
             isVictoryPending = false;
             saveTimer = 0f;
-            screens.SetLevel(session.Level);
+            screens.SetGame(session.Level, session.IsDaily);
         }
 
         void Update()
@@ -206,6 +215,7 @@ namespace ScrambledNet.View
                 screens.CloseLanguages();
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
+                || screens.Current == ScreenId.Daily
                 || screens.Current == ScreenId.Records)
                 screens.Show(ScreenId.Menu);
             else
@@ -264,7 +274,7 @@ namespace ScrambledNet.View
             saveTimer = SaveInterval;
             if (session.IsSolved)
             {
-                SaveStore.DeleteGame();
+                SaveStore.DeleteGame(session);
                 return;
             }
             SavedGame saved = session.Save();
@@ -310,6 +320,42 @@ namespace ScrambledNet.View
             // The rules change at Master, and again at Insane.
             if (newLevel > oldLevel && newLevel >= SkillLevel.Master)
                 screens.ShowRules(newLevel);
+        }
+
+        // Continues a challenge of today, or begins it. The other games wait in their own places.
+        void OnDailyRequested(SkillLevel newLevel)
+        {
+            if (session.Day == Today && session.Level == newLevel && !session.IsSolved)
+            {
+                screens.Close();
+                return;
+            }
+            SaveGame();
+            screens.Close();
+            if (ContinueGame(SaveStore.ReadDaily(Today, newLevel)))
+                return;
+
+            session.StartDaily(Today, newLevel);
+            ShowGame(false);
+            isStartPending = true;
+            if (newLevel > screens.Settings.level && newLevel >= SkillLevel.Master)
+                screens.ShowRules(newLevel);
+        }
+
+        void OnMyGameRequested()
+        {
+            SaveGame();
+            if (ContinueGame(SaveStore.ReadGame()))
+                screens.Close();
+            else
+                StartGame(screens.Settings.level);
+        }
+
+        // Later games on the same board are only for fun, because the player already knows it.
+        void SaveDailyResult()
+        {
+            if (session.IsDaily && SaveStore.ReadDailyResult(session.Day, session.Level) == null)
+                SaveStore.WriteDailyResult(session.Save());
         }
 
         void OnAnimationChanged(bool isAnimated)
@@ -398,6 +444,7 @@ namespace ScrambledNet.View
             sounds.Play(sounds.win);
             SaveGame();
             SaveRecord();
+            SaveDailyResult();
             isVictoryPending = !session.SolverUsed;
             victoryTimer = VictoryDelay;
         }

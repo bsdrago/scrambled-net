@@ -21,6 +21,7 @@ This compares the Unity port with the Java source it comes from: [Scrambled Net 
 | Platforms | Android | Android, Windows, Linux (built, not yet tried on Linux) and web |
 | Board size | Chosen by the app from five tables, according to the screen. The player cannot change it | Each level uses the table for the largest screens, and the player can choose any size from 4 x 4 up to what fits the screen, 40 x 40 at most |
 | Records | Fewest clicks and shortest time for each level | The same two for each level **and board size**. 10 x 5 and 5 x 10 share a record |
+| Daily challenge | None | Five new boards a day, one for each level, the same for everyone. They change at midnight UTC. Only the first result on each one counts, and the other games wait meanwhile |
 | Game in progress | Kept only while Android keeps the state of the app | Saved on the device, and reopened paused after the app is closed |
 | Rotating the screen | The board turns with the device | The same, plus a lock in the menu. On a computer the board follows the shape of the window |
 | Solver | One turn every 0.8 s | The same, but faster on huge boards, so they take about a minute and a half |
@@ -68,6 +69,7 @@ Esta é a comparação do port para Unity com o código Java de onde ele vem: [S
 | Plataformas | Android | Android, Windows, Linux (gerada, ainda não experimentada em um Linux) e web |
 | Tamanho do tabuleiro | Escolhido pelo app entre cinco tabelas, conforme a tela. O jogador não pode mudar | Cada nível usa a tabela das telas maiores, e o jogador pode escolher de 4 x 4 até o que couber na tela, no máximo 40 x 40 |
 | Recordes | Menos cliques e menor tempo de cada nível | Os mesmos dois para cada nível **e tamanho de tabuleiro**. 10 x 5 e 5 x 10 dividem o mesmo recorde |
+| Desafio do dia | Não havia | Cinco tabuleiros novos por dia, um em cada nível, iguais para todos. Eles mudam à meia-noite UTC. Só o primeiro resultado em cada um vale, e as outras partidas esperam enquanto isso |
 | Partida em andamento | Guardada só enquanto o Android mantém o estado do app | Salva no aparelho e reaberta em pausa depois de fechar o app |
 | Girar a tela | O tabuleiro gira com o aparelho | Igual, com uma trava no menu. No computador, o tabuleiro acompanha a forma da janela |
 | Resolvedor | Um giro a cada 0,8 s | Igual, porém mais rápido em tabuleiros enormes, que levam cerca de um minuto e meio |

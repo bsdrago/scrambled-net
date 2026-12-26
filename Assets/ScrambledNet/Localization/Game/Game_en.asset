@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380060
   - rid: 7277200757699380162
   - rid: 7277200757699380163
+  - rid: 7277200758906814509
+  - rid: 7277200758906814510
+  - rid: 7277200758906814512
   references:
     version: 2
     RefIds:
@@ -1071,3 +1074,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Erase all? Press again
+    - rid: 7277200758906814509
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Daily challenge
+    - rid: 7277200758906814510
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: Every day, a new board for each level, the same for everyone. Only your first result on each one counts.
+    - rid: 7277200758906814512
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Back to my game

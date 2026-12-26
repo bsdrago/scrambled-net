@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380130
   - rid: 7277200757699380220
   - rid: 7277200757699380221
+  - rid: 7277200758906814625
+  - rid: 7277200758906814626
+  - rid: 7277200758906814628
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Radera alla? Tryck igen
+    - rid: 7277200758906814625
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Dagens utmaning
+    - rid: 7277200758906814626
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Varje dag ett nytt br\xE4de f\xF6r varje niv\xE5, samma f\xF6r alla. Bara ditt f\xF6rsta resultat p\xE5 varje r\xE4knas."
+    - rid: 7277200758906814628
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Tillbaka till mitt spel

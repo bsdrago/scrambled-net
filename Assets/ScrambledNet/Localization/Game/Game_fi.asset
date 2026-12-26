@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380088
   - rid: 7277200757699380154
   - rid: 7277200757699380155
+  - rid: 7277200758906814493
+  - rid: 7277200758906814494
+  - rid: 7277200758906814496
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Poistetaanko kaikki? Paina uudelleen
+    - rid: 7277200758906814493
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4iv\xE4n haaste"
+    - rid: 7277200758906814494
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Joka p\xE4iv\xE4 uusi lauta jokaiselle tasolle, sama kaikille. Vain ensimm\xE4inen tuloksesi kullakin laudalla lasketaan."
+    - rid: 7277200758906814496
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Takaisin omaan peliin

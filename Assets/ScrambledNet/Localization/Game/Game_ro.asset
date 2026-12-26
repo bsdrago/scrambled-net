@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380100
   - rid: 7277200757699380160
   - rid: 7277200757699380161
+  - rid: 7277200758906814505
+  - rid: 7277200758906814506
+  - rid: 7277200758906814508
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\u0218tergi tot? Apas\u0103 din nou"
+    - rid: 7277200758906814505
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Provocarea zilei
+    - rid: 7277200758906814506
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xCEn fiecare zi, o tabl\u0103 nou\u0103 pentru fiecare nivel, aceea\u0219i pentru to\u021Bi. Conteaz\u0103 doar primul t\u0103u rezultat pe fiecare."
+    - rid: 7277200758906814508
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xCEnapoi la jocul meu"

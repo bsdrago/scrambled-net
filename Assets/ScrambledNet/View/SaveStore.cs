@@ -25,18 +25,41 @@ namespace ScrambledNet.View
     public static class SaveStore
     {
         const string GameKey = "saved-game";
+        const string DailyKey = "daily-game-";
+        const string DailyResultKey = "daily-result-";
         const string SettingsKey = "settings";
         const string HighScoresKey = "high-scores";
 
-        public static void WriteGame(SavedGame game) => Write(GameKey, game);
+        // Each daily challenge has its own place, so that it never replaces another game.
+        public static void WriteGame(SavedGame game)
+        {
+            Write(game.day != 0 ? DailyKey + game.level : GameKey, game);
+        }
 
         // Null means that there is no game to continue.
         public static SavedGame ReadGame() => Read<SavedGame>(GameKey);
 
-        public static void DeleteGame()
+        // The challenge of another day is over.
+        public static SavedGame ReadDaily(int day, SkillLevel level) => ReadOfDay(DailyKey, day, level);
+
+        public static void DeleteGame(GameSession session)
         {
-            PlayerPrefs.DeleteKey(GameKey);
+            PlayerPrefs.DeleteKey(session.IsDaily ? DailyKey + (int)session.Level : GameKey);
             PlayerPrefs.Save();
+        }
+
+        // The whole game, and not only its numbers: the ranking will want to play it again.
+        public static void WriteDailyResult(SavedGame game) => Write(DailyResultKey + game.level, game);
+
+        public static SavedGame ReadDailyResult(int day, SkillLevel level)
+        {
+            return ReadOfDay(DailyResultKey, day, level);
+        }
+
+        static SavedGame ReadOfDay(string key, int day, SkillLevel level)
+        {
+            SavedGame game = Read<SavedGame>(key + (int)level);
+            return game != null && game.day == day ? game : null;
         }
 
         public static bool HasSettings => PlayerPrefs.HasKey(SettingsKey);

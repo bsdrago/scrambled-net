@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380062
   - rid: 7277200757699380214
   - rid: 7277200757699380215
+  - rid: 7277200758906814613
+  - rid: 7277200758906814614
+  - rid: 7277200758906814616
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Apagar todos? Aperte de novo
+    - rid: 7277200758906814613
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Desafio do dia
+    - rid: 7277200758906814614
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Todo dia, um tabuleiro novo em cada n\xEDvel, igual para todos. S\xF3 o seu primeiro resultado em cada um vale."
+    - rid: 7277200758906814616
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Voltar \xE0 minha partida"

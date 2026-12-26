@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380068
   - rid: 7277200757699380182
   - rid: 7277200757699380183
+  - rid: 7277200758906814549
+  - rid: 7277200758906814550
+  - rid: 7277200758906814552
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Mindent t\xF6r\xF6lsz? Nyomd meg \xFAjra"
+    - rid: 7277200758906814549
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "Napi kih\xEDv\xE1s"
+    - rid: 7277200758906814550
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Minden nap \xFAj t\xE1bla minden szinten, mindenkinek ugyanaz. Mindegyiken csak az els\u0151 eredm\xE9nyed sz\xE1m\xEDt."
+    - rid: 7277200758906814552
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vissza a j\xE1t\xE9komhoz"

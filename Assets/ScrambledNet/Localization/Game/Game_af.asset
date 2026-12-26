@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380084
   - rid: 7277200757699380190
   - rid: 7277200757699380191
+  - rid: 7277200758906814565
+  - rid: 7277200758906814566
+  - rid: 7277200758906814568
   references:
     version: 2
     RefIds:
@@ -1062,3 +1065,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Vee alles uit? Druk weer
+    - rid: 7277200758906814565
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Uitdaging van die dag
+    - rid: 7277200758906814566
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: Elke dag 'n nuwe bord vir elke vlak, dieselfde vir almal. Net jou eerste resultaat op elkeen tel.
+    - rid: 7277200758906814568
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Terug na my spel

@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380106
   - rid: 7277200757699380168
   - rid: 7277200757699380169
+  - rid: 7277200758906814521
+  - rid: 7277200758906814522
+  - rid: 7277200758906814524
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "T\xFCm\xFC silinsin mi? Yeniden bas"
+    - rid: 7277200758906814521
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xFCn\xFCn g\xF6revi"
+    - rid: 7277200758906814522
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Her g\xFCn her seviye i\xE7in yeni bir tahta, herkes i\xE7in ayn\u0131. Her birinde yaln\u0131zca ilk sonucun say\u0131l\u0131r."
+    - rid: 7277200758906814524
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Oyunuma d\xF6n"

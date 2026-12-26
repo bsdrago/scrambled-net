@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380076
   - rid: 7277200757699380188
   - rid: 7277200757699380189
+  - rid: 7277200758906814561
+  - rid: 7277200758906814562
+  - rid: 7277200758906814564
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\u3059\u3079\u3066\u6D88\u53BB\u3057\u307E\u3059\u304B\uFF1F\u3082\u3046\u4E00\u5EA6\u62BC\u3059"
+    - rid: 7277200758906814561
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u4ECA\u65E5\u306E\u30C1\u30E3\u30EC\u30F3\u30B8"
+    - rid: 7277200758906814562
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u6BCE\u65E5\u3001\u30EC\u30D9\u30EB\u3054\u3068\u306B\u65B0\u3057\u3044\u76E4\u9762\u304C\u5168\u54E1\u306B\u540C\u3058\u5185\u5BB9\u3067\u5C4A\u304D\u307E\u3059\u3002\u305D\u308C\u305E\u308C\u6700\u521D\u306E\u7D50\u679C\u3060\u3051\u304C\u8A18\u9332\u3055\u308C\u307E\u3059\u3002"
+    - rid: 7277200758906814564
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u81EA\u5206\u306E\u30B2\u30FC\u30E0\u306B\u623B\u308B"

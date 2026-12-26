@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380118
   - rid: 7277200757699380210
   - rid: 7277200757699380211
+  - rid: 7277200758906814605
+  - rid: 7277200758906814606
+  - rid: 7277200758906814608
   references:
     version: 2
     RefIds:
@@ -1062,3 +1065,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Izbri\u0161em vse? Pritisni znova"
+    - rid: 7277200758906814605
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Izziv dneva
+    - rid: 7277200758906814606
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vsak dan nova plo\u0161\u010Da za vsako raven, enaka za vse. Na vsaki \u0161teje samo prvi rezultat."
+    - rid: 7277200758906814608
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Nazaj na mojo igro

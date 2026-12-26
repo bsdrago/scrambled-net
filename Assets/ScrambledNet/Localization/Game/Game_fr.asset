@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380098
   - rid: 7277200757699380158
   - rid: 7277200757699380159
+  - rid: 7277200758906814501
+  - rid: 7277200758906814502
+  - rid: 7277200758906814504
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Tout effacer ? Appuyez encore
+    - rid: 7277200758906814501
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\xE9fi du jour"
+    - rid: 7277200758906814502
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Chaque jour, un nouveau plateau par niveau, le m\xEAme pour tous. Seul votre premier r\xE9sultat sur chacun compte."
+    - rid: 7277200758906814504
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: "Revenir \xE0 ma partie"

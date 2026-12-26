@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380116
   - rid: 7277200757699380208
   - rid: 7277200757699380209
+  - rid: 7277200758906814601
+  - rid: 7277200758906814602
+  - rid: 7277200758906814604
   references:
     version: 2
     RefIds:
@@ -1060,3 +1063,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Esborrar-ho tot? Prem una altra vegada
+    - rid: 7277200758906814601
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Repte del dia
+    - rid: 7277200758906814602
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cada dia, un tauler nou per a cada nivell, igual per a tothom. Nom\xE9s compta el teu primer resultat en cadascun."
+    - rid: 7277200758906814604
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Torna a la meva partida

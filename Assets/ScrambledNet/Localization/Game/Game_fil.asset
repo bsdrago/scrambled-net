@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380096
   - rid: 7277200757699380198
   - rid: 7277200757699380199
+  - rid: 7277200758906814581
+  - rid: 7277200758906814582
+  - rid: 7277200758906814584
   references:
     version: 2
     RefIds:
@@ -1071,3 +1074,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Burahin lahat? Pindutin ulit
+    - rid: 7277200758906814581
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Hamon ngayong araw
+    - rid: 7277200758906814582
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: Araw-araw, may bagong board sa bawat antas, pareho para sa lahat. Ang unang resulta mo lang sa bawat isa ang bibilangin.
+    - rid: 7277200758906814584
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Bumalik sa laro ko

@@ -147,6 +147,9 @@ MonoBehaviour:
   - rid: 7277200757699380080
   - rid: 7277200757699380150
   - rid: 7277200757699380151
+  - rid: 7277200758906814485
+  - rid: 7277200758906814486
+  - rid: 7277200758906814488
   references:
     version: 2
     RefIds:
@@ -1071,3 +1074,24 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Hapus semua? Tekan lagi
+    - rid: 7277200758906814485
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599104
+        m_Metadata:
+          m_Items: []
+        m_Value: Tantangan harian
+    - rid: 7277200758906814486
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599105
+        m_Metadata:
+          m_Items: []
+        m_Value: Setiap hari ada papan baru untuk setiap level, sama untuk semua orang. Hanya hasil pertamamu di setiap papan yang dihitung.
+    - rid: 7277200758906814488
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924464133303599107
+        m_Metadata:
+          m_Items: []
+        m_Value: Kembali ke permainanku

@@ -43,6 +43,7 @@ namespace ScrambledNet.Core
         public int clicks;
         public float elapsedTime;
         public bool solverUsed;
+        public int day;     // Of the daily challenge. Zero for the other games.
         public bool wideWindow;        // The shape of the window for which the board was made.
         public int[] cells;
 
