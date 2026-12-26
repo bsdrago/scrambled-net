@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking, Report }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -57,6 +57,7 @@ namespace ScrambledNet.View
         [SerializeField] Theme[] themes;
         [SerializeField] InputActionAsset actions;
         [SerializeField] TextAsset countryNames;
+        [SerializeField] TextAsset blockedWords;
 
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
@@ -136,7 +137,7 @@ namespace ScrambledNet.View
             keyEditor = new KeyEditor(keyBindings);
             keyEditor.Changed += OnKeysChanged;
 
-            rankingScreens = new RankingScreens(this, countryNames.text);
+            rankingScreens = new RankingScreens(this, countryNames.text, blockedWords.text);
 
             // The other texts are bound in the UXML. These ones need the numbers of the game.
             victoryText.LocalVariables.Add(time, "time");
@@ -396,6 +397,8 @@ namespace ScrambledNet.View
         }
 
         public void CloseJoin() => rankingScreens.CloseJoin();
+
+        public void CloseReport() => rankingScreens.CloseReport();
 
         public void CloseCountries() => rankingScreens.CloseCountries();
 

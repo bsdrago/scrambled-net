@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906814981
   - rid: 7277200758906814982
   - rid: 7277200758906814983
+  - rid: 7277200763454488663
+  - rid: 7277200763454488664
+  - rid: 7277200763454488665
+  - rid: 7277200763454488666
+  - rid: 7277200763454488667
+  - rid: 7277200763454488668
+  - rid: 7277200763454488669
   references:
     version: 2
     RefIds:
@@ -1238,3 +1245,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Hierdie resultaat is nie op die ranglys nie
+    - rid: 7277200763454488663
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Verlaat en vee my data uit
+    - rid: 7277200763454488664
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Vee alles uit? Druk weer
+    - rid: 7277200763454488665
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Kies 'n ander bynaam
+    - rid: 7277200763454488666
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Rapporteer bynaam
+    - rid: 7277200763454488667
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Is hierdie bynaam aanstootlik? Dit verdwyn nou vir jou, en ons sal dit nagaan.
+    - rid: 7277200763454488668
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Rapporteer
+    - rid: 7277200763454488669
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Kies 'n speler om die bynaam te rapporteer.

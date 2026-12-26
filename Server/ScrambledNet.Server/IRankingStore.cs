@@ -38,4 +38,27 @@ public interface IRankingStore
 
     // The submission stays in the queue, with one more failure.
     void CountFailure(Submission submission);
+
+    IEnumerable<Report> ReadReports(int maximum);
+
+    // Takes the report away, and leaves the decision of the review as it is.
+    void CloseReport(Report report, Review? review);
+
+    Review? FindReview(string player);
+
+    // The reviews with a decision that no visit has carried out yet.
+    IEnumerable<Review> ReadDecisions(int maximum);
+
+    void MarkHidden(Review review);
+
+    // The players who want their data erased, the oldest requests first.
+    IEnumerable<string> ReadRemovals(int maximum);
+
+    // Always in the same order. The names and the countries are only in the leaderboards.
+    IReadOnlyList<Result> FindResults(string player);
+
+    void RemoveResult(Result result);
+
+    // Everything else about the player. The request itself goes last.
+    void RemovePlayer(string player);
 }

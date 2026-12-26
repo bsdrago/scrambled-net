@@ -82,6 +82,43 @@ namespace ScrambledNet.Tests
         }
 
         [Test]
+        public void Leaving_ForgetsTheNameAndWaitsForTheServer()
+        {
+            var profile = new RankingProfile
+            {
+                choice = RankingChoice.Join, nickname = "Ana", country = "BR", player = "ana", refreshToken = "t"
+            };
+            profile.Report("bia", "20261225-0");
+            profile.Leave();
+            Assert.That(profile.choice, Is.EqualTo(RankingChoice.StayOut));
+            Assert.That(profile.nickname + profile.country, Is.Empty);
+            Assert.That(profile.waitingReports, Is.Empty);
+            Assert.That(profile.isLeaving && profile.HasLogin, Is.True, "The login is still needed to ask.");
+            profile.ForgetLogin();
+            Assert.That(profile.isLeaving || profile.HasLogin, Is.False);
+        }
+
+        [Test]
+        public void Leaving_WithoutALogin_HasNothingToErase()
+        {
+            var profile = new RankingProfile();
+            profile.Leave();
+            Assert.That(profile.isLeaving, Is.False);
+        }
+
+        [Test]
+        public void Report_IsMadeOnceForEachPlayer()
+        {
+            var profile = new RankingProfile();
+            for (int i = 0; i < 2; i++)
+                profile.Report("bia", "20261225-0");
+            Assert.That(profile.waitingReports, Is.EqualTo(new[] { "bia|20261225-0" }));
+            for (int i = 0; i < 300; i++)
+                profile.Report("p" + i, "20261225-0");
+            Assert.That(profile.hiddenPlayers, Has.Count.EqualTo(200));
+        }
+
+        [Test]
         public void OnlyBoardsOfTheServer_CanEnter()
         {
             Assert.That(DailyChallenge.HasTrueBoard(CreateGame(), 77), Is.True);

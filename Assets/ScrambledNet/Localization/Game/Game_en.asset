@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815116
   - rid: 7277200758906815117
   - rid: 7277200758906815118
+  - rid: 7277200758906815477
+  - rid: 7277200758906815478
+  - rid: 7277200758906815479
+  - rid: 7277200758906815480
+  - rid: 7277200758906815481
+  - rid: 7277200758906815482
+  - rid: 7277200758906815483
   references:
     version: 2
     RefIds:
@@ -1247,3 +1254,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: This result is not in the ranking
+    - rid: 7277200758906815477
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Leave and erase my data
+    - rid: 7277200758906815478
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Erase everything? Press again
+    - rid: 7277200758906815479
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Choose another nickname
+    - rid: 7277200758906815480
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Report nickname
+    - rid: 7277200758906815481
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Is this nickname offensive? It disappears for you now, and we will review it.
+    - rid: 7277200758906815482
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Report
+    - rid: 7277200758906815483
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Select a player to report the nickname.

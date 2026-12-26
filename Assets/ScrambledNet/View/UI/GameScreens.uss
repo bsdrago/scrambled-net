@@ -714,3 +714,21 @@
     margin: 0 2px;
     padding: 0 4px;
 }
+
+.ranking-other:hover {
+    background-color: rgb(40, 48, 66);
+    border-radius: 6px;
+}
+
+.ranking-hint {
+    padding: 14px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    font-size: 15px;
+    color: rgb(160, 170, 192);
+}
+
+.report-name {
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+}

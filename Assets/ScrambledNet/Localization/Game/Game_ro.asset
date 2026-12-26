@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815101
   - rid: 7277200758906815102
   - rid: 7277200758906815103
+  - rid: 7277200758906815470
+  - rid: 7277200758906815471
+  - rid: 7277200758906815472
+  - rid: 7277200758906815473
+  - rid: 7277200758906815474
+  - rid: 7277200758906815475
+  - rid: 7277200758906815476
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Acest rezultat nu a intrat \xEEn clasament"
+    - rid: 7277200758906815470
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ie\u0219i \u0219i \u0219terge datele mele"
+    - rid: 7277200758906815471
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u0218tergi tot? Apas\u0103 din nou"
+    - rid: 7277200758906815472
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alege alt\u0103 porecl\u0103"
+    - rid: 7277200758906815473
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Raporteaz\u0103 porecla"
+    - rid: 7277200758906815474
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Porecla este jignitoare? Dispare acum pentru tine, iar noi o vom verifica.
+    - rid: 7277200758906815475
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Raporteaz\u0103"
+    - rid: 7277200758906815476
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alege un juc\u0103tor pentru a-i raporta porecla."

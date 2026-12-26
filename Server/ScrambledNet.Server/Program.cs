@@ -24,7 +24,8 @@ try
     IRankingStore store = args.Length == 2 ? new FileStore(args[1]) : OpenFirestore(http);
     var job = new RankingJob(store, TimeProvider.System, Console.Error.WriteLine);
     JobReport report = job.Run();
-    Console.WriteLine($"accepted {report.Accepted}, refused {report.Refused}, failed {report.Failed}");
+    Console.WriteLine($"accepted {report.Accepted}, refused {report.Refused}, failed {report.Failed}, "
+        + $"reported {report.Reported}, hidden {report.Hidden}, removed {report.Removed}");
     return 0;
 }
 catch (Exception exception)

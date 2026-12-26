@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815416
   - rid: 7277200758906815417
   - rid: 7277200758906815418
+  - rid: 7277200763454488782
+  - rid: 7277200763454488783
+  - rid: 7277200763454488784
+  - rid: 7277200763454488785
+  - rid: 7277200763454488786
+  - rid: 7277200763454488787
+  - rid: 7277200763454488788
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Este resultado non entrou na clasificaci\xF3n"
+    - rid: 7277200763454488782
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sa\xEDr e borrar os meus datos"
+    - rid: 7277200763454488783
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Borrar todo? Preme outra vez
+    - rid: 7277200763454488784
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Escolle outro alcume
+    - rid: 7277200763454488785
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Denunciar alcume
+    - rid: 7277200763454488786
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Este alcume \xE9 ofensivo? Desaparece para ti agora, e n\xF3s revisar\xE9molo."
+    - rid: 7277200763454488787
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Denunciar
+    - rid: 7277200763454488788
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Selecciona un xogador para denunciar o alcume.

@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815086
   - rid: 7277200758906815087
   - rid: 7277200758906815088
+  - rid: 7277200758906815463
+  - rid: 7277200758906815464
+  - rid: 7277200758906815465
+  - rid: 7277200758906815466
+  - rid: 7277200758906815467
+  - rid: 7277200758906815468
+  - rid: 7277200758906815469
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ce r\xE9sultat n'est pas dans le classement"
+    - rid: 7277200758906815463
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Quitter et effacer mes donn\xE9es"
+    - rid: 7277200758906815464
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Tout effacer ? Appuyez encore
+    - rid: 7277200758906815465
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Choisissez un autre pseudo
+    - rid: 7277200758906815466
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Signaler le pseudo
+    - rid: 7277200758906815467
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ce pseudo est-il offensant ? Il dispara\xEEt pour vous maintenant, et nous allons l'examiner."
+    - rid: 7277200758906815468
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Signaler
+    - rid: 7277200758906815469
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\xE9lectionnez un joueur pour signaler son pseudo."

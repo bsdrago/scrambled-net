@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815056
   - rid: 7277200758906815057
   - rid: 7277200758906815058
+  - rid: 7277200763454488684
+  - rid: 7277200763454488685
+  - rid: 7277200763454488686
+  - rid: 7277200763454488687
+  - rid: 7277200763454488688
+  - rid: 7277200763454488689
+  - rid: 7277200763454488690
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Resultatet kom ikke med p\xE5 ranglisten"
+    - rid: 7277200763454488684
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Forlad og slet mine data
+    - rid: 7277200763454488685
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Slet alt? Tryk igen
+    - rid: 7277200763454488686
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE6lg et andet kaldenavn"
+    - rid: 7277200763454488687
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Anmeld kaldenavn
+    - rid: 7277200763454488688
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Er kaldenavnet st\xF8dende? Det forsvinder for dig nu, og vi ser p\xE5 det."
+    - rid: 7277200763454488689
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Anmeld
+    - rid: 7277200763454488690
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE6lg en spiller for at anmelde kaldenavnet."

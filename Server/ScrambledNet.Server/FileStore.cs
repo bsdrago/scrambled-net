@@ -24,7 +24,7 @@ public sealed class FileStore : IRankingStore
     public FileStore(string root)
     {
         this.root = root;
-        foreach (string folder in new[] { "seeds", "queue", "refused", "results", "leaderboards" })
+        foreach (string folder in new[] { "seeds", "queue", "refused", "results", "leaderboards", "reports", "reviews", "removals" })
             Directory.CreateDirectory(Path.Combine(root, folder));
     }
 
@@ -81,6 +81,63 @@ public sealed class FileStore : IRankingStore
     {
         Write(GetQueuePath(submission), submission with { Failures = submission.Failures + 1 });
     }
+
+    public void Send(Report report) => Write(GetPath("reports", report.Id + ".json"), report);
+
+    public void AskForRemoval(string player) => Write(GetPath("removals", player + ".json"), player);
+
+    public void Decide(string player) => Write(GetReviewPath(player), FindReview(player)! with { Hide = true });
+
+    public IEnumerable<Report> ReadReports(int maximum) => ReadAll<Report>("reports").Take(maximum).ToList();
+
+    public void CloseReport(Report report, Review? review)
+    {
+        if (review != null)
+            Write(GetReviewPath(review.Player), review);
+        File.Delete(GetPath("reports", report.Id + ".json"));
+    }
+
+    public Review? FindReview(string player)
+    {
+        return File.Exists(GetReviewPath(player)) ? Read<Review>(GetReviewPath(player)) : null;
+    }
+
+    public IEnumerable<Review> ReadDecisions(int maximum)
+    {
+        return ReadAll<Review>("reviews").Where(review => review.Hide && !review.IsHidden).Take(maximum).ToList();
+    }
+
+    public void MarkHidden(Review review) => Write(GetReviewPath(review.Player), review with { IsHidden = true });
+
+    public IEnumerable<string> ReadRemovals(int maximum) => ReadAll<string>("removals").Take(maximum).ToList();
+
+    public IReadOnlyList<Result> FindResults(string player)
+    {
+        return ReadAll<Result>("results").Where(result => result.Player == player).ToList();
+    }
+
+    public void RemoveResult(Result result)
+    {
+        File.Delete(GetPath("results", $"{result.Day}-{(int)result.Level}-{result.Player}.json"));
+    }
+
+    public void RemovePlayer(string player)
+    {
+        foreach (string folder in new[] { "queue", "refused", "reports" })
+        {
+            foreach (string path in Directory.GetFiles(GetPath(folder), player + "-*.json"))
+                File.Delete(path);
+        }
+        File.Delete(GetReviewPath(player));
+        File.Delete(GetPath("removals", player + ".json"));
+    }
+
+    IEnumerable<T> ReadAll<T>(string folder)
+    {
+        return Directory.GetFiles(GetPath(folder), "*.json").Order(StringComparer.Ordinal).Select(Read<T>);
+    }
+
+    string GetReviewPath(string player) => GetPath("reviews", player + ".json");
 
     string GetPath(params string[] parts) => Path.Combine([root, .. parts]);
 

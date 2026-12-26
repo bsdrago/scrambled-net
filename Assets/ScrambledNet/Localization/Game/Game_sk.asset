@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815371
   - rid: 7277200758906815372
   - rid: 7277200758906815373
+  - rid: 7277200763454488607
+  - rid: 7277200763454488608
+  - rid: 7277200763454488609
+  - rid: 7277200763454488610
+  - rid: 7277200763454488611
+  - rid: 7277200763454488612
+  - rid: 7277200763454488613
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Tento v\xFDsledok nie je v rebr\xED\u010Dku"
+    - rid: 7277200763454488607
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Od\xEDs\u0165 a vymaza\u0165 moje d\xE1ta"
+    - rid: 7277200763454488608
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vymaza\u0165 v\u0161etko? Stla\u010Dte znova"
+    - rid: 7277200763454488609
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zvo\u013Ete in\xFA prez\xFDvku"
+    - rid: 7277200763454488610
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nahl\xE1si\u0165 prez\xFDvku"
+    - rid: 7277200763454488611
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Je t\xE1to prez\xFDvka ur\xE1\u017Eliv\xE1? Teraz v\xE1m zmizne a my ju pos\xFAdime."
+    - rid: 7277200763454488612
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nahl\xE1si\u0165"
+    - rid: 7277200763454488613
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vyberte hr\xE1\u010Da a nahl\xE1ste jeho prez\xFDvku."

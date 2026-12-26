@@ -46,6 +46,15 @@ namespace ScrambledNet.Core
             counts.Insert(~index, 1);
         }
 
+        public void Remove(int value)
+        {
+            int index = values.BinarySearch(value);
+            if (index < 0 || --counts[index] > 0)
+                return;
+            values.RemoveAt(index);
+            counts.RemoveAt(index);
+        }
+
         public bool Contains(int value) => values.BinarySearch(value) >= 0;
 
         // The best place is 1. Equal results share a place.

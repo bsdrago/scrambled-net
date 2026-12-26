@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815341
   - rid: 7277200758906815342
   - rid: 7277200758906815343
+  - rid: 7277200763454488761
+  - rid: 7277200763454488762
+  - rid: 7277200763454488763
+  - rid: 7277200763454488764
+  - rid: 7277200763454488765
+  - rid: 7277200763454488766
+  - rid: 7277200763454488767
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Ovaj rezultat nije na ljestvici
+    - rid: 7277200763454488761
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Iza\u0111i i izbri\u0161i moje podatke"
+    - rid: 7277200763454488762
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Izbrisati sve? Pritisni ponovno
+    - rid: 7277200763454488763
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Odaberi drugi nadimak
+    - rid: 7277200763454488764
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Prijavi nadimak
+    - rid: 7277200763454488765
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Je li ovaj nadimak uvredljiv? Sada nestaje za tebe, a mi \u0107emo ga provjeriti."
+    - rid: 7277200763454488766
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Prijavi
+    - rid: 7277200763454488767
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Odaberi igra\u010Da za prijavu nadimka."

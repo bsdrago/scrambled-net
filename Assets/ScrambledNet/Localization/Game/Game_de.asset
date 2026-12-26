@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815281
   - rid: 7277200758906815282
   - rid: 7277200758906815283
+  - rid: 7277200763454488579
+  - rid: 7277200763454488580
+  - rid: 7277200763454488581
+  - rid: 7277200763454488582
+  - rid: 7277200763454488583
+  - rid: 7277200763454488584
+  - rid: 7277200763454488585
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dieses Ergebnis ist nicht in der Rangliste
+    - rid: 7277200763454488579
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Verlassen und Daten l\xF6schen"
+    - rid: 7277200763454488580
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Alles l\xF6schen? Nochmal dr\xFCcken"
+    - rid: 7277200763454488581
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "W\xE4hle einen anderen Namen"
+    - rid: 7277200763454488582
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Namen melden
+    - rid: 7277200763454488583
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ist dieser Name beleidigend? Er verschwindet jetzt f\xFCr dich, und wir pr\xFCfen ihn."
+    - rid: 7277200763454488584
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Melden
+    - rid: 7277200763454488585
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "W\xE4hle einen Spieler, um seinen Namen zu melden."

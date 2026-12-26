@@ -8,6 +8,7 @@
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
 using System;
+using System.Collections.Generic;
 using ScrambledNet.Core;
 
 namespace ScrambledNet.View
@@ -20,11 +21,16 @@ namespace ScrambledNet.View
     [Serializable]
     public sealed class RankingProfile
     {
+        const int MostHidden = 200;
+
         public RankingChoice choice;
         public string nickname = "";     // Empty shows "Player" and a number.
         public string country = "";      // Two letters of ISO 3166. Empty when hidden.
         public string player = "";       // Empty before the first login.
         public string refreshToken = "";
+        public bool isLeaving;           // The server has not been asked to erase everything yet.
+        public List<string> hiddenPlayers = new List<string>();      // The ones that this player reported.
+        public List<string> waitingReports = new List<string>();     // Player and board, still to be sent.
 
         public bool HasJoined => choice == RankingChoice.Join;
         public bool HasLogin => player != "" && refreshToken != "";
@@ -39,6 +45,34 @@ namespace ScrambledNet.View
                 country = "";
             player ??= "";
             refreshToken ??= "";
+            hiddenPlayers ??= new List<string>();
+            waitingReports ??= new List<string>();
+        }
+
+        public void Leave()
+        {
+            choice = RankingChoice.StayOut;
+            nickname = "";
+            country = "";
+            waitingReports.Clear();
+            isLeaving = HasLogin;
+        }
+
+        public void ForgetLogin()
+        {
+            player = "";
+            refreshToken = "";
+            isLeaving = false;
+        }
+
+        public void Report(string otherPlayer, string board)
+        {
+            if (hiddenPlayers.Contains(otherPlayer))
+                return;
+            hiddenPlayers.Add(otherPlayer);
+            if (hiddenPlayers.Count > MostHidden)
+                hiddenPlayers.RemoveAt(0);
+            waitingReports.Add($"{otherPlayer}|{board}");
         }
 
         // Four digits made from the anonymous code, so everyone sees the same number.

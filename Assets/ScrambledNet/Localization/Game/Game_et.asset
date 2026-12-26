@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815221
   - rid: 7277200758906815222
   - rid: 7277200758906815223
+  - rid: 7277200763454488719
+  - rid: 7277200763454488720
+  - rid: 7277200763454488721
+  - rid: 7277200763454488722
+  - rid: 7277200763454488723
+  - rid: 7277200763454488724
+  - rid: 7277200763454488725
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: See tulemus ei ole edetabelis
+    - rid: 7277200763454488719
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Lahku ja kustuta minu andmed
+    - rid: 7277200763454488720
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kustutada k\xF5ik? Vajuta uuesti"
+    - rid: 7277200763454488721
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vali teine h\xFC\xFCdnimi"
+    - rid: 7277200763454488722
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Teata h\xFC\xFCdnimest"
+    - rid: 7277200763454488723
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kas see h\xFC\xFCdnimi on solvav? See kaob sinu jaoks kohe ja me vaatame selle \xFCle."
+    - rid: 7277200763454488724
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Teata
+    - rid: 7277200763454488725
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vali m\xE4ngija, et h\xFC\xFCdnimest teatada."

@@ -34,6 +34,7 @@ namespace ScrambledNet.View
         Task<long?> reading;
         int readingDay;
         bool isSending;
+        bool mustRepeat;
 
         public RankingProfile Profile { get; }
 
@@ -83,30 +84,81 @@ namespace ScrambledNet.View
 
         public bool WasSent(int day, SkillLevel level) => current.day == day && current.WasSent(level);
 
+        // Everything that was sent is erased, now or when there is a connection.
+        public void Leave()
+        {
+            Profile.Leave();
+            SaveStore.WriteRankingProfile(Profile);
+            current.sentLevels = 0;     // Who joins again is a new player.
+            SaveStore.WriteDailySeed(current);
+            _ = SendResults();
+        }
+
+        public void Report(string player, int day, SkillLevel level)
+        {
+            Profile.Report(player, $"{day}-{(int)level}");
+            SaveStore.WriteRankingProfile(Profile);
+            _ = SendResults();
+        }
+
         // Tries again what could not be sent before.
         public async Task SendResults()
         {
-            if (client == null || !Profile.HasJoined || isSending)
+            mustRepeat = true;
+            if (client == null || isSending)
                 return;
             isSending = true;
             try
             {
-                DailySeed sending = current;
-                foreach (SkillLevel level in Enum.GetValues(typeof(SkillLevel)))
+                while (mustRepeat)
                 {
-                    SavedGame result = SaveStore.ReadDailyResult(sending.day, level);
-                    if (sending.WasSent(level) || !CanEnter(result))
-                        continue;
-                    if (await client.SendGame(result) == SendResult.Failed)
-                        return;
-                    sending.sentLevels |= 1 << (int)level;
-                    if (sending == current)
-                        SaveStore.WriteDailySeed(sending);
+                    mustRepeat = false;
+                    if (await EraseLogin())
+                        await SendAll();
                 }
             }
             finally
             {
                 isSending = false;
+            }
+        }
+
+        async Task<bool> EraseLogin()
+        {
+            if (!Profile.isLeaving)
+                return true;
+            if (!await client.EraseLogin())
+                return false;
+            Profile.ForgetLogin();
+            SaveStore.WriteRankingProfile(Profile);
+            return true;
+        }
+
+        // Stops at the first failure: without a connection, the others would fail too.
+        async Task SendAll()
+        {
+            DailySeed sending = current;
+            foreach (SkillLevel level in Enum.GetValues(typeof(SkillLevel)))
+            {
+                SavedGame result = SaveStore.ReadDailyResult(sending.day, level);
+                if (!Profile.HasJoined || sending.WasSent(level) || !CanEnter(result))
+                    continue;
+                if (await client.SendGame(result) == SendResult.Failed)
+                    return;
+                if (!Profile.HasJoined)
+                    return;
+                sending.sentLevels |= 1 << (int)level;
+                if (sending == current)
+                    SaveStore.WriteDailySeed(sending);
+            }
+            while (Profile.HasJoined && Profile.waitingReports.Count > 0)
+            {
+                string report = Profile.waitingReports[0];
+                string[] parts = report.Split('|');
+                if (parts.Length == 2 && await client.SendReport(parts[0], parts[1]) == SendResult.Failed)
+                    return;
+                Profile.waitingReports.Remove(report);
+                SaveStore.WriteRankingProfile(Profile);
             }
         }
 

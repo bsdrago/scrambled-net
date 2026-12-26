@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815311
   - rid: 7277200758906815312
   - rid: 7277200758906815313
+  - rid: 7277200763454488747
+  - rid: 7277200763454488748
+  - rid: 7277200763454488749
+  - rid: 7277200763454488750
+  - rid: 7277200763454488751
+  - rid: 7277200763454488752
+  - rid: 7277200763454488753
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Este resultado n\xE3o entrou no ranking"
+    - rid: 7277200763454488747
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Sair e apagar meus dados
+    - rid: 7277200763454488748
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Apagar tudo? Aperte de novo
+    - rid: 7277200763454488749
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Escolha outro apelido
+    - rid: 7277200763454488750
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Denunciar apelido
+    - rid: 7277200763454488751
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Este apelido \xE9 ofensivo? Ele some para voc\xEA agora, e n\xF3s vamos avaliar."
+    - rid: 7277200763454488752
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Denunciar
+    - rid: 7277200763454488753
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Toque em um jogador para denunciar o apelido.

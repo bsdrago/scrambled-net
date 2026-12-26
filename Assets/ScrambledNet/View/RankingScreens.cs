@@ -29,6 +29,7 @@ namespace ScrambledNet.View
         const int CheckLimit = 6;
 
         readonly string countryFile;
+        readonly NicknameFilter filter;
         readonly GameScreens screens;
         readonly LocalizedString statusText = new LocalizedString();
         readonly StringVariable place = new StringVariable();
@@ -42,10 +43,14 @@ namespace ScrambledNet.View
         SkillLevel level;
         bool isByTime;
         OnlineLeaderboard board;
+        int boardDay;
+        string reported;
+        bool isErasing;
         int visit;                           // Changes when the answer on its way is no longer wanted.
 
-        public RankingScreens(GameScreens screens, string countryFile)
+        public RankingScreens(GameScreens screens, string countryFile, string blockedWords)
         {
+            filter = new NicknameFilter(blockedWords);
             this.screens = screens;
             this.countryFile = countryFile;
             statusText.LocalVariables.Add(place, "place");
@@ -74,7 +79,9 @@ namespace ScrambledNet.View
 
             OnClick("join-country", ShowCountries);
             OnClick("join-yes", Join);
-            OnClick("join-no", StayOut);
+            OnClick("join-no", Leave);
+            OnClick("report-send", SendReport);
+            OnClick("report-back", CloseReport);
             OnClick("join-back", CloseJoin);
             OnClick("countries-back", CloseCountries);
             OnClick("ranking-profile", ShowJoin);
@@ -106,6 +113,8 @@ namespace ScrambledNet.View
             if (profile.choice == RankingChoice.NotAsked && countries.Contains(DeviceRegion.Find()))
                 chosenCountry = DeviceRegion.Find();
             root.Q<TextField>("join-nickname").SetValueWithoutNotify(profile.nickname);
+            SetWarning(false);
+            AskToErase(false);
             RefreshJoin();
             screens.Show(ScreenId.Join);
         }
@@ -126,20 +135,54 @@ namespace ScrambledNet.View
 
         void Join()
         {
+            string nickname = Nickname.Clean(root.Q<TextField>("join-nickname").value);
+            SetWarning(filter.IsOffensive(nickname));
+            if (filter.IsOffensive(nickname))
+                return;
+
             RankingProfile profile = Ranking.Profile;
             profile.choice = RankingChoice.Join;
-            profile.nickname = Nickname.Clean(root.Q<TextField>("join-nickname").value);
+            profile.nickname = nickname;
             profile.country = chosenCountry;
             SaveStore.WriteRankingProfile(profile);
             ShowLeaderboard(level);
         }
 
-        void StayOut()
+        void SetWarning(bool isVisible) => root.Q("join-warning").EnableInClassList("hidden", !isVisible);
+
+        // For who is in the ranking there is no way back, so the first press only asks.
+        void Leave()
         {
-            Ranking.Profile.choice = RankingChoice.StayOut;
-            SaveStore.WriteRankingProfile(Ranking.Profile);
+            if (Ranking.Profile.HasJoined && !isErasing)
+            {
+                AskToErase(true);
+                return;
+            }
+            Ranking.Leave();
             CloseJoin();
         }
+
+        void AskToErase(bool isAsking)
+        {
+            isErasing = isAsking;
+            SetText(root.Q<Button>("join-no"), !Ranking.Profile.HasJoined ? "ranking.leave"
+                : isAsking ? "ranking.erase.confirm" : "ranking.erase");
+        }
+
+        void ShowReport(OnlineEntry entry)
+        {
+            reported = entry.player;
+            root.Q<Label>("report-name").text = Nickname.Clean(entry.nickname);
+            screens.Show(ScreenId.Report);
+        }
+
+        void SendReport()
+        {
+            Ranking.Report(reported, boardDay, level);
+            CloseReport();
+        }
+
+        public void CloseReport() => ShowLeaderboard(level);
 
         public void CloseJoin()
         {
@@ -232,6 +275,7 @@ namespace ScrambledNet.View
                 if (!IsWanted(thisVisit))
                     return;
                 board = answer;
+                boardDay = day;
                 root.Q<Label>("ranking-status").visible = true;
                 if (!RefreshLeaderboard())
                     return;
@@ -270,6 +314,15 @@ namespace ScrambledNet.View
                 list.Add(row);
                 if (entries[i].player == Ranking.Profile.player)
                     mine = row;
+            }
+            if (list.Q(null, "ranking-other") != null)
+            {
+                var hint = new Label();
+                hint.AddToClassList("ranking-hint");
+                var text = new LocalizedString();
+                text.SetReference(Table, "report.hint");
+                hint.SetBinding("text", text);
+                list.Add(hint);
             }
             if (mine != null)
                 list.schedule.Execute(() => list.ScrollTo(mine)).StartingIn(50);
@@ -323,7 +376,13 @@ namespace ScrambledNet.View
             var person = new VisualElement();
             person.AddToClassList("ranking-person");
             string name = Nickname.Clean(entry.nickname);
-            AddLabel(person, CanShow(name) ? name : GetPlayerName(entry.player), "ranking-name");
+            bool hasName = CanShow(name) && !Ranking.Profile.hiddenPlayers.Contains(entry.player);
+            AddLabel(person, hasName ? name : GetPlayerName(entry.player), "ranking-name");
+            if (hasName && entry.player != Ranking.Profile.player)
+            {
+                row.AddToClassList("ranking-other");
+                row.AddManipulator(new Clickable(() => ShowReport(entry)));
+            }
             string country = countries.Find(entry.country);
             if (country != "")
                 AddLabel(person, country, "ranking-country");

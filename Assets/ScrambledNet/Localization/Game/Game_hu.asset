@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906814861
   - rid: 7277200758906814862
   - rid: 7277200758906814863
+  - rid: 7277200763454488635
+  - rid: 7277200763454488636
+  - rid: 7277200763454488637
+  - rid: 7277200763454488638
+  - rid: 7277200763454488639
+  - rid: 7277200763454488640
+  - rid: 7277200763454488641
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ez az eredm\xE9ny nincs a ranglist\xE1n"
+    - rid: 7277200763454488635
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kil\xE9p\xE9s \xE9s adataim t\xF6rl\xE9se"
+    - rid: 7277200763454488636
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mindent t\xF6r\xF6l? Nyomja meg \xFAjra"
+    - rid: 7277200763454488637
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE1lasszon m\xE1sik becenevet"
+    - rid: 7277200763454488638
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Becen\xE9v jelent\xE9se"
+    - rid: 7277200763454488639
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\xE9rt\u0151 ez a becen\xE9v? \xD6nn\xE9l most elt\u0171nik, mi pedig megvizsg\xE1ljuk."
+    - rid: 7277200763454488640
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jelent\xE9s"
+    - rid: 7277200763454488641
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE1lasszon egy j\xE1t\xE9kost a becen\xE9v jelent\xE9s\xE9hez."

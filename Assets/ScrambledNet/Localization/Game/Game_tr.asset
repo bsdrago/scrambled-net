@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815161
   - rid: 7277200758906815162
   - rid: 7277200758906815163
+  - rid: 7277200763454488586
+  - rid: 7277200763454488587
+  - rid: 7277200763454488588
+  - rid: 7277200763454488589
+  - rid: 7277200763454488590
+  - rid: 7277200763454488591
+  - rid: 7277200763454488592
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Bu sonu\xE7 s\u0131ralamaya girmedi"
+    - rid: 7277200763454488586
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ayr\u0131l ve verilerimi sil"
+    - rid: 7277200763454488587
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Hepsi silinsin mi? Tekrar bas
+    - rid: 7277200763454488588
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ba\u015Fka bir takma ad se\xE7"
+    - rid: 7277200763454488589
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Takma ad\u0131 bildir"
+    - rid: 7277200763454488590
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bu takma ad rahats\u0131z edici mi? \u015Eimdi senin i\xE7in kaybolur, biz de inceleriz."
+    - rid: 7277200763454488591
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Bildir
+    - rid: 7277200763454488592
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Takma ad\u0131 bildirmek i\xE7in bir oyuncu se\xE7."

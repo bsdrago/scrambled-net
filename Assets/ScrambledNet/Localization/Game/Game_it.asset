@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815191
   - rid: 7277200758906815192
   - rid: 7277200758906815193
+  - rid: 7277200763454488705
+  - rid: 7277200763454488706
+  - rid: 7277200763454488707
+  - rid: 7277200763454488708
+  - rid: 7277200763454488709
+  - rid: 7277200763454488710
+  - rid: 7277200763454488711
   references:
     version: 2
     RefIds:
@@ -1245,3 +1252,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Questo risultato non \xE8 in classifica"
+    - rid: 7277200763454488705
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Esci e cancella i miei dati
+    - rid: 7277200763454488706
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Cancellare tutto? Premi ancora
+    - rid: 7277200763454488707
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Scegli un altro nickname
+    - rid: 7277200763454488708
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Segnala nickname
+    - rid: 7277200763454488709
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Questo nickname \xE8 offensivo? Ora sparisce per te, e noi lo esamineremo."
+    - rid: 7277200763454488710
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Segnala
+    - rid: 7277200763454488711
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Seleziona un giocatore per segnalare il nickname.

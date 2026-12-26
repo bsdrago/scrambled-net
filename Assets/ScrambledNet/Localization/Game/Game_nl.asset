@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815131
   - rid: 7277200758906815132
   - rid: 7277200758906815133
+  - rid: 7277200758906815484
+  - rid: 7277200758906815485
+  - rid: 7277200758906815486
+  - rid: 7277200758906815487
+  - rid: 7277200763454488576
+  - rid: 7277200763454488577
+  - rid: 7277200763454488578
   references:
     version: 2
     RefIds:
@@ -1247,3 +1254,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Dit resultaat staat niet in de ranglijst
+    - rid: 7277200758906815484
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Stoppen en mijn gegevens wissen
+    - rid: 7277200758906815485
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Alles wissen? Druk nog eens
+    - rid: 7277200758906815486
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Kies een andere bijnaam
+    - rid: 7277200758906815487
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Bijnaam melden
+    - rid: 7277200763454488576
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Is deze bijnaam beledigend? Hij verdwijnt nu voor jou, en wij bekijken hem.
+    - rid: 7277200763454488577
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Melden
+    - rid: 7277200763454488578
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Kies een speler om de bijnaam te melden.

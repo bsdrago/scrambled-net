@@ -22,6 +22,28 @@ service cloud.firestore {
         && isSubmission(request.resource.data);
     }
 
+    // A player says that the name of another is offensive, once for each one. A person decides.
+    match /reports/{id} {
+      allow create: if request.auth != null && isReport(id, request.resource.data);
+    }
+
+    // Who leaves the ranking asks here to have everything erased. Asking again is fine.
+    match /removals/{player} {
+      allow create, update: if request.auth != null
+        && player == request.auth.uid
+        && request.resource.data.keys().hasOnly(['receivedAt'])
+        && request.resource.data.receivedAt == request.time;
+    }
+
+    function isReport(id, data) {
+      return data.keys().hasOnly(['player', 'board', 'receivedAt'])
+        && data.player is string && data.player.matches('[A-Za-z0-9_-]{1,128}')
+        && data.player != request.auth.uid
+        && id == request.auth.uid + '-' + data.player
+        && data.board is string && data.board.matches('[0-9]{8}-[0-4]')
+        && data.receivedAt == request.time;
+    }
+
     // The server accepts a game until one hour after its day.
     function isMyGameOf(id, time) {
       return id.matches(request.auth.uid + '-' + dayOf(time) + '-[0-4]')

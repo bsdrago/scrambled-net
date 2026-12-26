@@ -777,6 +777,41 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924495712407158784
+    m_Key: ranking.erase
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924495712407158785
+    m_Key: ranking.erase.confirm
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924495712407158786
+    m_Key: ranking.blocked
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924495712407158787
+    m_Key: report.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924495712407158788
+    m_Key: report.text
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924495712407158789
+    m_Key: report.send
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924495712407158790
+    m_Key: report.hint
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

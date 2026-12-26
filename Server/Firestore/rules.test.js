@@ -38,6 +38,7 @@ beforeEach(async () => {
     await setDoc(doc(database, 'leaderboards', `${today()}-0`), { day: 1 });
     await setDoc(doc(database, 'results', 'r'), { clicks: 1 });
     await setDoc(doc(database, 'refused', 'r'), { reason: 'x' });
+    await setDoc(doc(database, 'reviews', 'ana'), { hide: true });
   });
 });
 
@@ -56,18 +57,20 @@ test('who did not sign in reads and sends nothing', async () => {
 });
 
 test('nobody lists a collection', async () => {
-  for (const name of ['seeds', 'leaderboards', 'queue', 'results', 'refused', 'other'])
+  for (const name of ['seeds', 'leaderboards', 'queue', 'results', 'refused', 'reports', 'reviews', 'removals', 'other'])
     await assertFails(getDocs(collection(ana, name)));
 });
 
 test('nobody writes what belongs to the server', async () => {
-  for (const [name, id] of [['seeds', today()], ['leaderboards', `${today()}-0`], ['results', 'r'], ['refused', 'r']]) {
+  for (const [name, id] of [['seeds', today()], ['leaderboards', `${today()}-0`], ['results', 'r'], ['refused', 'r'],
+    ['reviews', 'ana']]) {
     await assertFails(setDoc(doc(ana, name, id), { seed: 1 }));
     await assertFails(setDoc(doc(ana, name, 'new'), { seed: 1 }));
     await assertFails(deleteDoc(doc(ana, name, id)));
   }
   await assertFails(getDoc(doc(ana, 'results', 'r')));
   await assertFails(getDoc(doc(ana, 'refused', 'r')));
+  await assertFails(getDoc(doc(ana, 'reviews', 'ana')));
 });
 
 test('a player sends one game of each level', async () => {
@@ -116,4 +119,38 @@ test('strange games are refused', async () => {
     await assertFails(send(ana, id, game(changes)));
   await assertFails(send(ana, id, { player: 'ana', receivedAt: serverTimestamp() }));
   await assertSucceeds(send(ana, id, game({ game: 'x'.repeat(262144) })));
+});
+
+const report = changes => ({ player: 'bia', board: `${today()}-0`, receivedAt: serverTimestamp(), ...changes });
+
+test('a player reports another one once', async () => {
+  const mine = doc(ana, 'reports', 'ana-bia');
+  await assertSucceeds(setDoc(mine, report()));
+  await assertFails(setDoc(mine, report()));
+  await assertFails(deleteDoc(mine));
+  await assertFails(getDoc(mine));
+});
+
+test('strange reports are refused', async () => {
+  await assertFails(setDoc(doc(visitor, 'reports', 'ana-bia'), report()));
+  await assertFails(setDoc(doc(ana, 'reports', 'caio-bia'), report()));
+  await assertFails(setDoc(doc(ana, 'reports', 'ana-caio'), report()));
+  await assertFails(setDoc(doc(ana, 'reports', 'ana-ana'), report({ player: 'ana' })));
+  await assertFails(setDoc(doc(ana, 'reports', 'ana-b.a'), report({ player: 'b.a' })));
+  for (const changes of [{ extra: 1 }, { board: 'x' }, { board: `${today()}-5` }, { board: 5 }, { player: 5 },
+    { receivedAt: Timestamp.fromMillis(Date.now() - HOUR) }])
+    await assertFails(setDoc(doc(ana, 'reports', 'ana-bia'), report(changes)));
+});
+
+test('a player asks to be erased, and nobody asks for another', async () => {
+  const mine = doc(ana, 'removals', 'ana');
+  const request = { receivedAt: serverTimestamp() };
+  await assertFails(setDoc(doc(bia, 'removals', 'ana'), request));
+  await assertFails(setDoc(doc(visitor, 'removals', 'ana'), request));
+  await assertFails(setDoc(mine, { ...request, extra: 1 }));
+  await assertFails(setDoc(mine, { receivedAt: 'now' }));
+  await assertSucceeds(setDoc(mine, request));
+  await assertSucceeds(setDoc(mine, request));
+  await assertFails(deleteDoc(mine));
+  await assertFails(getDoc(mine));
 });

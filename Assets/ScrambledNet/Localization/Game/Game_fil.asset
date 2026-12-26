@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815071
   - rid: 7277200758906815072
   - rid: 7277200758906815073
+  - rid: 7277200763454488691
+  - rid: 7277200763454488692
+  - rid: 7277200763454488693
+  - rid: 7277200763454488694
+  - rid: 7277200763454488695
+  - rid: 7277200763454488696
+  - rid: 7277200763454488697
   references:
     version: 2
     RefIds:
@@ -1247,3 +1254,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Hindi napasama sa ranking ang resultang ito
+    - rid: 7277200763454488691
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Umalis at burahin ang data ko
+    - rid: 7277200763454488692
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Burahin lahat? Pindutin muli
+    - rid: 7277200763454488693
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Pumili ng ibang palayaw
+    - rid: 7277200763454488694
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: I-report ang palayaw
+    - rid: 7277200763454488695
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Nakakasakit ba ang palayaw na ito? Mawawala na ito para sa iyo, at susuriin namin ito.
+    - rid: 7277200763454488696
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: I-report
+    - rid: 7277200763454488697
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Pumili ng manlalaro para i-report ang palayaw.

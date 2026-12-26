@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906814951
   - rid: 7277200758906814952
   - rid: 7277200758906814953
+  - rid: 7277200758906815435
+  - rid: 7277200758906815436
+  - rid: 7277200758906815437
+  - rid: 7277200758906815438
+  - rid: 7277200758906815439
+  - rid: 7277200758906815440
+  - rid: 7277200758906815441
   references:
     version: 2
     RefIds:
@@ -1247,3 +1254,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Hasil ini tidak masuk peringkat
+    - rid: 7277200758906815435
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Keluar dan hapus data saya
+    - rid: 7277200758906815436
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Hapus semua? Tekan lagi
+    - rid: 7277200758906815437
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Pilih nama lain
+    - rid: 7277200758906815438
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Laporkan nama
+    - rid: 7277200758906815439
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Apakah nama ini menyinggung? Nama ini hilang untukmu sekarang, dan kami akan meninjaunya.
+    - rid: 7277200758906815440
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Laporkan
+    - rid: 7277200758906815441
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Pilih pemain untuk melaporkan namanya.

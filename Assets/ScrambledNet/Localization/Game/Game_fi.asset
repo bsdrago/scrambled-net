@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815011
   - rid: 7277200758906815012
   - rid: 7277200758906815013
+  - rid: 7277200758906815449
+  - rid: 7277200758906815450
+  - rid: 7277200758906815451
+  - rid: 7277200758906815452
+  - rid: 7277200758906815453
+  - rid: 7277200758906815454
+  - rid: 7277200758906815455
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "T\xE4m\xE4 tulos ei ole tulostaululla"
+    - rid: 7277200758906815449
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Poistu ja poista tietoni
+    - rid: 7277200758906815450
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Poistetaanko kaikki? Paina uudelleen
+    - rid: 7277200758906815451
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Valitse toinen nimimerkki
+    - rid: 7277200758906815452
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ilmoita nimimerkist\xE4"
+    - rid: 7277200758906815453
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: Onko nimimerkki loukkaava? Se katoaa sinulta nyt, ja me tarkistamme sen.
+    - rid: 7277200758906815454
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Ilmoita
+    - rid: 7277200758906815455
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Valitse pelaaja ilmoittaaksesi nimimerkist\xE4."

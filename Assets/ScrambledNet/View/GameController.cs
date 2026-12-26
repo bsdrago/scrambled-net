@@ -224,6 +224,8 @@ namespace ScrambledNet.View
                 screens.CloseJoin();
             else if (screens.Current == ScreenId.Countries)
                 screens.CloseCountries();
+            else if (screens.Current == ScreenId.Report)
+                screens.CloseReport();
             else if (screens.Current is ScreenId.History or ScreenId.Ranking)
                 screens.ShowDaily();
             else if (!screens.IsOpen || screens.Current == ScreenId.About

@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906814831
   - rid: 7277200758906814832
   - rid: 7277200758906814833
+  - rid: 7277200763454488621
+  - rid: 7277200763454488622
+  - rid: 7277200763454488623
+  - rid: 7277200763454488624
+  - rid: 7277200763454488625
+  - rid: 7277200763454488626
+  - rid: 7277200763454488627
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\u0160is rezult\u0101ts nav iek\u013Cauts rang\u0101"
+    - rid: 7277200763454488621
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Iziet un dz\u0113st manus datus"
+    - rid: 7277200763454488622
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dz\u0113st visu? Nospied v\u0113lreiz"
+    - rid: 7277200763454488623
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "Izv\u0113lies citu segv\u0101rdu"
+    - rid: 7277200763454488624
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zi\u0146ot par segv\u0101rdu"
+    - rid: 7277200763454488625
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vai \u0161is segv\u0101rds ir aizskaro\u0161s? Tev tas tagad pazud\u012Bs, un m\u0113s to p\u0101rbaud\u012Bsim."
+    - rid: 7277200763454488626
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zi\u0146ot"
+    - rid: 7277200763454488627
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Izv\u0113lies sp\u0113l\u0113t\u0101ju, lai zi\u0146otu par segv\u0101rdu."

@@ -12,10 +12,11 @@ using ScrambledNet.Core;
 
 namespace ScrambledNet.Server;
 
-public sealed record JobReport(int Accepted, int Refused, int Failed);
+public sealed record JobReport(int Accepted, int Refused, int Failed, int Reported = 0, int Hidden = 0, int Removed = 0);
 
 /// <summary>
-/// One visit to the ranking: publishes the seed of the day, checks what arrived, and leaves.
+/// One visit to the ranking: publishes the seed of the day, checks what arrived, takes care of the
+/// reports and of who wants to leave, and ends.
 /// </summary>
 public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<string> log)
 {
@@ -26,16 +27,17 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
     static readonly TimeSpan Budget = TimeSpan.FromSeconds(90);
 
     readonly Dictionary<int, long?> seeds = [];
+    long start;
 
     public JobReport Run()
     {
-        long start = clock.GetTimestamp();
+        start = clock.GetTimestamp();
         PublishSeed();
 
         int accepted = 0, refused = 0, failed = 0;
         foreach (Submission submission in store.ReadQueue(BatchSize))
         {
-            if (clock.GetElapsedTime(start) > Budget)
+            if (IsLate)
                 break;
 
             Refusal reason;
@@ -69,7 +71,68 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
             store.Remove(submission);     // The last step: until here, the next visit would repeat all.
             accepted++;
         }
-        return new JobReport(accepted, refused, failed);
+
+        // After the queue: a game that a stopped visit left half done is complete by now.
+        return new JobReport(accepted, refused, failed, ReviewReports(), HideNames(), RemovePlayers());
+    }
+
+    bool IsLate => clock.GetElapsedTime(start) > Budget;
+
+    int ReviewReports()
+    {
+        int count = 0;
+        foreach (Report report in store.ReadReports(BatchSize))
+        {
+            if (IsLate)
+                break;
+
+            // The name comes from the leaderboard, because a report can say anything.
+            string? name = store.ReadLeaderboard(report.Day, report.Level).FindName(report.Player);
+            Review? review = null;
+            if (name != null)
+            {
+                review = store.FindReview(report.Player) ?? new Review(report.Player, name, 0);
+                review = review with { Nickname = name, Reports = review.Reports + 1 };
+                count++;
+            }
+            store.CloseReport(report, review);
+        }
+        return count;
+    }
+
+    int HideNames()
+    {
+        int count = 0;
+        foreach (Review review in store.ReadDecisions(BatchSize))
+        {
+            foreach (Result result in store.FindResults(review.Player))
+            {
+                if (IsLate)
+                    return count;
+                Change(result, leaderboard => leaderboard.HideName(review.Player));
+            }
+            store.MarkHidden(review);
+            count++;
+        }
+        return count;
+    }
+
+    int RemovePlayers()
+    {
+        int count = 0;
+        foreach (string player in store.ReadRemovals(BatchSize))
+        {
+            foreach (Result result in store.FindResults(player))
+            {
+                if (IsLate)
+                    return count;
+                Change(result, leaderboard => leaderboard.Remove(result));
+                store.RemoveResult(result);
+            }
+            store.RemovePlayer(player);
+            count++;
+        }
+        return count;
     }
 
     // The seed does not exist before its day, so nobody can see it or practice.
@@ -89,8 +152,15 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
 
     void Publish(Result result)
     {
+        if (result.Nickname != null && store.FindReview(result.Player) is { Hide: true })
+            result = result with { Nickname = null };
+        Change(result, leaderboard => leaderboard.Add(result));
+    }
+
+    void Change(Result result, Action<Leaderboard> change)
+    {
         Leaderboard leaderboard = store.ReadLeaderboard(result.Day, result.Level);
-        leaderboard.Add(result);
+        change(leaderboard);
         store.WriteLeaderboard(leaderboard);
     }
 }

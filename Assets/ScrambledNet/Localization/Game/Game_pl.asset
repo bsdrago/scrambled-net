@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906814936
   - rid: 7277200758906814937
   - rid: 7277200758906814938
+  - rid: 7277200758906815428
+  - rid: 7277200758906815429
+  - rid: 7277200758906815430
+  - rid: 7277200758906815431
+  - rid: 7277200758906815432
+  - rid: 7277200758906815433
+  - rid: 7277200758906815434
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ten wynik nie wszed\u0142 do rankingu"
+    - rid: 7277200758906815428
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wyjd\u017A i usu\u0144 moje dane"
+    - rid: 7277200758906815429
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Usun\u0105\u0107 wszystko? Naci\u015Bnij ponownie"
+    - rid: 7277200758906815430
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Wybierz inny nick
+    - rid: 7277200758906815431
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zg\u0142o\u015B nick"
+    - rid: 7277200758906815432
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Czy ten nick jest obra\u017Aliwy? Zniknie teraz dla ciebie, a my go sprawdzimy."
+    - rid: 7277200758906815433
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zg\u0142o\u015B"
+    - rid: 7277200758906815434
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wybierz gracza, aby zg\u0142osi\u0107 jego nick."

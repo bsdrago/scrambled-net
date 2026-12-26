@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815356
   - rid: 7277200758906815357
   - rid: 7277200758906815358
+  - rid: 7277200763454488768
+  - rid: 7277200763454488769
+  - rid: 7277200763454488770
+  - rid: 7277200763454488771
+  - rid: 7277200763454488772
+  - rid: 7277200763454488773
+  - rid: 7277200763454488774
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Resultatet kom inte med p\xE5 topplistan"
+    - rid: 7277200763454488768
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "L\xE4mna och radera mina data"
+    - rid: 7277200763454488769
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Radera allt? Tryck igen
+    - rid: 7277200763454488770
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4lj ett annat smeknamn"
+    - rid: 7277200763454488771
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Anm\xE4l smeknamn"
+    - rid: 7277200763454488772
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4r smeknamnet kr\xE4nkande? Det f\xF6rsvinner f\xF6r dig nu, och vi granskar det."
+    - rid: 7277200763454488773
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Anm\xE4l"
+    - rid: 7277200763454488774
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE4lj en spelare f\xF6r att anm\xE4la smeknamnet."

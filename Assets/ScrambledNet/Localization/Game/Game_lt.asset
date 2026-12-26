@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815206
   - rid: 7277200758906815207
   - rid: 7277200758906815208
+  - rid: 7277200763454488712
+  - rid: 7277200763454488713
+  - rid: 7277200763454488714
+  - rid: 7277200763454488715
+  - rid: 7277200763454488716
+  - rid: 7277200763454488717
+  - rid: 7277200763454488718
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\u0160is rezultatas nepateko \u012F reiting\u0105"
+    - rid: 7277200763454488712
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161eiti ir i\u0161trinti mano duomenis"
+    - rid: 7277200763454488713
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161trinti visk\u0105? Paspausk dar kart\u0105"
+    - rid: 7277200763454488714
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirink kit\u0105 slapyvard\u012F"
+    - rid: 7277200763454488715
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: "Prane\u0161ti apie slapyvard\u012F"
+    - rid: 7277200763454488716
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ar \u0161is slapyvardis \u012F\u017Eeid\u017Eia? Dabar jis tau dings, o mes j\u012F per\u017Ei\u016Br\u0117sime."
+    - rid: 7277200763454488717
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: "Prane\u0161ti"
+    - rid: 7277200763454488718
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pasirink \u017Eaid\u0117j\u0105, kad prane\u0161tum apie slapyvard\u012F."

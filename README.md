@@ -54,6 +54,8 @@ dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
 
 `Server/Firestore` has the access rules of the database, with tests that run in the local emulator (`npm install` and `npm test`, with Node 24 and Java 25). The app connects to it with its own small REST client, and only when `Assets/ScrambledNet/View/Resources/ranking.json` exists, with the `project` and the `key` of a Firebase project. That file is not in the repository: without it the game never uses the network, and the daily board comes from the date. `npm run test:server` runs the tests of the server there too; without the emulator, the ones that need it are skipped.
 
+Nicknames with words from `Assets/ScrambledNet/View/BlockedWords.txt` do not appear in the ranking (that file has offensive words, because it exists to keep them out; corrections are welcome). The reports of the players become documents in `reviews`, and only a person decides: when that person changes `hide` to `true`, the next visit of the server hides the nicknames of that player. Who leaves the ranking has the games, the results, the reports and the login erased.
+
 ## Português
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows, Linux e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
@@ -105,3 +107,5 @@ dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
 ```
 
 `Server/Firestore` tem as regras de acesso do banco de dados, com testes que rodam no emulador local (`npm install` e `npm test`, com Node 24 e Java 25). O aplicativo se conecta a ele com um pequeno cliente REST próprio, e só quando existe `Assets/ScrambledNet/View/Resources/ranking.json`, com o `project` e a `key` de um projeto do Firebase. Esse arquivo não está no repositório: sem ele, o jogo nunca usa a rede, e o tabuleiro do dia vem da data. `npm run test:server` roda lá também os testes do servidor; sem o emulador, os que precisam dele são pulados.
+
+Apelidos com palavras de `Assets/ScrambledNet/View/BlockedWords.txt` não aparecem no ranking (esse arquivo tem palavras ofensivas, porque existe para barrá-las; correções são bem-vindas). As denúncias dos jogadores viram documentos em `reviews`, e só uma pessoa decide: quando ela muda `hide` para `true`, a visita seguinte do servidor esconde os apelidos daquele jogador. Quem sai do ranking tem as partidas, os resultados, as denúncias e o login apagados.

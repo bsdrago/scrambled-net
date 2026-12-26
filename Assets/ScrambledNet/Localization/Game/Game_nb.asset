@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815386
   - rid: 7277200758906815387
   - rid: 7277200758906815388
+  - rid: 7277200763454488614
+  - rid: 7277200763454488615
+  - rid: 7277200763454488616
+  - rid: 7277200763454488617
+  - rid: 7277200763454488618
+  - rid: 7277200763454488619
+  - rid: 7277200763454488620
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Resultatet kom ikke med p\xE5 ranglisten"
+    - rid: 7277200763454488614
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Forlat og slett mine data
+    - rid: 7277200763454488615
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Slette alt? Trykk igjen
+    - rid: 7277200763454488616
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Velg et annet kallenavn
+    - rid: 7277200763454488617
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Rapporter kallenavn
+    - rid: 7277200763454488618
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Er kallenavnet st\xF8tende? Det forsvinner for deg n\xE5, og vi ser p\xE5 det."
+    - rid: 7277200763454488619
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Rapporter
+    - rid: 7277200763454488620
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: "Velg en spiller for \xE5 rapportere kallenavnet."

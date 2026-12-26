@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815236
   - rid: 7277200758906815237
   - rid: 7277200758906815238
+  - rid: 7277200763454488726
+  - rid: 7277200763454488727
+  - rid: 7277200763454488728
+  - rid: 7277200763454488729
+  - rid: 7277200763454488730
+  - rid: 7277200763454488731
+  - rid: 7277200763454488732
   references:
     version: 2
     RefIds:
@@ -1236,3 +1243,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Aquest resultat no ha entrat a la classificaci\xF3"
+    - rid: 7277200763454488726
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: Surt i esborra les meves dades
+    - rid: 7277200763454488727
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: Esborrar-ho tot? Prem un altre cop
+    - rid: 7277200763454488728
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Tria un altre sobrenom
+    - rid: 7277200763454488729
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Denuncia el sobrenom
+    - rid: 7277200763454488730
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Aquest sobrenom \xE9s ofensiu? Ara desapareix per a tu, i el revisarem."
+    - rid: 7277200763454488731
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Denuncia
+    - rid: 7277200763454488732
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Selecciona un jugador per denunciar-ne el sobrenom.

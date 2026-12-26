@@ -22,38 +22,48 @@ public class RankingJobTests(bool isFirestore)
         public override DateTimeOffset GetUtcNow() => new(now);
     }
 
-    // Stops the program in the middle, like a computer that is turned off.
-    sealed class StoppingStore(IRankingStore store, int steps) : IRankingStore
+    // Passes everything on. The other two change only a part.
+    class PassingStore(IRankingStore store) : IRankingStore
     {
-        int left = steps;
-
-        T Step<T>(Func<T> action) => left-- > 0 ? action() : throw new OperationCanceledException();
+        protected virtual T Step<T>(Func<T> action) => action();
 
         void Step(Action action) => Step(() => { action(); return 0; });
 
-        public long? FindSeed(int day) => store.FindSeed(day);
+        public virtual long? FindSeed(int day) => store.FindSeed(day);
         public void AddSeed(int day, long seed) => store.AddSeed(day, seed);
         public IEnumerable<Submission> ReadQueue(int maximum) => store.ReadQueue(maximum);
         public Leaderboard ReadLeaderboard(int day, SkillLevel level) => store.ReadLeaderboard(day, level);
+        public IEnumerable<Report> ReadReports(int maximum) => store.ReadReports(maximum);
+        public Review? FindReview(string player) => store.FindReview(player);
+        public IEnumerable<Review> ReadDecisions(int maximum) => store.ReadDecisions(maximum);
+        public IEnumerable<string> ReadRemovals(int maximum) => store.ReadRemovals(maximum);
+        public IReadOnlyList<Result> FindResults(string player) => store.FindResults(player);
         public bool AddResult(Result result) => Step(() => store.AddResult(result));
         public void WriteLeaderboard(Leaderboard leaderboard) => Step(() => store.WriteLeaderboard(leaderboard));
         public void Remove(Submission submission) => Step(() => store.Remove(submission));
         public void Refuse(Submission submission, Refusal reason) => Step(() => store.Refuse(submission, reason));
         public void CountFailure(Submission submission) => Step(() => store.CountFailure(submission));
+        public void CloseReport(Report report, Review? review) => Step(() => store.CloseReport(report, review));
+        public void MarkHidden(Review review) => Step(() => store.MarkHidden(review));
+        public void RemoveResult(Result result) => Step(() => store.RemoveResult(result));
+        public void RemovePlayer(string player) => Step(() => store.RemovePlayer(player));
+    }
+
+    // Stops the program in the middle, like a computer that is turned off.
+    sealed class StoppingStore(IRankingStore store, int steps) : PassingStore(store)
+    {
+        int left = steps;
+
+        protected override T Step<T>(Func<T> action) => left-- > 0 ? action() : throw new OperationCanceledException();
     }
 
     // One game makes the checker itself fail, and not only refuse.
-    sealed class BrokenSeedStore(IRankingStore store) : IRankingStore
+    sealed class BrokenSeedStore(IRankingStore store) : PassingStore(store)
     {
-        public long? FindSeed(int day) => day == TestGames.Day ? store.FindSeed(day) : throw new InvalidOperationException();
-        public void AddSeed(int day, long seed) => store.AddSeed(day, seed);
-        public IEnumerable<Submission> ReadQueue(int maximum) => store.ReadQueue(maximum);
-        public Leaderboard ReadLeaderboard(int day, SkillLevel level) => store.ReadLeaderboard(day, level);
-        public bool AddResult(Result result) => store.AddResult(result);
-        public void WriteLeaderboard(Leaderboard leaderboard) => store.WriteLeaderboard(leaderboard);
-        public void Remove(Submission submission) => store.Remove(submission);
-        public void Refuse(Submission submission, Refusal reason) => store.Refuse(submission, reason);
-        public void CountFailure(Submission submission) => store.CountFailure(submission);
+        public override long? FindSeed(int day)
+        {
+            return day == TestGames.Day ? base.FindSeed(day) : throw new InvalidOperationException();
+        }
     }
 
     ITestRanking ranking = null!;
@@ -222,5 +232,165 @@ public class RankingJobTests(bool isFirestore)
         foreach (string player in new[] { "first", "second", "third" })
             leaderboard.Add(new Result(TestGames.Day, SkillLevel.Novice, player, null, 30, 20, player));
         Assert.That(Names(leaderboard.FewestClicks), Is.EqualTo("first,second,third"));
+    }
+
+    static readonly string Board = $"{TestGames.Day}-0";
+
+    void SendThree()
+    {
+        ranking.Send(TestGames.Send(TestGames.Play(), "ana", $"ana-{Board}"));
+        ranking.Send(TestGames.Send(TestGames.Play(wastedClicks: 4), "bia", $"bia-{Board}", TestGames.Noon.AddMinutes(1), "Bia"));
+        ranking.Send(TestGames.Send(TestGames.Play(SkillLevel.Normal), "bia", $"bia-{TestGames.Day}-1", TestGames.Noon.AddMinutes(2), "Bia"));
+    }
+
+    [Test]
+    public void OffensiveName_IsNotPublished()
+    {
+        ranking.Send(TestGames.Send(TestGames.Play(), nickname: "f.u.c.k"));
+        Assert.That(Run().Accepted, Is.EqualTo(1));
+        Assert.That(Read().FewestClicks.Single().Nickname, Is.Null);
+    }
+
+    [Test]
+    public void Reports_WaitForAPerson()
+    {
+        SendThree();
+        Run();
+        ranking.SendReport("ana", "bia", Board);
+        ranking.SendReport("caio", "bia", Board);
+        Assert.That(Run().Reported, Is.EqualTo(2));
+        Assert.That(store.FindReview("bia"), Is.EqualTo(new Review("bia", "Bia", 2)));
+        Assert.That(Read().FindName("bia"), Is.EqualTo("Bia"), "Reports alone hide nobody.");
+        Assert.That(store.ReadReports(9), Is.Empty);
+
+        ranking.HideNames("bia");
+        Assert.That(Run().Hidden, Is.EqualTo(1));
+        Assert.That(Read().FindName("bia") ?? Read(SkillLevel.Normal).FindName("bia"), Is.Null);
+        Assert.That(Read().FewestClicks, Has.Count.EqualTo(2), "The result stays.");
+        Assert.That(Read().FindName("ana"), Is.EqualTo("Ana"));
+        Assert.That(Run().Hidden, Is.Zero);
+
+        ranking.Send(TestGames.Send(TestGames.Play(SkillLevel.Expert), "bia", $"bia-{TestGames.Day}-2", nickname: "Other"));
+        Run();
+        Assert.That(Read(SkillLevel.Expert).FewestClicks.Single().Nickname, Is.Null, "Nor the next names.");
+    }
+
+    // Another report may arrive between the decision and the next visit.
+    [Test]
+    public void NewReport_KeepsTheDecision()
+    {
+        SendThree();
+        Run();
+        ranking.SendReport("ana", "bia", Board);
+        Run();
+        ranking.HideNames("bia");
+        ranking.SendReport("caio", "bia", Board);
+        Assert.That(Run().Hidden, Is.EqualTo(1));
+        Assert.That(Read().FindName("bia"), Is.Null);
+    }
+
+    [Test]
+    public void FalseReport_IsForgotten()
+    {
+        SendThree();
+        Run();
+        ranking.SendReport("ana", "nobody", Board);
+        ranking.SendReport("ana", "bia", "99999999-4");
+        Assert.That(Run().Reported, Is.Zero);
+        Assert.That(store.FindReview("nobody") ?? store.FindReview("bia"), Is.Null);
+        Assert.That(store.ReadReports(9), Is.Empty);
+    }
+
+    [Test]
+    public void WhoLeaves_IsErasedEverywhere()
+    {
+        SendThree();
+        Run();
+        ranking.SendReport("ana", "bia", Board);
+        Run();
+        ranking.Send(TestGames.Send(TestGames.Play(), "bia", $"bia-{Board}", TestGames.Noon.AddMinutes(8)));
+        Run();
+        ranking.Send(new Submission($"bia-{TestGames.Day}-3", "bia", null, TestGames.Noon, "x"));
+        ranking.AskForRemoval("bia");
+        Assert.That(Run().Removed, Is.EqualTo(1));
+        Assert.That(Names(Read().FewestClicks), Is.EqualTo("ana"));
+        Assert.That(Read().ClickPlaces.Total, Is.EqualTo(1));
+        Assert.That(Read(SkillLevel.Normal).TimePlaces.Total, Is.Zero);
+        Assert.That(store.FindResults("bia"), Is.Empty);
+        Assert.That(store.FindReview("bia"), Is.Null);
+        Assert.That(store.ReadRemovals(9), Is.Empty);
+        Assert.That(ranking.FindRefusal($"bia-{Board}"), Is.Null);
+        Assert.That(ranking.FindRefusal($"bia-{TestGames.Day}-3"), Is.Null);
+        Assert.That(store.FindResults("ana"), Has.Count.EqualTo(1));
+        if (ranking is EmulatorRanking emulator)
+            Assert.That(emulator.FindTraces("bia"), Is.Empty);
+    }
+
+    // A name that begins like another one is another player.
+    [Test]
+    public void Leaving_TouchesNobodyElse()
+    {
+        ranking.Send(new Submission($"bia2-{Board}", "bia2", null, TestGames.Noon, "x"));
+        ranking.Send(new Submission($"bi-{Board}", "bi", null, TestGames.Noon, "x"));
+        Run();
+        ranking.AskForRemoval("bia");
+        Run();
+        Assert.That(ranking.FindRefusal($"bia2-{Board}"), Is.Not.Null);
+        Assert.That(ranking.FindRefusal($"bi-{Board}"), Is.Not.Null);
+    }
+
+    [Test]
+    public void StoppingInTheMiddle_RemovesNobodyTwice([Range(0, 5)] int steps)
+    {
+        SendThree();
+        Run();
+        ranking.AskForRemoval("bia");
+        try
+        {
+            Run(new StoppingStore(store, steps));
+        }
+        catch (OperationCanceledException)
+        {
+        }
+        Run();
+        Assert.That(Names(Read().ShortestTime), Is.EqualTo("ana"));
+        Assert.That(Read().ClickPlaces.Total, Is.EqualTo(1));
+        Assert.That(Read(SkillLevel.Normal).ClickPlaces.Total, Is.Zero);
+        Assert.That(store.ReadRemovals(9), Is.Empty);
+    }
+
+    // The game was in the leaderboard, but the visit stopped before saying so.
+    [Test]
+    public void LeavingAfterAStop_KeepsTheCountRight([Range(0, 3)] int steps)
+    {
+        ranking.Send(TestGames.Send(TestGames.Play(), "ana", $"ana-{Board}"));
+        Run();
+        ranking.Send(TestGames.Send(TestGames.Play(), "bia", $"bia-{Board}"));
+        try
+        {
+            Run(new StoppingStore(store, steps));
+        }
+        catch (OperationCanceledException)
+        {
+        }
+        ranking.AskForRemoval("bia");
+        Run();
+        Assert.That(Read().ClickPlaces.Total, Is.EqualTo(1));
+        Assert.That(Names(Read().FewestClicks), Is.EqualTo("ana"));
+    }
+
+    [Test]
+    public void PlaceLeftInAFullList_IsNotGivenToAWorseResult()
+    {
+        static Result Create(int i) => new(TestGames.Day, SkillLevel.Novice, "p" + i, null, 100 + i, 10 + i, "s" + i);
+        var leaderboard = new Leaderboard();
+        for (int i = 0; i < Leaderboard.Length + 10; i++)
+            leaderboard.Add(Create(i));
+        leaderboard.Remove(Create(5));
+        leaderboard.Add(Create(500));
+        Assert.That(leaderboard.FewestClicks, Has.Count.EqualTo(Leaderboard.Length - 1));
+        Assert.That(leaderboard.ClickPlaces.GetPlace(600), Is.EqualTo(110));
+        leaderboard.Add(Create(5));
+        Assert.That(leaderboard.FewestClicks[5].Player, Is.EqualTo("p5"));
     }
 }

@@ -505,3 +505,7 @@
 .filled-wide .ranking-person {
     flex-grow: 2.4;
 }
+
+.filled .ranking-hint {
+    font-size: 21px;
+}

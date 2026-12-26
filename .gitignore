@@ -156,6 +156,7 @@ crashlytics-build.properties
 
 # The Firebase project of the ranking. Without this file the game works, but offline.
 /Assets/ScrambledNet/View/Resources/ranking.json*
+/Assets/ScrambledNet/View/Resources.meta
 
 # Videos (local documentation)
 /Videos/

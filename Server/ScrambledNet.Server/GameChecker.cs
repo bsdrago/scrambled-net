@@ -26,6 +26,8 @@ public static class GameChecker
     // Nobody keeps this pace for a whole game.
     const float MovesPerSecond = 10f;
 
+    static readonly NicknameFilter Filter = LoadFilter();
+
     static readonly JsonSerializerOptions Options = new() { IncludeFields = true, MaxDepth = 4 };
 
     public static Refusal Check(Submission submission, Func<int, long?> findSeed, out Result? result)
@@ -76,13 +78,20 @@ public static class GameChecker
     public static string? CleanNickname(string? nickname)
     {
         string clean = Nickname.Clean(nickname ?? "");
-        return clean == "" ? null : clean;
+        return clean == "" || Filter.IsOffensive(clean) ? null : clean;
     }
 
     // The two letters of ISO 3166, such as BR. The game writes the name in the language of who reads.
     public static string? CleanCountry(string? country)
     {
         return country is { Length: 2 } && country.All(char.IsAsciiLetterUpper) ? country : null;
+    }
+
+    static NicknameFilter LoadFilter()
+    {
+        using Stream stream = typeof(GameChecker).Assembly.GetManifestResourceStream("BlockedWords.txt")!;
+        using var reader = new StreamReader(stream);
+        return new NicknameFilter(reader.ReadToEnd());
     }
 
     static SavedGame? Read(string text)

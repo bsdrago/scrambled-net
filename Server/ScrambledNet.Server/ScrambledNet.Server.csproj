@@ -10,6 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="../../Assets/ScrambledNet/View/BlockedWords.txt" LogicalName="BlockedWords.txt" />
     <ProjectReference Include="../ScrambledNet.Core/ScrambledNet.Core.csproj" />
   </ItemGroup>
 

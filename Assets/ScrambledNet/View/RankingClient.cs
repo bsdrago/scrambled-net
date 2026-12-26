@@ -27,6 +27,10 @@ namespace ScrambledNet.View
     /// </summary>
     public sealed class RankingClient
     {
+        // The database writes the time by itself.
+        const string ReceivedAt =
+            "\"updateTransforms\":[{\"fieldPath\":\"receivedAt\",\"setToServerValue\":\"REQUEST_TIME\"}]";
+
         const int Timeout = 5;                // Seconds.
         const float TokenMargin = 60f;        // The token is renewed a little before its end.
 
@@ -74,12 +78,46 @@ namespace ScrambledNet.View
             return answer.Code is 400 or 403 or 409 ? SendResult.Refused : SendResult.Failed;
         }
 
+        public async Task<SendResult> SendReport(string player, string board)
+        {
+            if (!await LogIn())
+                return SendResult.Failed;
+            Answer answer = await SendDocument($"reports/{profile.player}-{player}",
+                CreateField("player", player) + "," + CreateField("board", board));
+            if (answer.IsSuccess)
+                return SendResult.Sent;
+            return answer.Code is 400 or 403 or 409 ? SendResult.Refused : SendResult.Failed;
+        }
+
+        // Asks the server to erase everything, and then removes the login. Repeating it is safe.
+        public async Task<bool> EraseLogin()
+        {
+            if (!await LogIn())
+                return !profile.HasLogin;
+            Answer answer = await SendDocument($"removals/{profile.player}", "");
+            if (!answer.IsSuccess)
+                return false;
+            answer = await Send(Post($"{service.loginAddress}/v1/accounts:delete?key={service.key}",
+                "application/json", "{\"idToken\":\"" + token + "\"}"));
+            if (!answer.IsSuccess && answer.Code != 400)
+                return false;     // This code says that the login is already gone.
+            token = null;
+            return true;
+        }
+
+        Task<Answer> SendDocument(string path, string fields)
+        {
+            return Send(Authorize(Post($"{service.databaseAddress}/v1/{service.Documents}:commit", "application/json",
+                "{\"writes\":[{\"update\":{\"name\":\"" + service.Documents + "/" + path + "\",\"fields\":{" + fields
+                + "}}," + ReceivedAt + "}]}")));
+        }
+
         // Two requests at the same time must not create two players.
         async Task<bool> LogIn()
         {
             if (token != null && Time.realtimeSinceStartup < tokenEnd)
                 return true;
-            if (!profile.HasJoined)
+            if (!profile.HasJoined && !profile.isLeaving)
                 return false;
             login ??= RequestToken();
             Task<bool> current = login;
@@ -109,6 +147,11 @@ namespace ScrambledNet.View
                 }
                 if (renewal.Code != 400)
                     return false;     // Only this code says that the login no longer exists.
+                if (profile.isLeaving)
+                {
+                    profile.ForgetLogin();
+                    return false;
+                }
             }
             Answer answer = await Send(Post($"{service.loginAddress}/v1/accounts:signUp?key={service.key}",
                 "application/json", "{\"returnSecureToken\":true}"));
@@ -175,8 +218,7 @@ namespace ScrambledNet.View
 
             string name = $"{documents}/queue/{profile.player}-{game.day}-{game.level}";
             return "{\"writes\":[{\"update\":{\"name\":\"" + name + "\",\"fields\":{" + string.Join(",", fields)
-                + "}},\"currentDocument\":{\"exists\":false},\"updateTransforms\":"
-                + "[{\"fieldPath\":\"receivedAt\",\"setToServerValue\":\"REQUEST_TIME\"}]}]}";
+                + "}},\"currentDocument\":{\"exists\":false}," + ReceivedAt + "}]}";
         }
 
         static string CreateField(string name, string text)

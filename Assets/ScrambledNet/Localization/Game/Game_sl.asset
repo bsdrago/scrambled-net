@@ -169,6 +169,13 @@ MonoBehaviour:
   - rid: 7277200758906815251
   - rid: 7277200758906815252
   - rid: 7277200758906815253
+  - rid: 7277200763454488733
+  - rid: 7277200763454488734
+  - rid: 7277200763454488735
+  - rid: 7277200763454488736
+  - rid: 7277200763454488737
+  - rid: 7277200763454488738
+  - rid: 7277200763454488739
   references:
     version: 2
     RefIds:
@@ -1238,3 +1245,52 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Ta rezultat ni na lestvici
+    - rid: 7277200763454488733
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Izstopi in izbri\u0161i moje podatke"
+    - rid: 7277200763454488734
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158785
+        m_Metadata:
+          m_Items: []
+        m_Value: "Izbri\u0161em vse? Pritisni znova"
+    - rid: 7277200763454488735
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158786
+        m_Metadata:
+          m_Items: []
+        m_Value: Izberi drug vzdevek
+    - rid: 7277200763454488736
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158787
+        m_Metadata:
+          m_Items: []
+        m_Value: Prijavi vzdevek
+    - rid: 7277200763454488737
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158788
+        m_Metadata:
+          m_Items: []
+        m_Value: "Je ta vzdevek \u017Ealjiv? Zate zdaj izgine, mi pa ga bomo pregledali."
+    - rid: 7277200763454488738
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158789
+        m_Metadata:
+          m_Items: []
+        m_Value: Prijavi
+    - rid: 7277200763454488739
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924495712407158790
+        m_Metadata:
+          m_Items: []
+        m_Value: Izberi igralca za prijavo vzdevka.

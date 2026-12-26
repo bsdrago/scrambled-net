@@ -1,0 +1,173 @@
+# The words that no nickname may have, for the game and for the server of the ranking.
+# This file has offensive words, because it exists to keep them out.
+# word: alone, or as one of the words of the name. *word*: also inside other words.
+# Accents, capital letters, spaces and digits in the place of letters do not matter.
+
+# Hate
+*hitler*
+nazi
+1488
+kkk
+
+# English
+*fuck*
+*nigger*
+*nigga*
+*faggot*
+*bitch*
+*asshole*
+*motherf*
+*bullshit*
+shit
+ass
+cunt
+cock
+pussy
+penis
+vagina
+whore
+slut
+rape
+rapist
+porn
+porno
+
+# Portuguese and Galician
+*caralho*
+*buceta*
+*piroca*
+*arrombado*
+*filhodaputa*
+*fodase*
+*vaisefoder*
+*cuzao*
+puta
+puto
+porra
+merda
+foder
+foda
+viado
+cu
+
+# Spanish and Catalan
+*hijodeputa*
+*hijoputa*
+*mierda*
+*pendejo*
+*maricon*
+*gilipollas*
+cabron
+verga
+polla
+joder
+
+# French
+*encule*
+*connard*
+*salope*
+*niquetamere*
+putain
+pute
+
+# Italian
+*vaffanculo*
+*stronzo*
+*puttana*
+cazzo
+frocio
+
+# German
+*arschloch*
+*hurensohn*
+*scheisse*
+*wichser*
+*fotze*
+*schlampe*
+
+# Dutch
+*klootzak*
+hoer
+kanker
+
+# Nordic and Baltic
+*knulla*
+fitta
+fisse
+vittu
+huora
+
+# Polish, Czech, Slovak, Hungarian, Romanian
+*kurwa*
+*pierdol*
+*spierdal*
+*jebac*
+*pizda*
+kurva
+chuj
+geci
+muie
+
+# Croatian, Serbian, Slovenian
+*jebem*
+*jebote*
+kurac
+
+# Russian, Ukrainian, Bulgarian, Macedonian
+*пизд*
+*блядь*
+*блять*
+*пидор*
+*пидар*
+хуй
+ебать
+сука
+курва
+путка
+
+# Greek
+*μαλακα*
+*γαμησου*
+*πουτανα*
+μουνι
+
+# Turkish
+*orospu*
+*siktir*
+*yarrak*
+amk
+
+# Indonesian, Malay, Filipino
+*ngentot*
+*bangsat*
+*pukimak*
+*putangina*
+kontol
+memek
+
+# Hindi
+*मादरचोद*
+*चूतिया*
+*भोसड*
+*madarchod*
+*chutiya*
+*bhenchod*
+
+# Japanese
+*死ね*
+*ちんこ*
+*ちんぽ*
+*まんこ*
+
+# Chinese
+*操你*
+*傻逼*
+*鸡巴*
+*雞巴*
+*婊子*
+
+# Korean
+*씨발*
+*시발*
+*병신*
+*개새끼*

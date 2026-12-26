@@ -55,7 +55,7 @@ public sealed class FirestoreStore : IRankingStore
         for (int left = maximum; left > 0; left -= PageSize)
         {
             int size = Math.Min(left, PageSize);
-            List<JsonNode> page = ReadPage(size, last);
+            List<JsonNode> page = ReadPage("queue", size, last);
             foreach (JsonNode document in page)
                 yield return ToSubmission(document);
             if (page.Count < size)
@@ -108,11 +108,120 @@ public sealed class FirestoreStore : IRankingStore
         Commit(write);
     }
 
-    List<JsonNode> ReadPage(int size, JsonNode? last)
+    public IEnumerable<Report> ReadReports(int maximum)
+    {
+        return ReadPage("reports", maximum, null).Select(document =>
+        {
+            string[] board = GetText(document["fields"], "board")!.Split('-');
+            return new Report(GetId(document), GetText(document["fields"], "player")!,
+                int.Parse(board[0], CultureInfo.InvariantCulture), (SkillLevel)int.Parse(board[1], CultureInfo.InvariantCulture));
+        });
+    }
+
+    // The person who decides may be changing the review now, so only the new numbers are written.
+    public void CloseReport(Report report, Review? review)
+    {
+        var writes = new List<JsonNode> { Delete($"reports/{report.Id}") };
+        if (review != null)
+        {
+            var fields = new JsonObject { ["nickname"] = Text(review.Nickname), ["reports"] = Integer(review.Reports) };
+            bool isNew = review.Reports == 1;
+            if (isNew)
+            {
+                fields["hide"] = Boolean(false);
+                fields["isHidden"] = Boolean(false);
+            }
+            JsonObject write = Set($"reviews/{review.Player}", fields);
+            if (!isNew)
+                write["updateMask"] = new JsonObject { ["fieldPaths"] = new JsonArray("nickname", "reports") };
+            writes.Add(write);
+        }
+        Commit([.. writes]);
+    }
+
+    public Review? FindReview(string player)
+    {
+        return Find($"reviews/{player}") is JsonNode fields ? ToReview(player, fields) : null;
+    }
+
+    public IEnumerable<Review> ReadDecisions(int maximum)
+    {
+        return Query("reviews", maximum, Equal("hide", Boolean(true)), Equal("isHidden", Boolean(false)))
+            .Select(document => ToReview(GetId(document), document["fields"]!));
+    }
+
+    public void MarkHidden(Review review)
+    {
+        JsonObject write = Set($"reviews/{review.Player}", new() { ["isHidden"] = Boolean(true) });
+        write["updateMask"] = new JsonObject { ["fieldPaths"] = new JsonArray("isHidden") };
+        Commit(write);
+    }
+
+    public IEnumerable<string> ReadRemovals(int maximum) => ReadPage("removals", maximum, null).Select(GetId);
+
+    public IReadOnlyList<Result> FindResults(string player)
+    {
+        return Query("results", null, Equal("player", Text(player))).Select(document =>
+        {
+            JsonNode fields = document["fields"]!;
+            float time = (float)fields["time"]!["doubleValue"]!.GetValue<double>();
+            return new Result((int)GetInteger(fields, "day")!, (SkillLevel)(int)GetInteger(fields, "level")!, player,
+                null, (int)GetInteger(fields, "clicks")!, time, GetText(fields, "submission")!);
+        }).ToList();
+    }
+
+    public void RemoveResult(Result result)
+    {
+        Commit(Delete($"results/{result.Day}-{(int)result.Level}-{result.Player}"));
+    }
+
+    public void RemovePlayer(string player)
+    {
+        foreach (string collection in new[] { "queue", "refused", "reports" })
+        {
+            // Every name that begins with the player and a hyphen. The dot comes right after it.
+            foreach (JsonNode document in Query(collection, null,
+                Compare("__name__", "GREATER_THAN", Reference($"{collection}/{player}-")),
+                Compare("__name__", "LESS_THAN", Reference($"{collection}/{player}."))))
+                Commit(Delete($"{collection}/{GetId(document)}"));
+        }
+        Commit(Delete($"reviews/{player}"), Delete($"removals/{player}"));
+    }
+
+    static Review ToReview(string player, JsonNode fields)
+    {
+        return new Review(player, GetText(fields, "nickname") ?? "", (int)(GetInteger(fields, "reports") ?? 0),
+            GetBoolean(fields, "hide"), GetBoolean(fields, "isHidden"));
+    }
+
+    List<JsonNode> Query(string collection, int? maximum, params JsonNode[] filters)
     {
         var query = new JsonObject
         {
-            ["from"] = new JsonArray(new JsonObject { ["collectionId"] = "queue" }),
+            ["from"] = new JsonArray(new JsonObject { ["collectionId"] = collection }),
+            ["where"] = new JsonObject
+            {
+                ["compositeFilter"] = new JsonObject { ["op"] = "AND", ["filters"] = new JsonArray(filters) }
+            }
+        };
+        if (maximum != null)
+            query["limit"] = maximum;
+        return Run(query);
+    }
+
+    List<JsonNode> Run(JsonObject query)
+    {
+        using HttpResponseMessage response = Send(HttpMethod.Post, address + ":runQuery",
+            new JsonObject { ["structuredQuery"] = query });
+        response.EnsureSuccessStatusCode();
+        return Parse(response).AsArray().Select(item => item!["document"]).OfType<JsonNode>().ToList();
+    }
+
+    List<JsonNode> ReadPage(string collection, int size, JsonNode? last)
+    {
+        var query = new JsonObject
+        {
+            ["from"] = new JsonArray(new JsonObject { ["collectionId"] = collection }),
             ["orderBy"] = new JsonArray(Order("receivedAt"), Order("__name__")),
             ["limit"] = size
         };
@@ -125,18 +234,14 @@ public sealed class FirestoreStore : IRankingStore
                     new JsonObject { ["referenceValue"] = last["name"]!.GetValue<string>() })
             };
         }
-        using HttpResponseMessage response = Send(HttpMethod.Post, address + ":runQuery",
-            new JsonObject { ["structuredQuery"] = query });
-        response.EnsureSuccessStatusCode();
-        return Parse(response).AsArray().Select(item => item!["document"]).OfType<JsonNode>().ToList();
+        return Run(query);
     }
 
     static Submission ToSubmission(JsonNode document)
     {
         JsonNode fields = document["fields"]!;
-        string id = document["name"]!.GetValue<string>().Split('/')[^1];
         string time = fields["receivedAt"]!["timestampValue"]!.GetValue<string>();
-        return new Submission(id, GetText(fields, "player") ?? "", GetText(fields, "nickname"),
+        return new Submission(GetId(document), GetText(fields, "player") ?? "", GetText(fields, "nickname"),
             DateTime.Parse(time, CultureInfo.InvariantCulture, DateTimeStyles.AdjustToUniversal),
             GetText(fields, "game") ?? "", (int)(GetInteger(fields, "failures") ?? 0), GetText(fields, "country"));
     }
@@ -197,6 +302,27 @@ public sealed class FirestoreStore : IRankingStore
     {
         return new() { ["field"] = new JsonObject { ["fieldPath"] = field }, ["direction"] = "ASCENDING" };
     }
+
+    static string GetId(JsonNode document) => document["name"]!.GetValue<string>().Split('/')[^1];
+
+    static JsonObject Equal(string field, JsonObject value) => Compare(field, "EQUAL", value);
+
+    static JsonObject Compare(string field, string comparison, JsonObject value)
+    {
+        return new()
+        {
+            ["fieldFilter"] = new JsonObject
+            {
+                ["field"] = new JsonObject { ["fieldPath"] = field }, ["op"] = comparison, ["value"] = value
+            }
+        };
+    }
+
+    JsonObject Reference(string path) => new() { ["referenceValue"] = $"{root}/{path}" };
+
+    static JsonObject Boolean(bool value) => new() { ["booleanValue"] = value };
+
+    static bool GetBoolean(JsonNode fields, string name) => fields[name]?["booleanValue"]?.GetValue<bool>() ?? false;
 
     static JsonObject Text(string value) => new() { ["stringValue"] = value };
 
