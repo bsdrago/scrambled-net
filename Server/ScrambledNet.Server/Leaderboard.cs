@@ -33,9 +33,9 @@ public sealed class Leaderboard
     // Adding the last result again changes nothing. A stopped visit repeats only that one.
     public void Add(Result result)
     {
-        if (result.SubmissionId == LastSubmission)
+        if (result.SubmissionKey == LastSubmission)
             return;
-        LastSubmission = result.SubmissionId;
+        LastSubmission = result.SubmissionKey;
         ClickPlaces.Add(result.Clicks);
         TimePlaces.Add(PlaceCounts.GetTimeStep(result.Time));
 

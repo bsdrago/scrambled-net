@@ -12,7 +12,10 @@ using ScrambledNet.Core;
 
 namespace ScrambledNet.Server.Tests;
 
-public class RankingJobTests
+// The same questions for the two places where the ranking can live.
+[TestFixture(false)]
+[TestFixture(true)]
+public class RankingJobTests(bool isFirestore)
 {
     sealed class FixedClock(DateTime now) : TimeProvider
     {
@@ -30,7 +33,7 @@ public class RankingJobTests
 
         public long? FindSeed(int day) => store.FindSeed(day);
         public void AddSeed(int day, long seed) => store.AddSeed(day, seed);
-        public IReadOnlyList<Submission> ReadQueue(int maximum) => store.ReadQueue(maximum);
+        public IEnumerable<Submission> ReadQueue(int maximum) => store.ReadQueue(maximum);
         public Leaderboard ReadLeaderboard(int day, SkillLevel level) => store.ReadLeaderboard(day, level);
         public bool AddResult(Result result) => Step(() => store.AddResult(result));
         public void WriteLeaderboard(Leaderboard leaderboard) => Step(() => store.WriteLeaderboard(leaderboard));
@@ -44,7 +47,7 @@ public class RankingJobTests
     {
         public long? FindSeed(int day) => day == TestGames.Day ? store.FindSeed(day) : throw new InvalidOperationException();
         public void AddSeed(int day, long seed) => store.AddSeed(day, seed);
-        public IReadOnlyList<Submission> ReadQueue(int maximum) => store.ReadQueue(maximum);
+        public IEnumerable<Submission> ReadQueue(int maximum) => store.ReadQueue(maximum);
         public Leaderboard ReadLeaderboard(int day, SkillLevel level) => store.ReadLeaderboard(day, level);
         public bool AddResult(Result result) => store.AddResult(result);
         public void WriteLeaderboard(Leaderboard leaderboard) => store.WriteLeaderboard(leaderboard);
@@ -53,21 +56,21 @@ public class RankingJobTests
         public void CountFailure(Submission submission) => store.CountFailure(submission);
     }
 
-    string folder = "";
-    FileStore store = null!;
+    ITestRanking ranking = null!;
+    IRankingStore store = null!;
     readonly List<string> log = [];
 
     [SetUp]
     public void SetUp()
     {
-        folder = Path.Combine(TestContext.CurrentContext.WorkDirectory, "ranking-" + Guid.NewGuid().ToString("N"));
-        store = new FileStore(folder);
+        ranking = isFirestore ? new EmulatorRanking() : new FolderRanking();
+        store = ranking.Store;
         store.AddSeed(TestGames.Day, TestGames.Seed);
         log.Clear();
     }
 
     [TearDown]
-    public void TearDown() => Directory.Delete(folder, true);
+    public void TearDown() => ranking?.Dispose();
 
     JobReport Run(IRankingStore? other = null, DateTime? now = null)
     {
@@ -96,8 +99,8 @@ public class RankingJobTests
     [Test]
     public void TwoLists_HaveTheirOwnOrder()
     {
-        store.Send(TestGames.Send(TestGames.Play(pause: 0.8f), "careful", "a"));
-        store.Send(TestGames.Send(TestGames.Play(pause: 0.3f, wastedClicks: 8), "quick", "b"));
+        ranking.Send(TestGames.Send(TestGames.Play(pause: 0.8f), "careful", "a"));
+        ranking.Send(TestGames.Send(TestGames.Play(pause: 0.3f, wastedClicks: 8), "quick", "b"));
         Assert.That(Run(), Is.EqualTo(new JobReport(2, 0, 0)));
         Assert.That(Names(Read().FewestClicks), Is.EqualTo("careful,quick"));
         Assert.That(Names(Read().ShortestTime), Is.EqualTo("quick,careful"));
@@ -107,8 +110,8 @@ public class RankingJobTests
     [Test]
     public void EachLevel_HasItsOwnLeaderboard()
     {
-        store.Send(TestGames.Send(TestGames.Play(SkillLevel.Novice), "ana", "a"));
-        store.Send(TestGames.Send(TestGames.Play(SkillLevel.Insane), "ana", "b"));
+        ranking.Send(TestGames.Send(TestGames.Play(SkillLevel.Novice), "ana", "a"));
+        ranking.Send(TestGames.Send(TestGames.Play(SkillLevel.Insane), "ana", "b"));
         Assert.That(Run().Accepted, Is.EqualTo(2));
         Assert.That(Read().FewestClicks, Has.Count.EqualTo(1));
         Assert.That(Read(SkillLevel.Insane).FewestClicks, Has.Count.EqualTo(1));
@@ -117,19 +120,57 @@ public class RankingJobTests
     [Test]
     public void OnlyTheFirstGame_Counts()
     {
-        store.Send(TestGames.Send(TestGames.Play(), "ana", "better", TestGames.Noon.AddMinutes(5)));
-        store.Send(TestGames.Send(TestGames.Play(wastedClicks: 6), "ana", "first", TestGames.Noon));
+        ranking.Send(TestGames.Send(TestGames.Play(), "ana", "better", TestGames.Noon.AddMinutes(5)));
+        ranking.Send(TestGames.Send(TestGames.Play(wastedClicks: 6), "ana", "first", TestGames.Noon));
         Assert.That(Run(), Is.EqualTo(new JobReport(1, 1, 0)));
         Assert.That(Read().FewestClicks.Single().Clicks, Is.EqualTo(TestGames.Play(wastedClicks: 6).clicks));
-        Assert.That(File.ReadAllText(Path.Combine(folder, "refused", "better.json")), Does.Contain("NotTheFirst"));
+        Assert.That(ranking.FindRefusal("better"), Is.EqualTo("NotTheFirst"));
+    }
+
+    // The queue lets the same id come back after the first game has left it.
+    [Test]
+    public void SameIdAtAnotherTime_IsAnotherGame()
+    {
+        ranking.Send(TestGames.Send(TestGames.Play(wastedClicks: 6), "ana", "a"));
+        Run();
+        ranking.Send(TestGames.Send(TestGames.Play(), "bia", "b"));
+        Run();
+        ranking.Send(TestGames.Send(TestGames.Play(), "ana", "a", TestGames.Noon.AddMinutes(9)));
+        Assert.That(Run(), Is.EqualTo(new JobReport(0, 1, 0)));
+        Assert.That(Read().ClickPlaces.Total, Is.EqualTo(2));
+        Assert.That(ranking.FindRefusal("a"), Is.EqualTo("NotTheFirst"));
+    }
+
+    [Test]
+    public void LongQueue_ComesInOrder()
+    {
+        for (int i = 0; i < 45; i++)
+            ranking.Send(new Submission($"s{i:00}", "p", null, TestGames.Noon.AddSeconds(-(i / 2)), "x"));
+        List<string> all = store.ReadQueue(200).Select(submission => submission.Id).ToList();
+        Assert.That(all, Has.Count.EqualTo(45));
+        Assert.That(all, Is.Unique);
+        Assert.That(all[0], Is.EqualTo("s44"));
+        Assert.That(all[^2..], Is.EqualTo(new[] { "s00", "s01" }));
+        Assert.That(store.ReadQueue(30).Count(), Is.EqualTo(30));
+        Assert.That(Run(), Is.EqualTo(new JobReport(0, 45, 0)));
+    }
+
+    [Test]
+    public void NameAndCountry_ReachTheLeaderboard()
+    {
+        ranking.Send(TestGames.Send(TestGames.Play(), nickname: "José さくら") with { Country = "BR" });
+        Run();
+        LeaderboardEntry entry = Read().ShortestTime.Single();
+        Assert.That((entry.Nickname, entry.Country), Is.EqualTo(("José さくら", "BR")));
+        Assert.That(entry.Time, Is.GreaterThan(5f));
     }
 
     // Whatever the moment of the stop, the next visit ends with the same leaderboard.
     [Test]
     public void StoppingInTheMiddle_CountsNoGameTwice([Range(0, 6)] int steps)
     {
-        store.Send(TestGames.Send(TestGames.Play(), "ana", "a"));
-        store.Send(TestGames.Send(TestGames.Play(wastedClicks: 4), "bia", "b", TestGames.Noon.AddMinutes(1)));
+        ranking.Send(TestGames.Send(TestGames.Play(), "ana", "a"));
+        ranking.Send(TestGames.Send(TestGames.Play(wastedClicks: 4), "bia", "b", TestGames.Noon.AddMinutes(1)));
         try
         {
             Run(new StoppingStore(store, steps));
@@ -143,7 +184,7 @@ public class RankingJobTests
         Assert.That(Read().ClickPlaces.Total, Is.EqualTo(2));
         Assert.That(Read().TimePlaces.Total, Is.EqualTo(2));
         Assert.That(store.ReadQueue(9), Is.Empty);
-        Assert.That(Directory.GetFiles(Path.Combine(folder, "refused")), Is.Empty);
+        Assert.That(ranking.FindRefusal("a") ?? ranking.FindRefusal("b"), Is.Null);
     }
 
     [Test]
@@ -151,14 +192,14 @@ public class RankingJobTests
     {
         var broken = new BrokenSeedStore(store);
         DateTime now = TestGames.Noon;
-        store.Send(TestGames.Send(TestGames.Play(day: 20261225), "bad", "a", now.AddDays(-1)));
-        store.Send(TestGames.Send(TestGames.Play(), "ana", "b", now));
+        ranking.Send(TestGames.Send(TestGames.Play(day: 20261225), "bad", "a", now.AddDays(-1)));
+        ranking.Send(TestGames.Send(TestGames.Play(), "ana", "b", now));
         Assert.That(Run(broken), Is.EqualTo(new JobReport(1, 0, 1)));
         Assert.That(Run(broken), Is.EqualTo(new JobReport(0, 0, 1)));
-        Assert.That(store.ReadQueue(9), Has.Count.EqualTo(1));
+        Assert.That(store.ReadQueue(9).Count(), Is.EqualTo(1));
         Assert.That(Run(broken), Is.EqualTo(new JobReport(0, 0, 1)));
         Assert.That(store.ReadQueue(9), Is.Empty);
-        Assert.That(File.ReadAllText(Path.Combine(folder, "refused", "a.json")), Does.Contain("FailedTooOften"));
+        Assert.That(ranking.FindRefusal("a"), Is.EqualTo("FailedTooOften"));
     }
 
     [Test]

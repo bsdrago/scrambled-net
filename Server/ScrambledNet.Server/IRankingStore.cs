@@ -22,8 +22,8 @@ public interface IRankingStore
     // Does nothing if the day already has a seed.
     void AddSeed(int day, long seed);
 
-    // The oldest ones first.
-    IReadOnlyList<Submission> ReadQueue(int maximum);
+    // The oldest ones first. They may come little by little, because together they can be large.
+    IEnumerable<Submission> ReadQueue(int maximum);
 
     // False if this player already has a result from another submission.
     bool AddResult(Result result);

@@ -61,7 +61,7 @@ public static class GameChecker
             return Refusal.TooFast;
 
         result = new Result(game.day, (SkillLevel)game.level, submission.Player,
-            CleanNickname(submission.Nickname), replay.Clicks, replay.Time, submission.Id,
+            CleanNickname(submission.Nickname), replay.Clicks, replay.Time, submission.Key,
             CleanCountry(submission.Country));
         return Refusal.None;
     }

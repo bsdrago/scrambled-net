@@ -39,7 +39,7 @@ public sealed class FileStore : IRankingStore
     // What the game will do through the internet.
     public void Send(Submission submission) => Write(GetQueuePath(submission), submission);
 
-    public IReadOnlyList<Submission> ReadQueue(int maximum)
+    public IEnumerable<Submission> ReadQueue(int maximum)
     {
         return Directory.GetFiles(GetPath("queue"), "*.json")
             .Select(Read<Submission>)
@@ -52,7 +52,7 @@ public sealed class FileStore : IRankingStore
     public bool AddResult(Result result)
     {
         string path = GetPath("results", $"{result.Day}-{(int)result.Level}-{result.Player}.json");
-        return TryCreate(path, result) || Read<Result>(path).SubmissionId == result.SubmissionId;
+        return TryCreate(path, result) || Read<Result>(path).SubmissionKey == result.SubmissionKey;
     }
 
     public Leaderboard ReadLeaderboard(int day, SkillLevel level)

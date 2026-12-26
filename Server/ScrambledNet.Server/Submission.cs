@@ -15,4 +15,8 @@ namespace ScrambledNet.Server;
 /// </summary>
 public sealed record Submission(
     string Id, string Player, string? Nickname, DateTime ReceivedAt, string Game,
-    int Failures = 0, string? Country = null);
+    int Failures = 0, string? Country = null)
+{
+    // A player who sends the same board again uses the same id, but at another time.
+    public string Key => $"{Id}@{ReceivedAt.Ticks}";
+}

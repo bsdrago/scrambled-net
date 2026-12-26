@@ -45,14 +45,14 @@ Unity `7000.0.0b2`, with the Android, Linux and Web modules to build for those p
 
 ### Ranking server
 
-`Server` holds a small .NET 10 program for the ranking of the daily challenge, which is not online yet. It plays each game again with the same rules as the app (the files in `Assets/ScrambledNet/Core`), refuses the ones that are not possible, and writes the leaderboards. For now it works only with a folder:
+`Server` holds a small .NET 10 program for the ranking of the daily challenge, which is not online yet. It plays each game again with the same rules as the app (the files in `Assets/ScrambledNet/Core`), refuses the ones that are not possible, and writes the leaderboards. It works with a folder, for trying it, or with Cloud Firestore (`--firestore`), which so far was only tested in the emulator:
 
 ```
 dotnet test Server/ScrambledNet.Server.Tests
 dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
 ```
 
-`Server/Firestore` has the access rules of the database, with tests that run in the local emulator (`npm install` and `npm test`, with Node 24 and Java 25).
+`Server/Firestore` has the access rules of the database, with tests that run in the local emulator (`npm install` and `npm test`, with Node 24 and Java 25). `npm run test:server` runs the tests of the server there too; without the emulator, the ones that need it are skipped.
 
 ## Português
 
@@ -97,11 +97,11 @@ Unity `7000.0.0b2`, com os módulos Android, Linux e Web para gerar essas versõ
 
 ### Servidor do ranking
 
-`Server` tem um pequeno programa em .NET 10 para o ranking do desafio do dia, que ainda não está no ar. Ele joga cada partida de novo com as mesmas regras do aplicativo (os arquivos de `Assets/ScrambledNet/Core`), recusa as que não são possíveis e escreve os placares. Por enquanto, trabalha só com uma pasta:
+`Server` tem um pequeno programa em .NET 10 para o ranking do desafio do dia, que ainda não está no ar. Ele joga cada partida de novo com as mesmas regras do aplicativo (os arquivos de `Assets/ScrambledNet/Core`), recusa as que não são possíveis e escreve os placares. Funciona com uma pasta, para experimentar, ou com o Cloud Firestore (`--firestore`), que até agora só foi testado no emulador:
 
 ```
 dotnet test Server/ScrambledNet.Server.Tests
 dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
 ```
 
-`Server/Firestore` tem as regras de acesso do banco de dados, com testes que rodam no emulador local (`npm install` e `npm test`, com Node 24 e Java 25).
+`Server/Firestore` tem as regras de acesso do banco de dados, com testes que rodam no emulador local (`npm install` e `npm test`, com Node 24 e Java 25). `npm run test:server` roda lá também os testes do servidor; sem o emulador, os que precisam dele são pulados.
