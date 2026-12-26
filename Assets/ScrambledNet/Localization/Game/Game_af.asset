@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488976
   - rid: 7277200763454488977
   - rid: 7277200763454488978
+  - rid: 7277200763454489321
   references:
     version: 2
     RefIds:
@@ -1358,3 +1359,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Vyf nuwe borde in die daaglikse uitdaging!
+    - rid: 7277200763454489321
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: Privaatheidsbeleid

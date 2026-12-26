@@ -61,4 +61,7 @@ public interface IRankingStore
 
     // Everything else about the player. The request itself goes last.
     void RemovePlayer(string player);
+
+    // Results, leaderboards and refusals from before this day. Returns how many were removed.
+    int RemoveOld(int day, int maximum);
 }

@@ -929,6 +929,11 @@
                         </Bindings>
                     </ui:Button>
                 </ui:VisualElement>
+                <ui:Button name="about-privacy" class="button hidden">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.privacy" />
+                    </Bindings>
+                </ui:Button>
                 <ui:Button name="about-back" class="button main">
                     <Bindings>
                         <loc:LocalizedString property="text" table="Game" entry="about.back" />

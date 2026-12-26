@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488992
   - rid: 7277200763454488993
   - rid: 7277200763454488994
+  - rid: 7277200763454489323
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\uC624\uB298\uC758 \uB3C4\uC804\uC5D0 \uC0C8 \uBCF4\uB4DC \uB2E4\uC12F \uAC1C!"
+    - rid: 7277200763454489323
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "\uAC1C\uC778\uC815\uBCF4\uCC98\uB9AC\uBC29\uCE68"

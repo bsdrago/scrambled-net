@@ -7,7 +7,9 @@
 //
 // This program is distributed WITHOUT ANY WARRANTY; see LICENSE.
 
+using System.Globalization;
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using ScrambledNet.Core;
 
 namespace ScrambledNet.Server;
@@ -130,6 +132,19 @@ public sealed class FileStore : IRankingStore
         }
         File.Delete(GetReviewPath(player));
         File.Delete(GetPath("removals", player + ".json"));
+    }
+
+    public int RemoveOld(int day, int maximum)
+    {
+        // The names of these begin with the day.
+        IEnumerable<string> old = new[] { "results", "leaderboards" }
+            .SelectMany(folder => Directory.GetFiles(GetPath(folder), "*.json"))
+            .Where(path => int.Parse(Path.GetFileName(path).Split('-')[0], CultureInfo.InvariantCulture) < day)
+            .Concat(Directory.GetFiles(GetPath("refused"), "*.json")
+                .Where(path => DailyChallenge.GetDay(Read<JsonNode>(path)["ReceivedAt"]!.GetValue<DateTime>()) < day));
+        List<string> paths = old.Take(maximum).ToList();
+        paths.ForEach(File.Delete);
+        return paths.Count;
     }
 
     IEnumerable<T> ReadAll<T>(string folder)

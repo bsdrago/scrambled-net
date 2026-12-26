@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488952
   - rid: 7277200763454488953
   - rid: 7277200763454488954
+  - rid: 7277200763454489318
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "P\u011Bt nov\xFDch desek v denn\xED v\xFDzv\u011B!"
+    - rid: 7277200763454489318
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Z\xE1sady ochrany soukrom\xED"

@@ -12,7 +12,8 @@ using ScrambledNet.Core;
 
 namespace ScrambledNet.Server;
 
-public sealed record JobReport(int Accepted, int Refused, int Failed, int Reported = 0, int Hidden = 0, int Removed = 0);
+public sealed record JobReport(int Accepted, int Refused, int Failed, int Reported = 0, int Hidden = 0, int Removed = 0,
+    int Expired = 0);
 
 /// <summary>
 /// One visit to the ranking: publishes the seed of the day, checks what arrived, takes care of the
@@ -22,6 +23,7 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
 {
     public const int BatchSize = 200;
     public const int MaximumFailures = 3;
+    public const int MonthsKept = 12;     // The privacy policy promises this.
 
     // The server stops the program after two minutes. What is left waits for the next visit.
     static readonly TimeSpan Budget = TimeSpan.FromSeconds(90);
@@ -32,7 +34,7 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
     public JobReport Run()
     {
         start = clock.GetTimestamp();
-        PublishSeed();
+        bool isNewDay = PublishSeed();
 
         int accepted = 0, refused = 0, failed = 0;
         foreach (Submission submission in store.ReadQueue(BatchSize))
@@ -73,7 +75,8 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
         }
 
         // After the queue: a game that a stopped visit left half done is complete by now.
-        return new JobReport(accepted, refused, failed, ReviewReports(), HideNames(), RemovePlayers());
+        return new JobReport(accepted, refused, failed, ReviewReports(), HideNames(), RemovePlayers(),
+            isNewDay ? RemoveOld() : 0);
     }
 
     bool IsLate => clock.GetElapsedTime(start) > Budget;
@@ -135,12 +138,30 @@ public sealed class RankingJob(IRankingStore store, TimeProvider clock, Action<s
         return count;
     }
 
+    // Only once a day, to spare the free quota. What is left waits for the next day.
+    int RemoveOld()
+    {
+        int first = DailyChallenge.GetDay(clock.GetUtcNow().UtcDateTime.AddMonths(-MonthsKept));
+        int count = 0;
+        while (!IsLate)
+        {
+            int removed = store.RemoveOld(first, BatchSize);
+            count += removed;
+            if (removed < BatchSize)
+                break;
+        }
+        return count;
+    }
+
     // The seed does not exist before its day, so nobody can see it or practice.
-    void PublishSeed()
+    // True for the first visit of the day.
+    bool PublishSeed()
     {
         int today = DailyChallenge.GetDay(clock.GetUtcNow().UtcDateTime);
-        if (store.FindSeed(today) == null)
-            store.AddSeed(today, BitConverter.ToInt64(RandomNumberGenerator.GetBytes(8)) & long.MaxValue);
+        if (store.FindSeed(today) != null)
+            return false;
+        store.AddSeed(today, BitConverter.ToInt64(RandomNumberGenerator.GetBytes(8)) & long.MaxValue);
+        return true;
     }
 
     long? FindSeed(int day)

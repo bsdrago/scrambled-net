@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454489112
   - rid: 7277200763454489113
   - rid: 7277200763454489114
+  - rid: 7277200763454489338
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Cinco taboleiros novos no desaf\xEDo do d\xEDa!"
+    - rid: 7277200763454489338
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pol\xEDtica de privacidade"

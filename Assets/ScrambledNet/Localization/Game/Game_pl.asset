@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488808
   - rid: 7277200763454488809
   - rid: 7277200763454488810
+  - rid: 7277200763454489300
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Pi\u0119\u0107 nowych plansz w wyzwaniu dnia!"
+    - rid: 7277200763454489300
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Polityka prywatno\u015Bci"

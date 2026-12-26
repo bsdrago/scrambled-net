@@ -25,7 +25,7 @@ try
     var job = new RankingJob(store, TimeProvider.System, Console.Error.WriteLine);
     JobReport report = job.Run();
     Console.WriteLine($"accepted {report.Accepted}, refused {report.Refused}, failed {report.Failed}, "
-        + $"reported {report.Reported}, hidden {report.Hidden}, removed {report.Removed}");
+        + $"reported {report.Reported}, hidden {report.Hidden}, removed {report.Removed}, expired {report.Expired}");
     return 0;
 }
 catch (Exception exception)

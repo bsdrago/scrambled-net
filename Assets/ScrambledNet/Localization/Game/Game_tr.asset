@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488888
   - rid: 7277200763454488889
   - rid: 7277200763454488890
+  - rid: 7277200763454489310
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "G\xFCn\xFCn meydan okumas\u0131nda be\u015F yeni tahta!"
+    - rid: 7277200763454489310
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Gizlilik politikas\u0131"

@@ -188,6 +188,29 @@ public sealed class FirestoreStore : IRankingStore
         Commit(Delete($"reviews/{player}"), Delete($"removals/{player}"));
     }
 
+    public int RemoveOld(int day, int maximum)
+    {
+        DateTime start = DateTime.ParseExact(day.ToString(CultureInfo.InvariantCulture), "yyyyMMdd",
+            CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal);
+        int count = 0;
+        foreach (string collection in new[] { "results", "leaderboards", "refused" })
+        {
+            if (count == maximum)
+                break;
+
+            // The names of the first two begin with the day.
+            JsonObject isOld = collection == "refused"
+                ? Compare("receivedAt", "LESS_THAN", Time(start))
+                : Compare("__name__", "LESS_THAN", Reference($"{collection}/{day}"));
+            JsonNode[] writes = Query(collection, maximum - count, isOld)
+                .Select(document => (JsonNode)Delete($"{collection}/{GetId(document)}")).ToArray();
+            if (writes.Length > 0)
+                Commit(writes);
+            count += writes.Length;
+        }
+        return count;
+    }
+
     static Review ToReview(string player, JsonNode fields)
     {
         return new Review(player, GetText(fields, "nickname") ?? "", (int)(GetInteger(fields, "reports") ?? 0),

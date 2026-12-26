@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454489096
   - rid: 7277200763454489097
   - rid: 7277200763454489098
+  - rid: 7277200763454489336
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Fem nya br\xE4dor i dagens utmaning!"
+    - rid: 7277200763454489336
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: Integritetspolicy

@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488944
   - rid: 7277200763454488945
   - rid: 7277200763454488946
+  - rid: 7277200763454489317
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\xD6t \xFAj t\xE1bla a napi kih\xEDv\xE1sban!"
+    - rid: 7277200763454489317
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Adatv\xE9delmi ir\xE1nyelvek"

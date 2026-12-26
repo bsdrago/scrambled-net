@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454489104
   - rid: 7277200763454489105
   - rid: 7277200763454489106
+  - rid: 7277200763454489337
   references:
     version: 2
     RefIds:
@@ -1367,3 +1368,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Lima papan baharu dalam cabaran harian!
+    - rid: 7277200763454489337
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: Dasar privasi

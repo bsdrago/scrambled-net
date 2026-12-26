@@ -47,6 +47,7 @@ public class RankingJobTests(bool isFirestore)
         public void MarkHidden(Review review) => Step(() => store.MarkHidden(review));
         public void RemoveResult(Result result) => Step(() => store.RemoveResult(result));
         public void RemovePlayer(string player) => Step(() => store.RemovePlayer(player));
+        public int RemoveOld(int day, int maximum) => Step(() => store.RemoveOld(day, maximum));
     }
 
     // Stops the program in the middle, like a computer that is turned off.
@@ -104,6 +105,40 @@ public class RankingJobTests(bool isFirestore)
         Assert.That(store.FindSeed(20261227), Is.EqualTo(seed));
         Assert.That(store.FindSeed(TestGames.Day), Is.EqualTo(TestGames.Seed));
         Assert.That(string.Join("", log), Does.Not.Contain(seed.ToString()));
+    }
+
+    // The first visit of 2026-12-27 keeps what is from 2025-12-27 on.
+    [Test]
+    public void AfterAYear_ResultsAreRemoved()
+    {
+        foreach (int day in new[] { 20250301, 20251226, 20251227 })
+        {
+            var result = new Result(day, SkillLevel.Novice, "ana", "Ana", 9, 8f, "old" + day);
+            store.AddResult(result);
+            Leaderboard leaderboard = store.ReadLeaderboard(day, SkillLevel.Novice);
+            leaderboard.Add(result);
+            store.WriteLeaderboard(leaderboard);
+        }
+        Submission game = TestGames.Send(TestGames.Play(), "bob", "x");
+        DateTime limit = new(2025, 12, 27, 0, 0, 0, DateTimeKind.Utc);
+        store.Refuse(game with { Id = "bob-old", ReceivedAt = limit.AddSeconds(-1) }, Refusal.NotTheFirst);
+        store.Refuse(game with { Id = "bob-new", ReceivedAt = limit }, Refusal.NotTheFirst);
+
+        Assert.That(Run().Expired, Is.Zero, "Only the first visit of a day looks for them");
+        Assert.That(Run(now: TestGames.Noon.AddDays(1)).Expired, Is.EqualTo(5));
+        Assert.That(store.FindResults("ana").Select(result => result.Day), Is.EqualTo(new[] { 20251227 }));
+        Assert.That(store.ReadLeaderboard(20251226, SkillLevel.Novice).FewestClicks, Is.Empty);
+        Assert.That(store.ReadLeaderboard(20251227, SkillLevel.Novice).FewestClicks, Has.Count.EqualTo(1));
+        Assert.That(ranking.FindRefusal("bob-old"), Is.Null);
+        Assert.That(ranking.FindRefusal("bob-new"), Is.Not.Null);
+    }
+
+    [Test]
+    public void ManyOldResults_GoInTheSameVisit()
+    {
+        for (int i = 0; i < RankingJob.BatchSize + 5; i++)
+            store.AddResult(new Result(20250301, SkillLevel.Novice, "p" + i, null, 9, 8f, "s" + i));
+        Assert.That(Run(now: TestGames.Noon.AddDays(1)).Expired, Is.EqualTo(RankingJob.BatchSize + 5));
     }
 
     [Test]

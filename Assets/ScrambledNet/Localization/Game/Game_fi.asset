@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488832
   - rid: 7277200763454488833
   - rid: 7277200763454488834
+  - rid: 7277200763454489303
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Viisi uutta lautaa p\xE4iv\xE4n haasteessa!"
+    - rid: 7277200763454489303
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tietosuojak\xE4yt\xE4nt\xF6"

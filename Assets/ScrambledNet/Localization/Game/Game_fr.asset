@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488848
   - rid: 7277200763454488849
   - rid: 7277200763454488850
+  - rid: 7277200763454489305
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Cinq nouveaux plateaux dans le d\xE9fi du jour !"
+    - rid: 7277200763454489305
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Politique de confidentialit\xE9"

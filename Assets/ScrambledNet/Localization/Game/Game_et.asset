@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454489040
   - rid: 7277200763454489041
   - rid: 7277200763454489042
+  - rid: 7277200763454489329
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Viis uut lauda p\xE4eva v\xE4ljakutses!"
+    - rid: 7277200763454489329
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: Privaatsuspoliitika

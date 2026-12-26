@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454489056
   - rid: 7277200763454489057
   - rid: 7277200763454489058
+  - rid: 7277200763454489331
   references:
     version: 2
     RefIds:
@@ -1358,3 +1359,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Pet novih plo\u0161\u010D v dnevnem izzivu!"
+    - rid: 7277200763454489331
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: Pravilnik o zasebnosti

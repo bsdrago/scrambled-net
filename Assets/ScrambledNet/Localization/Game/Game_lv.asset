@@ -184,6 +184,7 @@ MonoBehaviour:
   - rid: 7277200763454488928
   - rid: 7277200763454488929
   - rid: 7277200763454488930
+  - rid: 7277200763454489315
   references:
     version: 2
     RefIds:
@@ -1356,3 +1357,10 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Pieci jauni laukumi dienas izaicin\u0101jum\u0101!"
+    - rid: 7277200763454489315
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924520183977377792
+        m_Metadata:
+          m_Items: []
+        m_Value: "Priv\u0101tuma politika"
