@@ -732,3 +732,15 @@
     -unity-font-style: bold;
     color: rgb(255, 255, 255);
 }
+
+/* Longer than the other titles in many languages. */
+#reminder .title {
+    white-space: normal;
+}
+
+#reminder .reminder-hour {
+    flex-grow: 1;
+    align-self: center;
+    margin: 0;
+    -unity-text-align: middle-center;
+}

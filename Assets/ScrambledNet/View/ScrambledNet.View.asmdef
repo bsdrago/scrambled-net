@@ -3,7 +3,8 @@
     "rootNamespace": "ScrambledNet.View",
     "references": [
         "ScrambledNet.Core",
-        "Unity.InputSystem"
+        "Unity.InputSystem",
+        "Unity.Notifications.Android"
     ],
     "autoReferenced": false
 }

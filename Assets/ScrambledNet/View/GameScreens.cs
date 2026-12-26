@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking, Report }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking, Report, Reminder }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -96,6 +96,7 @@ namespace ScrambledNet.View
         KeyBindings keyBindings;
         KeyEditor keyEditor;
         RankingScreens rankingScreens;
+        ReminderScreen reminderScreen;
         ScreenId afterThemes = ScreenId.Menu;
         ScreenId afterLanguages = ScreenId.Menu;
         bool isFirstTime;
@@ -108,6 +109,7 @@ namespace ScrambledNet.View
         public HighScores HighScores { get; set; }
         public DailyHistory DailyHistory { get; set; }
         public DailyRanking Ranking { get; set; }
+        public ReminderScreen Reminder => reminderScreen;
 
         // The size for the next game, in columns and rows. Null means the size of the level.
         public Vector2Int? CustomSize => Settings.isSizeCustom ? LimitedSize : (Vector2Int?)null;
@@ -137,6 +139,7 @@ namespace ScrambledNet.View
             keyEditor = new KeyEditor(keyBindings);
             keyEditor.Changed += OnKeysChanged;
 
+            reminderScreen = new ReminderScreen(this);
             rankingScreens = new RankingScreens(this, countryNames.text, blockedWords.text);
 
             // The other texts are bound in the UXML. These ones need the numbers of the game.
@@ -193,6 +196,7 @@ namespace ScrambledNet.View
             keyEditor.SetUp(root);
             rankingScreens.Ranking = Ranking;
             rankingScreens.SetUp(root);
+            reminderScreen.SetUp(root);
 
             OnClick("rules-ok", Close);
             OnClick("victory-new", () => NewGameRequested?.Invoke(Settings.level));
@@ -814,6 +818,12 @@ namespace ScrambledNet.View
                 && (isInviting || Ranking.Profile.HasJoined));
             root.Q("victory-daily").EnableInClassList("main", !isInviting);
             SetVisible("daily-ranking", rankingScreens.IsAvailable);
+
+            // One question at a time.
+            bool isOffering = hasDailyResult && !isInviting && reminderScreen.IsInviting;
+            SetVisible("victory-reminder-ask", isOffering);
+            SetVisible("victory-reminder", isOffering);
+            SetVisible("daily-reminder", reminderScreen.IsSupported);
             foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
                 root.Q(GetSoundButton(mode)).EnableInClassList(CurrentClass, mode == Settings.soundMode);
 

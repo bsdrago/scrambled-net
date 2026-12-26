@@ -812,6 +812,46 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924511030449963008
+    m_Key: reminder.short
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963009
+    m_Key: reminder.title
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963010
+    m_Key: reminder.ask
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963011
+    m_Key: reminder.hour
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963012
+    m_Key: reminder.on
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963013
+    m_Key: reminder.off
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963014
+    m_Key: reminder.denied
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924511030449963015
+    m_Key: reminder.message
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

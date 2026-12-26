@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488667
   - rid: 7277200763454488668
   - rid: 7277200763454488669
+  - rid: 7277200763454488971
+  - rid: 7277200763454488972
+  - rid: 7277200763454488973
+  - rid: 7277200763454488974
+  - rid: 7277200763454488975
+  - rid: 7277200763454488976
+  - rid: 7277200763454488977
+  - rid: 7277200763454488978
   references:
     version: 2
     RefIds:
@@ -1294,3 +1302,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Kies 'n speler om die bynaam te rapporteer.
+    - rid: 7277200763454488971
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Herinnerings
+    - rid: 7277200763454488972
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Herinnering aan nuwe uitdaging
+    - rid: 7277200763454488973
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wil jy 'n herinnering h\xEA wanneer daar nuwe uitdagings is? Hoogstens een per dag, en geen as jy reeds gespeel het nie."
+    - rid: 7277200763454488974
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Tyd
+    - rid: 7277200763454488975
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Herinner my
+    - rid: 7277200763454488976
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Moenie herinner nie
+    - rid: 7277200763454488977
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Laat kennisgewings toe in die foon se instellings.
+    - rid: 7277200763454488978
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Vyf nuwe borde in die daaglikse uitdaging!

@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200758906815467
   - rid: 7277200758906815468
   - rid: 7277200758906815469
+  - rid: 7277200763454488843
+  - rid: 7277200763454488844
+  - rid: 7277200763454488845
+  - rid: 7277200763454488846
+  - rid: 7277200763454488847
+  - rid: 7277200763454488848
+  - rid: 7277200763454488849
+  - rid: 7277200763454488850
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "S\xE9lectionnez un joueur pour signaler son pseudo."
+    - rid: 7277200763454488843
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Rappels
+    - rid: 7277200763454488844
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rappel de nouveau d\xE9fi"
+    - rid: 7277200763454488845
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Voulez-vous un rappel quand il y a de nouveaux d\xE9fis ? Un par jour au maximum, et aucun si vous avez d\xE9j\xE0 jou\xE9."
+    - rid: 7277200763454488846
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Heure
+    - rid: 7277200763454488847
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Me rappeler
+    - rid: 7277200763454488848
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Ne pas me rappeler
+    - rid: 7277200763454488849
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Autorisez les notifications dans les r\xE9glages du t\xE9l\xE9phone."
+    - rid: 7277200763454488850
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cinq nouveaux plateaux dans le d\xE9fi du jour !"

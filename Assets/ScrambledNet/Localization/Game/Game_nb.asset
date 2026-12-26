@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488618
   - rid: 7277200763454488619
   - rid: 7277200763454488620
+  - rid: 7277200763454488915
+  - rid: 7277200763454488916
+  - rid: 7277200763454488917
+  - rid: 7277200763454488918
+  - rid: 7277200763454488919
+  - rid: 7277200763454488920
+  - rid: 7277200763454488921
+  - rid: 7277200763454488922
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Velg en spiller for \xE5 rapportere kallenavnet."
+    - rid: 7277200763454488915
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minnelser"
+    - rid: 7277200763454488916
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minnelse om ny utfordring"
+    - rid: 7277200763454488917
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vil du ha en p\xE5minnelse n\xE5r det er nye utfordringer? H\xF8yst \xE9n om dagen, og ingen hvis du allerede har spilt."
+    - rid: 7277200763454488918
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Tidspunkt
+    - rid: 7277200763454488919
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minn meg"
+    - rid: 7277200763454488920
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ikke p\xE5minn"
+    - rid: 7277200763454488921
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tillat varsler i innstillingene p\xE5 telefonen."
+    - rid: 7277200763454488922
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Fem nye brett i dagens utfordring!

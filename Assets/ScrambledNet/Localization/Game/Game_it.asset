@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488709
   - rid: 7277200763454488710
   - rid: 7277200763454488711
+  - rid: 7277200763454489019
+  - rid: 7277200763454489020
+  - rid: 7277200763454489021
+  - rid: 7277200763454489022
+  - rid: 7277200763454489023
+  - rid: 7277200763454489024
+  - rid: 7277200763454489025
+  - rid: 7277200763454489026
   references:
     version: 2
     RefIds:
@@ -1301,3 +1309,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Seleziona un giocatore per segnalare il nickname.
+    - rid: 7277200763454489019
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Avvisi
+    - rid: 7277200763454489020
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Avviso di nuova sfida
+    - rid: 7277200763454489021
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vuoi un avviso quando ci sono nuove sfide? Al massimo uno al giorno, e nessuno se hai gi\xE0 giocato."
+    - rid: 7277200763454489022
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Ora
+    - rid: 7277200763454489023
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Avvisami
+    - rid: 7277200763454489024
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Non avvisarmi
+    - rid: 7277200763454489025
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Consenti le notifiche nelle impostazioni del telefono.
+    - rid: 7277200763454489026
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Cinque nuovi tabelloni nella sfida del giorno!

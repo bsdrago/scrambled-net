@@ -91,6 +91,17 @@ namespace ScrambledNet.Tests
             }
         }
 
+        // The game looks for the tables in a list of the settings, not in the files. If the editor
+        // empties it, every text disappears. Do not save the project then: import the settings again.
+        [Test]
+        public void EveryTable_IsFoundByTheGame()
+        {
+            foreach (ResourceTableCollection collection in FindCollections())
+                foreach (Locale locale in LocalizationSettings.Instance.AvailableLocales)
+                    Assert.That(LocalizationSettings.ResourceDatabase.GetTable(collection.TableCollectionName, locale),
+                        Is.Not.Null, $"{collection.TableCollectionName} {locale.Identifier.Code}");
+        }
+
         // From the files: the list kept by the editor may be empty after a compilation error,
         // and then these tests would disappear instead of failing.
         static IEnumerable<ResourceTableCollection> FindCollections()

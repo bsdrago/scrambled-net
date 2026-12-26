@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488765
   - rid: 7277200763454488766
   - rid: 7277200763454488767
+  - rid: 7277200763454489083
+  - rid: 7277200763454489084
+  - rid: 7277200763454489085
+  - rid: 7277200763454489086
+  - rid: 7277200763454489087
+  - rid: 7277200763454489088
+  - rid: 7277200763454489089
+  - rid: 7277200763454489090
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Odaberi igra\u010Da za prijavu nadimka."
+    - rid: 7277200763454489083
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Podsjetnici
+    - rid: 7277200763454489084
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Podsjetnik na novi izazov
+    - rid: 7277200763454489085
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Deli\u0161 li podsjetnik kad ima novih izazova? Najvi\u0161e jedan dnevno, a nijedan ako si ve\u0107 igrao."
+    - rid: 7277200763454489086
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Vrijeme
+    - rid: 7277200763454489087
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Podsjeti me
+    - rid: 7277200763454489088
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ne podsje\u0107aj"
+    - rid: 7277200763454489089
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Dopusti obavijesti u postavkama telefona.
+    - rid: 7277200763454489090
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pet novih plo\u010Da u dnevnom izazovu!"

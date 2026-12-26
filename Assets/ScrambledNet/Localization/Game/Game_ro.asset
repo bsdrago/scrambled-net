@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200758906815474
   - rid: 7277200758906815475
   - rid: 7277200758906815476
+  - rid: 7277200763454488851
+  - rid: 7277200763454488852
+  - rid: 7277200763454488853
+  - rid: 7277200763454488854
+  - rid: 7277200763454488855
+  - rid: 7277200763454488856
+  - rid: 7277200763454488857
+  - rid: 7277200763454488858
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Alege un juc\u0103tor pentru a-i raporta porecla."
+    - rid: 7277200763454488851
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "Notific\u0103ri"
+    - rid: 7277200763454488852
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Notificare de provocare nou\u0103"
+    - rid: 7277200763454488853
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vrei o notificare c\xE2nd apar provoc\u0103ri noi? Cel mult una pe zi \u0219i niciuna dac\u0103 ai jucat deja."
+    - rid: 7277200763454488854
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Ora
+    - rid: 7277200763454488855
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "Anun\u021B\u0103-m\u0103"
+    - rid: 7277200763454488856
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Nu m\u0103 anun\u021Ba"
+    - rid: 7277200763454488857
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Permite notific\u0103rile \xEEn set\u0103rile telefonului."
+    - rid: 7277200763454488858
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cinci table noi \xEEn provocarea zilei!"

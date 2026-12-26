@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200758906815481
   - rid: 7277200758906815482
   - rid: 7277200758906815483
+  - rid: 7277200763454488859
+  - rid: 7277200763454488860
+  - rid: 7277200763454488861
+  - rid: 7277200763454488862
+  - rid: 7277200763454488863
+  - rid: 7277200763454488864
+  - rid: 7277200763454488865
+  - rid: 7277200763454488866
   references:
     version: 2
     RefIds:
@@ -1303,3 +1311,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Select a player to report the nickname.
+    - rid: 7277200763454488859
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Reminders
+    - rid: 7277200763454488860
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: New challenge reminder
+    - rid: 7277200763454488861
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: Would you like a reminder when there are new challenges? One a day at most, and none if you have already played.
+    - rid: 7277200763454488862
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Time
+    - rid: 7277200763454488863
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Remind me
+    - rid: 7277200763454488864
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Do not remind me
+    - rid: 7277200763454488865
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Allow notifications in the settings of the phone.
+    - rid: 7277200763454488866
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Five new boards in the daily challenge!

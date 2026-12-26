@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488786
   - rid: 7277200763454488787
   - rid: 7277200763454488788
+  - rid: 7277200763454489107
+  - rid: 7277200763454489108
+  - rid: 7277200763454489109
+  - rid: 7277200763454489110
+  - rid: 7277200763454489111
+  - rid: 7277200763454489112
+  - rid: 7277200763454489113
+  - rid: 7277200763454489114
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Selecciona un xogador para denunciar o alcume.
+    - rid: 7277200763454489107
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Avisos
+    - rid: 7277200763454489108
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Aviso de novo desaf\xEDo"
+    - rid: 7277200763454489109
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Queres un aviso cando haxa desaf\xEDos novos? Un ao d\xEDa como m\xE1ximo, e ning\xFAn se xa xogaches."
+    - rid: 7277200763454489110
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Hora
+    - rid: 7277200763454489111
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Avisarme
+    - rid: 7277200763454489112
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Non avisarme
+    - rid: 7277200763454489113
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Permite as notificaci\xF3ns nos axustes do tel\xE9fono."
+    - rid: 7277200763454489114
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Cinco taboleiros novos no desaf\xEDo do d\xEDa!"

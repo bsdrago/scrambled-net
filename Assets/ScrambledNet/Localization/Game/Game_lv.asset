@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488625
   - rid: 7277200763454488626
   - rid: 7277200763454488627
+  - rid: 7277200763454488923
+  - rid: 7277200763454488924
+  - rid: 7277200763454488925
+  - rid: 7277200763454488926
+  - rid: 7277200763454488927
+  - rid: 7277200763454488928
+  - rid: 7277200763454488929
+  - rid: 7277200763454488930
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Izv\u0113lies sp\u0113l\u0113t\u0101ju, lai zi\u0146otu par segv\u0101rdu."
+    - rid: 7277200763454488923
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atg\u0101din\u0101jumi"
+    - rid: 7277200763454488924
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jauna izaicin\u0101juma atg\u0101din\u0101jums"
+    - rid: 7277200763454488925
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vai atg\u0101din\u0101t par jauniem izaicin\u0101jumiem? Ne bie\u017E\u0101k k\u0101 reizi dien\u0101 un nemaz, ja jau esi sp\u0113l\u0113jis."
+    - rid: 7277200763454488926
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Laiks
+    - rid: 7277200763454488927
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "Atg\u0101din\u0101t"
+    - rid: 7277200763454488928
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Neatg\u0101din\u0101t"
+    - rid: 7277200763454488929
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "At\u013Cauj pazi\u0146ojumus t\u0101lru\u0146a iestat\u012Bjumos."
+    - rid: 7277200763454488930
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pieci jauni laukumi dienas izaicin\u0101jum\u0101!"

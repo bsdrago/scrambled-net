@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200758906815453
   - rid: 7277200758906815454
   - rid: 7277200758906815455
+  - rid: 7277200763454488827
+  - rid: 7277200763454488828
+  - rid: 7277200763454488829
+  - rid: 7277200763454488830
+  - rid: 7277200763454488831
+  - rid: 7277200763454488832
+  - rid: 7277200763454488833
+  - rid: 7277200763454488834
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Valitse pelaaja ilmoittaaksesi nimimerkist\xE4."
+    - rid: 7277200763454488827
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Muistutukset
+    - rid: 7277200763454488828
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Muistutus uudesta haasteesta
+    - rid: 7277200763454488829
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Haluatko muistutuksen uusista haasteista? Enint\xE4\xE4n yksi p\xE4iv\xE4ss\xE4, eik\xE4 yht\xE4\xE4n, jos olet jo pelannut."
+    - rid: 7277200763454488830
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Aika
+    - rid: 7277200763454488831
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Muistuta
+    - rid: 7277200763454488832
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4l\xE4 muistuta"
+    - rid: 7277200763454488833
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Salli ilmoitukset puhelimen asetuksissa.
+    - rid: 7277200763454488834
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Viisi uutta lautaa p\xE4iv\xE4n haasteessa!"

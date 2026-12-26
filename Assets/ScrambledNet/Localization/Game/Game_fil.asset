@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488695
   - rid: 7277200763454488696
   - rid: 7277200763454488697
+  - rid: 7277200763454489003
+  - rid: 7277200763454489004
+  - rid: 7277200763454489005
+  - rid: 7277200763454489006
+  - rid: 7277200763454489007
+  - rid: 7277200763454489008
+  - rid: 7277200763454489009
+  - rid: 7277200763454489010
   references:
     version: 2
     RefIds:
@@ -1303,3 +1311,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Pumili ng manlalaro para i-report ang palayaw.
+    - rid: 7277200763454489003
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga paalala
+    - rid: 7277200763454489004
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Paalala sa bagong hamon
+    - rid: 7277200763454489005
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: Gusto mo ba ng paalala kapag may mga bagong hamon? Isa lang bawat araw, at wala kung nakapaglaro ka na.
+    - rid: 7277200763454489006
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Oras
+    - rid: 7277200763454489007
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Paalalahanan ako
+    - rid: 7277200763454489008
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Huwag paalalahanan
+    - rid: 7277200763454489009
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Payagan ang mga notification sa settings ng telepono.
+    - rid: 7277200763454489010
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Limang bagong board sa hamon ng araw!

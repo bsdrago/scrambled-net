@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200758906815432
   - rid: 7277200758906815433
   - rid: 7277200758906815434
+  - rid: 7277200763454488803
+  - rid: 7277200763454488804
+  - rid: 7277200763454488805
+  - rid: 7277200763454488806
+  - rid: 7277200763454488807
+  - rid: 7277200763454488808
+  - rid: 7277200763454488809
+  - rid: 7277200763454488810
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Wybierz gracza, aby zg\u0142osi\u0107 jego nick."
+    - rid: 7277200763454488803
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Powiadomienia
+    - rid: 7277200763454488804
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Powiadomienie o nowym wyzwaniu
+    - rid: 7277200763454488805
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Chcesz powiadomienie o nowych wyzwaniach? Najwy\u017Cej jedno dziennie i \u017Cadnego, je\u015Bli ju\u017C grasz danego dnia."
+    - rid: 7277200763454488806
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Godzina
+    - rid: 7277200763454488807
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Powiadamiaj
+    - rid: 7277200763454488808
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Nie powiadamiaj
+    - rid: 7277200763454488809
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zezw\xF3l na powiadomienia w ustawieniach telefonu."
+    - rid: 7277200763454488810
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pi\u0119\u0107 nowych plansz w wyzwaniu dnia!"

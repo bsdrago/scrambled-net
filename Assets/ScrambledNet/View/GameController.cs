@@ -124,10 +124,12 @@ namespace ScrambledNet.View
                 || ContinueGame(SaveStore.ReadGame())))
             {
                 screens.ShowFirst(ScreenId.Paused);
+                OpenFromReminder();
                 return;
             }
             StartGame(seed == 0 && SaveStore.HasSettings ? settings.level : level);
             screens.ShowFirst(ScreenId.Welcome);
+            OpenFromReminder();
         }
 
         static int Today => DailyChallenge.GetDay(System.DateTime.UtcNow);
@@ -224,6 +226,8 @@ namespace ScrambledNet.View
                 screens.CloseJoin();
             else if (screens.Current == ScreenId.Countries)
                 screens.CloseCountries();
+            else if (screens.Current == ScreenId.Reminder)
+                screens.Reminder.Close();
             else if (screens.Current == ScreenId.Report)
                 screens.CloseReport();
             else if (screens.Current is ScreenId.History or ScreenId.Ranking)
@@ -314,11 +318,23 @@ namespace ScrambledNet.View
 
         void OnApplicationPause(bool isPaused)
         {
-            if (!isPaused || session.Board == null)
+            if (session.Board == null)
                 return;
+            if (!isPaused)
+            {
+                OpenFromReminder();
+                return;
+            }
+            screens.Reminder.Plan();
             SaveGame();
             if (!Application.isEditor)
                 PauseIfPlaying();
+        }
+
+        void OpenFromReminder()
+        {
+            if (screens.Reminder.TakeOpening())
+                screens.ShowDaily();
         }
 
         void PauseIfPlaying()
@@ -395,6 +411,7 @@ namespace ScrambledNet.View
                 screens.DailyHistory.Add(session.Day, session.Level, session.Clicks, session.ElapsedTime);
                 SaveStore.WriteDailyHistory(screens.DailyHistory);
                 _ = ranking.SendResults();
+                screens.Reminder.Plan();
             }
         }
 

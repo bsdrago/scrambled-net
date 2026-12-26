@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488730
   - rid: 7277200763454488731
   - rid: 7277200763454488732
+  - rid: 7277200763454489043
+  - rid: 7277200763454489044
+  - rid: 7277200763454489045
+  - rid: 7277200763454489046
+  - rid: 7277200763454489047
+  - rid: 7277200763454489048
+  - rid: 7277200763454489049
+  - rid: 7277200763454489050
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Selecciona un jugador per denunciar-ne el sobrenom.
+    - rid: 7277200763454489043
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Avisos
+    - rid: 7277200763454489044
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Av\xEDs de nou repte"
+    - rid: 7277200763454489045
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vols un av\xEDs quan hi hagi reptes nous? Un al dia com a m\xE0xim, i cap si ja has jugat."
+    - rid: 7277200763454489046
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Hora
+    - rid: 7277200763454489047
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Avisa'm
+    - rid: 7277200763454489048
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: No m'avisis
+    - rid: 7277200763454489049
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Permet les notificacions a la configuraci\xF3 del tel\xE8fon."
+    - rid: 7277200763454489050
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Cinc taulers nous al repte del dia!

@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488751
   - rid: 7277200763454488752
   - rid: 7277200763454488753
+  - rid: 7277200763454489067
+  - rid: 7277200763454489068
+  - rid: 7277200763454489069
+  - rid: 7277200763454489070
+  - rid: 7277200763454489071
+  - rid: 7277200763454489072
+  - rid: 7277200763454489073
+  - rid: 7277200763454489074
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Toque em um jogador para denunciar o apelido.
+    - rid: 7277200763454489067
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Avisos
+    - rid: 7277200763454489068
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Aviso de desafio novo
+    - rid: 7277200763454489069
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Quer um aviso quando houver desafios novos? No m\xE1ximo um por dia, e nenhum se voc\xEA j\xE1 jogou."
+    - rid: 7277200763454489070
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hor\xE1rio"
+    - rid: 7277200763454489071
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Avisar
+    - rid: 7277200763454489072
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "N\xE3o avisar"
+    - rid: 7277200763454489073
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Permita as notifica\xE7\xF5es nas configura\xE7\xF5es do celular."
+    - rid: 7277200763454489074
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Cinco tabuleiros novos no desafio do dia!

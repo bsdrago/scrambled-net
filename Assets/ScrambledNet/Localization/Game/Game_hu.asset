@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488639
   - rid: 7277200763454488640
   - rid: 7277200763454488641
+  - rid: 7277200763454488939
+  - rid: 7277200763454488940
+  - rid: 7277200763454488941
+  - rid: 7277200763454488942
+  - rid: 7277200763454488943
+  - rid: 7277200763454488944
+  - rid: 7277200763454488945
+  - rid: 7277200763454488946
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "V\xE1lasszon egy j\xE1t\xE9kost a becen\xE9v jelent\xE9s\xE9hez."
+    - rid: 7277200763454488939
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "Eml\xE9keztet\u0151"
+    - rid: 7277200763454488940
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Eml\xE9keztet\u0151 \xFAj kih\xEDv\xE1sra"
+    - rid: 7277200763454488941
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Szeretne eml\xE9keztet\u0151t, ha \xFAj kih\xEDv\xE1sok vannak? Naponta legfeljebb egyet, \xE9s egyet sem, ha m\xE1r j\xE1tszott."
+    - rid: 7277200763454488942
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: "Id\u0151pont"
+    - rid: 7277200763454488943
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "Eml\xE9keztessen"
+    - rid: 7277200763454488944
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ne eml\xE9keztessen"
+    - rid: 7277200763454488945
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Enged\xE9lyezze az \xE9rtes\xEDt\xE9seket a telefon be\xE1ll\xEDt\xE1saiban."
+    - rid: 7277200763454488946
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xD6t \xFAj t\xE1bla a napi kih\xEDv\xE1sban!"

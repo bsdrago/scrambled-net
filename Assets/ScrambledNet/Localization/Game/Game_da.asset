@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488688
   - rid: 7277200763454488689
   - rid: 7277200763454488690
+  - rid: 7277200763454488995
+  - rid: 7277200763454488996
+  - rid: 7277200763454488997
+  - rid: 7277200763454488998
+  - rid: 7277200763454488999
+  - rid: 7277200763454489000
+  - rid: 7277200763454489001
+  - rid: 7277200763454489002
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "V\xE6lg en spiller for at anmelde kaldenavnet."
+    - rid: 7277200763454488995
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5mindelser"
+    - rid: 7277200763454488996
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5mindelse om ny udfordring"
+    - rid: 7277200763454488997
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vil du have en p\xE5mindelse, n\xE5r der er nye udfordringer? H\xF8jst \xE9n om dagen, og ingen hvis du allerede har spillet."
+    - rid: 7277200763454488998
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Tidspunkt
+    - rid: 7277200763454488999
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5mind mig"
+    - rid: 7277200763454489000
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5mind ikke"
+    - rid: 7277200763454489001
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Tillad notifikationer i telefonens indstillinger.
+    - rid: 7277200763454489002
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Fem nye plader i dagens udfordring!

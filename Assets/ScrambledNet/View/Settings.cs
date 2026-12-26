@@ -37,6 +37,9 @@ namespace ScrambledNet.View
         public bool isRotationLocked = true;
         public bool isSizeCustom;
         public int openDaily = NoDaily;   // The level of the daily challenge that was open.
+        public ReminderChoice reminder;
+        public int reminderHour = 9;      // In the time of the phone.
+        public string openedReminder = ""; // The last one that opened the game.
         public Vector2Int chosenSize;     // It may be larger than the limit of the window now.
 
         // Where the ranking opens.
@@ -49,6 +52,11 @@ namespace ScrambledNet.View
                 level = SkillLevel.Novice;
             if (!Enum.IsDefined(typeof(SoundMode), soundMode))
                 soundMode = SoundMode.Full;
+            if (!Enum.IsDefined(typeof(ReminderChoice), reminder))
+                reminder = ReminderChoice.NotAsked;
+            if (reminderHour is < 0 or > 23)
+                reminderHour = 9;
+            openedReminder ??= "";
             themeId ??= "";
             customStartId ??= "";
             keys ??= "";

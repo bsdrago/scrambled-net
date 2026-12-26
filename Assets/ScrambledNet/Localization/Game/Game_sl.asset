@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488737
   - rid: 7277200763454488738
   - rid: 7277200763454488739
+  - rid: 7277200763454489051
+  - rid: 7277200763454489052
+  - rid: 7277200763454489053
+  - rid: 7277200763454489054
+  - rid: 7277200763454489055
+  - rid: 7277200763454489056
+  - rid: 7277200763454489057
+  - rid: 7277200763454489058
   references:
     version: 2
     RefIds:
@@ -1294,3 +1302,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Izberi igralca za prijavo vzdevka.
+    - rid: 7277200763454489051
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Opomniki
+    - rid: 7277200763454489052
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Opomnik za nov izziv
+    - rid: 7277200763454489053
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u017Deli\u0161 opomnik, ko so na voljo novi izzivi? Najve\u010D eden na dan in nobenega, \u010De si \u017Ee igral."
+    - rid: 7277200763454489054
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Ura
+    - rid: 7277200763454489055
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Opomni me
+    - rid: 7277200763454489056
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Ne opominjaj
+    - rid: 7277200763454489057
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Dovoli obvestila v nastavitvah telefona.
+    - rid: 7277200763454489058
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Pet novih plo\u0161\u010D v dnevnem izzivu!"

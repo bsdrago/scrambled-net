@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488576
   - rid: 7277200763454488577
   - rid: 7277200763454488578
+  - rid: 7277200763454488867
+  - rid: 7277200763454488868
+  - rid: 7277200763454488869
+  - rid: 7277200763454488870
+  - rid: 7277200763454488871
+  - rid: 7277200763454488872
+  - rid: 7277200763454488873
+  - rid: 7277200763454488874
   references:
     version: 2
     RefIds:
@@ -1303,3 +1311,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Kies een speler om de bijnaam te melden.
+    - rid: 7277200763454488867
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Meldingen
+    - rid: 7277200763454488868
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Melding van nieuwe uitdaging
+    - rid: 7277200763454488869
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Wil je een melding als er nieuwe uitdagingen zijn? Hoogstens \xE9\xE9n per dag, en geen als je al hebt gespeeld."
+    - rid: 7277200763454488870
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Tijd
+    - rid: 7277200763454488871
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Melden
+    - rid: 7277200763454488872
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Niet melden
+    - rid: 7277200763454488873
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Sta meldingen toe in de instellingen van de telefoon.
+    - rid: 7277200763454488874
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Vijf nieuwe borden in de dagelijkse uitdaging!

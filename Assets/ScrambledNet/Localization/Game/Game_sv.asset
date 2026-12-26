@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488772
   - rid: 7277200763454488773
   - rid: 7277200763454488774
+  - rid: 7277200763454489091
+  - rid: 7277200763454489092
+  - rid: 7277200763454489093
+  - rid: 7277200763454489094
+  - rid: 7277200763454489095
+  - rid: 7277200763454489096
+  - rid: 7277200763454489097
+  - rid: 7277200763454489098
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "V\xE4lj en spelare f\xF6r att anm\xE4la smeknamnet."
+    - rid: 7277200763454489091
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minnelser"
+    - rid: 7277200763454489092
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minnelse om ny utmaning"
+    - rid: 7277200763454489093
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Vill du f\xE5 en p\xE5minnelse n\xE4r det finns nya utmaningar? H\xF6gst en om dagen, och ingen om du redan har spelat."
+    - rid: 7277200763454489094
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Tid
+    - rid: 7277200763454489095
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minn mig"
+    - rid: 7277200763454489096
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE5minn inte"
+    - rid: 7277200763454489097
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Till\xE5t aviseringar i telefonens inst\xE4llningar."
+    - rid: 7277200763454489098
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Fem nya br\xE4dor i dagens utmaning!"

@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488590
   - rid: 7277200763454488591
   - rid: 7277200763454488592
+  - rid: 7277200763454488883
+  - rid: 7277200763454488884
+  - rid: 7277200763454488885
+  - rid: 7277200763454488886
+  - rid: 7277200763454488887
+  - rid: 7277200763454488888
+  - rid: 7277200763454488889
+  - rid: 7277200763454488890
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Takma ad\u0131 bildirmek i\xE7in bir oyuncu se\xE7."
+    - rid: 7277200763454488883
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hat\u0131rlatma"
+    - rid: 7277200763454488884
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yeni meydan okuma hat\u0131rlatmas\u0131"
+    - rid: 7277200763454488885
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Yeni meydan okumalar oldu\u011Funda hat\u0131rlatal\u0131m m\u0131? G\xFCnde en fazla bir kez, zaten oynad\u0131ysan hi\xE7."
+    - rid: 7277200763454488886
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Saat
+    - rid: 7277200763454488887
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hat\u0131rlat"
+    - rid: 7277200763454488888
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Hat\u0131rlatma"
+    - rid: 7277200763454488889
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Telefon ayarlar\u0131ndan bildirimlere izin ver."
+    - rid: 7277200763454488890
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xFCn\xFCn meydan okumas\u0131nda be\u015F yeni tahta!"

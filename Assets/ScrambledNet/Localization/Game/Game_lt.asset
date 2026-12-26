@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488716
   - rid: 7277200763454488717
   - rid: 7277200763454488718
+  - rid: 7277200763454489027
+  - rid: 7277200763454489028
+  - rid: 7277200763454489029
+  - rid: 7277200763454489030
+  - rid: 7277200763454489031
+  - rid: 7277200763454489032
+  - rid: 7277200763454489033
+  - rid: 7277200763454489034
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Pasirink \u017Eaid\u0117j\u0105, kad prane\u0161tum apie slapyvard\u012F."
+    - rid: 7277200763454489027
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Priminimai
+    - rid: 7277200763454489028
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Naujo i\u0161\u0161\u016Bkio priminimas"
+    - rid: 7277200763454489029
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ar priminti apie naujus i\u0161\u0161\u016Bkius? Daugiausia kart\u0105 per dien\u0105 ir n\u0117 karto, jei jau \u017Eaidei."
+    - rid: 7277200763454489030
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Laikas
+    - rid: 7277200763454489031
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Priminti
+    - rid: 7277200763454489032
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Nepriminti
+    - rid: 7277200763454489033
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Leisk prane\u0161imus telefono nustatymuose."
+    - rid: 7277200763454489034
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Penkios naujos lentos dienos i\u0161\u0161\u016Bkyje!"

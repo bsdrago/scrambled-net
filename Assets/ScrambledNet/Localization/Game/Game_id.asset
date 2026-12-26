@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200758906815439
   - rid: 7277200758906815440
   - rid: 7277200758906815441
+  - rid: 7277200763454488811
+  - rid: 7277200763454488812
+  - rid: 7277200763454488813
+  - rid: 7277200763454488814
+  - rid: 7277200763454488815
+  - rid: 7277200763454488816
+  - rid: 7277200763454488817
+  - rid: 7277200763454488818
   references:
     version: 2
     RefIds:
@@ -1303,3 +1311,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Pilih pemain untuk melaporkan namanya.
+    - rid: 7277200763454488811
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Pengingat
+    - rid: 7277200763454488812
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: Pengingat tantangan baru
+    - rid: 7277200763454488813
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: Mau diingatkan saat ada tantangan baru? Paling banyak sekali sehari, dan tidak ada jika kamu sudah bermain.
+    - rid: 7277200763454488814
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Waktu
+    - rid: 7277200763454488815
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Ingatkan
+    - rid: 7277200763454488816
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: Jangan ingatkan
+    - rid: 7277200763454488817
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Izinkan notifikasi di pengaturan ponsel.
+    - rid: 7277200763454488818
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: Lima papan baru di tantangan harian!

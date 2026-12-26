@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488723
   - rid: 7277200763454488724
   - rid: 7277200763454488725
+  - rid: 7277200763454489035
+  - rid: 7277200763454489036
+  - rid: 7277200763454489037
+  - rid: 7277200763454489038
+  - rid: 7277200763454489039
+  - rid: 7277200763454489040
+  - rid: 7277200763454489041
+  - rid: 7277200763454489042
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Vali m\xE4ngija, et h\xFC\xFCdnimest teatada."
+    - rid: 7277200763454489035
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Meeldetuletus
+    - rid: 7277200763454489036
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uue v\xE4ljakutse meeldetuletus"
+    - rid: 7277200763454489037
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kas soovid meeldetuletust uute v\xE4ljakutsete kohta? K\xF5ige rohkem \xFCks p\xE4evas ja mitte \xFChtegi, kui oled juba m\xE4nginud."
+    - rid: 7277200763454489038
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: Kellaaeg
+    - rid: 7277200763454489039
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: Tuleta meelde
+    - rid: 7277200763454489040
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xC4ra tuleta"
+    - rid: 7277200763454489041
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: Luba teavitused telefoni seadetes.
+    - rid: 7277200763454489042
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "Viis uut lauda p\xE4eva v\xE4ljakutses!"

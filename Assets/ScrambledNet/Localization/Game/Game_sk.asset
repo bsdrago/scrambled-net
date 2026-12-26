@@ -176,6 +176,14 @@ MonoBehaviour:
   - rid: 7277200763454488611
   - rid: 7277200763454488612
   - rid: 7277200763454488613
+  - rid: 7277200763454488907
+  - rid: 7277200763454488908
+  - rid: 7277200763454488909
+  - rid: 7277200763454488910
+  - rid: 7277200763454488911
+  - rid: 7277200763454488912
+  - rid: 7277200763454488913
+  - rid: 7277200763454488914
   references:
     version: 2
     RefIds:
@@ -1292,3 +1300,59 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Vyberte hr\xE1\u010Da a nahl\xE1ste jeho prez\xFDvku."
+    - rid: 7277200763454488907
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963008
+        m_Metadata:
+          m_Items: []
+        m_Value: Upozornenia
+    - rid: 7277200763454488908
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963009
+        m_Metadata:
+          m_Items: []
+        m_Value: "Upozornenie na nov\xFA v\xFDzvu"
+    - rid: 7277200763454488909
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963010
+        m_Metadata:
+          m_Items: []
+        m_Value: "Chcete upozornenie na nov\xE9 v\xFDzvy? Najviac jedno denne a \u017Eiadne, ak ste u\u017E hrali."
+    - rid: 7277200763454488910
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963011
+        m_Metadata:
+          m_Items: []
+        m_Value: "\u010Cas"
+    - rid: 7277200763454488911
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963012
+        m_Metadata:
+          m_Items: []
+        m_Value: "Upozorni\u0165"
+    - rid: 7277200763454488912
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963013
+        m_Metadata:
+          m_Items: []
+        m_Value: "Neupozor\u0148ova\u0165"
+    - rid: 7277200763454488913
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963014
+        m_Metadata:
+          m_Items: []
+        m_Value: "Povo\u013Ete upozornenia v nastaveniach telef\xF3nu."
+    - rid: 7277200763454488914
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924511030449963015
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4\u0165 nov\xFDch dosiek v dennej v\xFDzve!"
