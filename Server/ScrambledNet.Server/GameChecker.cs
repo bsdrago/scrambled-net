@@ -61,7 +61,8 @@ public static class GameChecker
             return Refusal.TooFast;
 
         result = new Result(game.day, (SkillLevel)game.level, submission.Player,
-            CleanNickname(submission.Nickname), replay.Clicks, replay.Time, submission.Id);
+            CleanNickname(submission.Nickname), replay.Clicks, replay.Time, submission.Id,
+            CleanCountry(submission.Country));
         return Refusal.None;
     }
 
@@ -81,6 +82,12 @@ public static class GameChecker
         bool isGood = clean.Length is > 0 and <= LongestNickname
             && clean.All(letter => char.IsLetterOrDigit(letter) || letter is ' ' or '-' or '_' or '.');
         return isGood ? clean : null;
+    }
+
+    // The two letters of ISO 3166, such as BR. The game writes the name in the language of who reads.
+    public static string? CleanCountry(string? country)
+    {
+        return country is { Length: 2 } && country.All(char.IsAsciiLetterUpper) ? country : null;
     }
 
     static SavedGame? Read(string text)

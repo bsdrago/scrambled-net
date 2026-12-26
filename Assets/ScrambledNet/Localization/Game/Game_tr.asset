@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814521
   - rid: 7277200758906814522
   - rid: 7277200758906814524
+  - rid: 7277200758906814697
+  - rid: 7277200758906814698
+  - rid: 7277200758906814699
+  - rid: 7277200758906814700
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Oyunuma d\xF6n"
+    - rid: 7277200758906814697
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Bug\xFCnk\xFC sonucun: {clicks} t\u0131klama \xB7 {time}"
+    - rid: 7277200758906814698
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Art arda g\xFCn: {days}"
+    - rid: 7277200758906814699
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sonu\xE7lar\u0131m"
+    - rid: 7277200758906814700
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xFCn"

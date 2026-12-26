@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814569
   - rid: 7277200758906814570
   - rid: 7277200758906814572
+  - rid: 7277200758906814745
+  - rid: 7277200758906814746
+  - rid: 7277200758906814747
+  - rid: 7277200758906814748
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Quay l\u1EA1i v\xE1n c\u1EE7a t\xF4i"
+    - rid: 7277200758906814745
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u1EBFt qu\u1EA3 h\xF4m nay c\u1EE7a b\u1EA1n: {clicks} l\u1EA7n nh\u1EA5p \xB7 {time}"
+    - rid: 7277200758906814746
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "S\u1ED1 ng\xE0y li\xEAn ti\u1EBFp: {days}"
+    - rid: 7277200758906814747
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u1EBFt qu\u1EA3 c\u1EE7a t\xF4i"
+    - rid: 7277200758906814748
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ng\xE0y"

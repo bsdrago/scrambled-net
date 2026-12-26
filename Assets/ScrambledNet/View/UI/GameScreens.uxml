@@ -241,6 +241,8 @@
             <ui:Label name="victory-text" class="text" />
             <ui:Label name="victory-spares" class="text" />
             <ui:Label name="victory-record" class="text" />
+            <ui:Label name="victory-daily-result" class="text" />
+            <ui:Label name="victory-streak" class="text" />
             <ui:Label class="text">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="win.finish" />
@@ -278,7 +280,10 @@
                     <loc:LocalizedString property="text" table="Game" entry="daily.title" />
                 </Bindings>
             </ui:Label>
-            <ui:Label name="daily-day" class="text" />
+            <ui:VisualElement class="daily-today">
+                <ui:Label name="daily-day" class="text" />
+                <ui:Label name="daily-streak" class="text" />
+            </ui:VisualElement>
             <ui:Label class="text">
                 <Bindings>
                     <loc:LocalizedString property="text" table="Game" entry="daily.info" />
@@ -310,6 +315,11 @@
                 <ui:ScrollView name="daily-list" horizontal-scroller-visibility="Hidden" />
             </ui:VisualElement>
             <ui:VisualElement class="row">
+                <ui:Button name="daily-history" class="button">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="daily.history" />
+                    </Bindings>
+                </ui:Button>
                 <ui:Button name="daily-back" class="button">
                     <Bindings>
                         <loc:LocalizedString property="text" table="Game" entry="about.back" />
@@ -318,6 +328,49 @@
             </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>
+    <ui:VisualElement name="history" class="screen hidden">
+        <ui:VisualElement class="box records-box">
+            <ui:Label class="title">
+                <Bindings>
+                    <loc:LocalizedString property="text" table="Game" entry="daily.history" />
+                </Bindings>
+            </ui:Label>
+            <ui:Label name="history-streak" class="text" />
+            <ui:VisualElement name="history-table">
+                <ui:VisualElement class="record-row record-header">
+                    <ui:Label class="record-cell history-date">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="daily.day" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.level" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.clicks" />
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label class="record-cell">
+                        <Bindings>
+                            <loc:LocalizedString property="text" table="Game" entry="records.time" />
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+                <ui:ScrollView name="history-list" horizontal-scroller-visibility="Hidden" />
+            </ui:VisualElement>
+            <ui:VisualElement class="row">
+                <ui:Button name="history-back" class="button main">
+                    <Bindings>
+                        <loc:LocalizedString property="text" table="Game" entry="about.back" />
+                    </Bindings>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
     <ui:VisualElement name="records" class="screen hidden">
         <ui:VisualElement class="box records-box">
             <ui:Label class="title">

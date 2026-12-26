@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814549
   - rid: 7277200758906814550
   - rid: 7277200758906814552
+  - rid: 7277200758906814725
+  - rid: 7277200758906814726
+  - rid: 7277200758906814727
+  - rid: 7277200758906814728
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Vissza a j\xE1t\xE9komhoz"
+    - rid: 7277200758906814725
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mai eredm\xE9nyed: {clicks} kattint\xE1s \xB7 {time}"
+    - rid: 7277200758906814726
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Napok egym\xE1s ut\xE1n: {days}"
+    - rid: 7277200758906814727
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "Eredm\xE9nyeim"
+    - rid: 7277200758906814728
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Nap

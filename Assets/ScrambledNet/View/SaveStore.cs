@@ -27,6 +27,7 @@ namespace ScrambledNet.View
         const string GameKey = "saved-game";
         const string DailyKey = "daily-game-";
         const string DailyResultKey = "daily-result-";
+        const string DailyHistoryKey = "daily-history";
         const string SettingsKey = "settings";
         const string HighScoresKey = "high-scores";
 
@@ -54,6 +55,25 @@ namespace ScrambledNet.View
         public static SavedGame ReadDailyResult(int day, SkillLevel level)
         {
             return ReadOfDay(DailyResultKey, day, level);
+        }
+
+        public static void WriteDailyHistory(DailyHistory history) => Write(DailyHistoryKey, history);
+
+        public static DailyHistory ReadDailyHistory()
+        {
+            var history = Read<DailyHistory>(DailyHistoryKey);
+            if (history != null)
+                return history;
+
+            // The results from before the history existed.
+            history = new DailyHistory();
+            foreach (SkillLevel level in Enum.GetValues(typeof(SkillLevel)))
+            {
+                var game = Read<SavedGame>(DailyResultKey + (int)level);
+                if (game != null)
+                    history.Add(game.day, level, game.clicks, game.elapsedTime);
+            }
+            return history;
         }
 
         static SavedGame ReadOfDay(string key, int day, SkillLevel level)

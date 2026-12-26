@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814513
   - rid: 7277200758906814514
   - rid: 7277200758906814516
+  - rid: 7277200758906814689
+  - rid: 7277200758906814690
+  - rid: 7277200758906814691
+  - rid: 7277200758906814692
   references:
     version: 2
     RefIds:
@@ -1095,3 +1099,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Terug naar mijn spel
+    - rid: 7277200758906814689
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jouw resultaat vandaag: {clicks:plural:{} klik|{} klikken} \xB7 {time}"
+    - rid: 7277200758906814690
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Dagen op rij: {days}'
+    - rid: 7277200758906814691
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Mijn resultaten
+    - rid: 7277200758906814692
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Dag

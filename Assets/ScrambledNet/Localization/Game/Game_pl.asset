@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814481
   - rid: 7277200758906814482
   - rid: 7277200758906814484
+  - rid: 7277200758906814657
+  - rid: 7277200758906814658
+  - rid: 7277200758906814659
+  - rid: 7277200758906814660
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Wr\xF3\u0107 do mojej gry"
+    - rid: 7277200758906814657
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tw\xF3j dzisiejszy wynik: {clicks:plural:{} klikni\u0119cie|{} klikni\u0119cia|{} klikni\u0119\u0107} \xB7 {time}"
+    - rid: 7277200758906814658
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dni z rz\u0119du: {days}"
+    - rid: 7277200758906814659
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Moje wyniki
+    - rid: 7277200758906814660
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dzie\u0144"

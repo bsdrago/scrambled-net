@@ -63,6 +63,7 @@ namespace ScrambledNet.View
             menuKey = keys.FindAction("Menu", true);
             highScores = SaveStore.ReadHighScores();
             screens.HighScores = highScores;
+            screens.DailyHistory = SaveStore.ReadDailyHistory();
         }
 
         void OnEnable()
@@ -213,6 +214,8 @@ namespace ScrambledNet.View
                 screens.CloseKeys();
             else if (screens.Current == ScreenId.Languages)
                 screens.CloseLanguages();
+            else if (screens.Current == ScreenId.History)
+                screens.ShowDaily();
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Daily
@@ -355,7 +358,11 @@ namespace ScrambledNet.View
         void SaveDailyResult()
         {
             if (session.IsDaily && SaveStore.ReadDailyResult(session.Day, session.Level) == null)
+            {
                 SaveStore.WriteDailyResult(session.Save());
+                screens.DailyHistory.Add(session.Day, session.Level, session.Clicks, session.ElapsedTime);
+                SaveStore.WriteDailyHistory(screens.DailyHistory);
+            }
         }
 
         void OnAnimationChanged(bool isAnimated)

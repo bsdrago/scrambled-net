@@ -144,6 +144,22 @@ public class GameCheckerTests
         Assert.That(GameChecker.CleanNickname(nickname), Is.EqualTo(expected));
     }
 
+    [TestCase("BR", "BR")]
+    [TestCase("br", null)]
+    [TestCase("BRA", null)]
+    [TestCase("B1", null)]
+    [TestCase("", null)]
+    [TestCase(null, null)]
+    public void Country_IsACodeOrNothing(string? country, string? expected)
+    {
+        Submission submission = TestGames.Send(TestGames.Play()) with { Country = country };
+        Assert.That(Check(submission, out Result? result), Is.EqualTo(Refusal.None));
+        Assert.That(result!.Country, Is.EqualTo(expected));
+        var leaderboard = new Leaderboard();
+        leaderboard.Add(result);
+        Assert.That(leaderboard.FewestClicks[0].Country, Is.EqualTo(expected));
+    }
+
     // A person never does this. It shows how long one game may keep the server busy.
     [Test]
     public void LargestGame_IsFastToCheck()

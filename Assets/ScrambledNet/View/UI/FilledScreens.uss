@@ -100,6 +100,7 @@
     font-size: 26px;
 }
 
+.filled #history-table,
 .filled #records-table {
     flex-grow: 1;
 }
@@ -426,6 +427,7 @@
     font-size: 27px;
 }
 
+.filled #history-table .record-header > .record-cell,
 .filled #daily-table .record-header > .record-cell {
     font-size: 24px;
 }

@@ -15,4 +15,5 @@ namespace ScrambledNet.Server;
 /// A game that was played again and accepted. The clicks and the time are the ones of the server.
 /// </summary>
 public sealed record Result(
-    int Day, SkillLevel Level, string Player, string? Nickname, int Clicks, float Time, string SubmissionId);
+    int Day, SkillLevel Level, string Player, string? Nickname, int Clicks, float Time, string SubmissionId,
+    string? Country = null);

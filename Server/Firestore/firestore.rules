@@ -32,12 +32,13 @@ service cloud.firestore {
     }
 
     function isSubmission(data) {
-      return data.keys().hasOnly(['player', 'nickname', 'receivedAt', 'game'])
+      return data.keys().hasOnly(['player', 'nickname', 'country', 'receivedAt', 'game'])
         && data.keys().hasAll(['player', 'receivedAt', 'game'])
         && data.player == request.auth.uid
         && data.receivedAt == request.time
         && data.game is string && data.game.size() > 0 && data.game.size() <= 262144
-        && (!('nickname' in data) || (data.nickname is string && data.nickname.size() <= 32));
+        && (!('nickname' in data) || (data.nickname is string && data.nickname.size() <= 32))
+        && (!('country' in data) || (data.country is string && data.country.matches('[A-Z][A-Z]')));
     }
   }
 }

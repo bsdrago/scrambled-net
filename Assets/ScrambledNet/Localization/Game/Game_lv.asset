@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814541
   - rid: 7277200758906814542
   - rid: 7277200758906814544
+  - rid: 7277200758906814717
+  - rid: 7277200758906814718
+  - rid: 7277200758906814719
+  - rid: 7277200758906814720
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Atpaka\u013C uz manu sp\u0113li"
+    - rid: 7277200758906814717
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tavs \u0161odienas rezult\u0101ts: {clicks:plural:{} klik\u0161\u0137u|{} klik\u0161\u0137is|{} klik\u0161\u0137i} \xB7 {time}"
+    - rid: 7277200758906814718
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dienas p\u0113c k\u0101rtas: {days}"
+    - rid: 7277200758906814719
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mani rezult\u0101ti"
+    - rid: 7277200758906814720
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Diena

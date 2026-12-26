@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814601
   - rid: 7277200758906814602
   - rid: 7277200758906814604
+  - rid: 7277200758906814777
+  - rid: 7277200758906814778
+  - rid: 7277200758906814779
+  - rid: 7277200758906814780
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Torna a la meva partida
+    - rid: 7277200758906814777
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "El teu resultat d'avui: {clicks:plural:{} clic|{} clics} \xB7 {time}"
+    - rid: 7277200758906814778
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Dies seguits: {days}'
+    - rid: 7277200758906814779
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Els meus resultats
+    - rid: 7277200758906814780
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Dia

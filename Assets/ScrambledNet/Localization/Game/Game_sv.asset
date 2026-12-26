@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814625
   - rid: 7277200758906814626
   - rid: 7277200758906814628
+  - rid: 7277200758906814801
+  - rid: 7277200758906814802
+  - rid: 7277200758906814803
+  - rid: 7277200758906814804
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Tillbaka till mitt spel
+    - rid: 7277200758906814801
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ditt resultat i dag: {clicks:plural:{} klick|{} klick} \xB7 {time}"
+    - rid: 7277200758906814802
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Dagar i rad: {days}'
+    - rid: 7277200758906814803
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Mina resultat
+    - rid: 7277200758906814804
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Dag

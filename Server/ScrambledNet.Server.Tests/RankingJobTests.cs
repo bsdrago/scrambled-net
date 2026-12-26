@@ -140,6 +140,8 @@ public class RankingJobTests
         Run();
         Assert.That(Names(Read().FewestClicks), Is.EqualTo("ana,bia"));
         Assert.That(Names(Read().ShortestTime), Is.EqualTo("ana,bia"));
+        Assert.That(Read().ClickPlaces.Total, Is.EqualTo(2));
+        Assert.That(Read().TimePlaces.Total, Is.EqualTo(2));
         Assert.That(store.ReadQueue(9), Is.Empty);
         Assert.That(Directory.GetFiles(Path.Combine(folder, "refused")), Is.Empty);
     }
@@ -168,6 +170,8 @@ public class RankingJobTests
         Assert.That(leaderboard.FewestClicks, Has.Count.EqualTo(Leaderboard.Length));
         Assert.That(leaderboard.FewestClicks[0].Player, Is.EqualTo("p149"));
         Assert.That(leaderboard.ShortestTime[0].Player, Is.EqualTo("p0"));
+        Assert.That(leaderboard.ClickPlaces.Total, Is.EqualTo(150));
+        Assert.That(leaderboard.ClickPlaces.GetPlace(500), Is.EqualTo(150), "Out of the list, but not of the count.");
     }
 
     [Test]

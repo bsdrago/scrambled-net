@@ -682,6 +682,26 @@ MonoBehaviour:
     m_Flags: 0
     m_Metadata:
       m_Items: []
+  - m_Id: 924478697332178944
+    m_Key: daily.result
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924478697332178945
+    m_Key: daily.streak
+    m_Flags: 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924478697332178946
+    m_Key: daily.history
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 924478697332178947
+    m_Key: daily.day
+    m_Flags: 0
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   references:

@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814629
   - rid: 7277200758906814630
   - rid: 7277200758906814632
+  - rid: 7277200758906814805
+  - rid: 7277200758906814806
+  - rid: 7277200758906814807
+  - rid: 7277200758906814808
   references:
     version: 2
     RefIds:
@@ -1095,3 +1099,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Kembali ke permainan saya
+    - rid: 7277200758906814805
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Keputusan anda hari ini: {clicks} klik \xB7 {time}"
+    - rid: 7277200758906814806
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Hari berturut-turut: {days}'
+    - rid: 7277200758906814807
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Keputusan saya
+    - rid: 7277200758906814808
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Hari

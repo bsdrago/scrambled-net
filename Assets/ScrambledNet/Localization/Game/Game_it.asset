@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814589
   - rid: 7277200758906814590
   - rid: 7277200758906814592
+  - rid: 7277200758906814765
+  - rid: 7277200758906814766
+  - rid: 7277200758906814767
+  - rid: 7277200758906814768
   references:
     version: 2
     RefIds:
@@ -1093,3 +1097,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Torna alla mia partita
+    - rid: 7277200758906814765
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Il tuo risultato di oggi: {clicks:plural:{} clic|{} clic} \xB7 {time}"
+    - rid: 7277200758906814766
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Giorni di fila: {days}'
+    - rid: 7277200758906814767
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: I miei risultati
+    - rid: 7277200758906814768
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Giorno

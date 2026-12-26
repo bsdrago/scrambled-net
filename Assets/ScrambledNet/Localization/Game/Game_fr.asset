@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814501
   - rid: 7277200758906814502
   - rid: 7277200758906814504
+  - rid: 7277200758906814677
+  - rid: 7277200758906814678
+  - rid: 7277200758906814679
+  - rid: 7277200758906814680
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Revenir \xE0 ma partie"
+    - rid: 7277200758906814677
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Votre r\xE9sultat du jour : {clicks:plural:{} clic|{} clics} \xB7 {time}"
+    - rid: 7277200758906814678
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jours d'affil\xE9e : {days}"
+    - rid: 7277200758906814679
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mes r\xE9sultats"
+    - rid: 7277200758906814680
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Jour

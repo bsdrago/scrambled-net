@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -41,6 +41,8 @@ namespace ScrambledNet.View
         const string GamesUrl = "https://xuti.itch.io/";
         const string PhoneGamesUrl = "https://play.google.com/store/apps/developer?id=XuTi+Game+Development";
 
+        static readonly string[] StreakLabels = { "victory-streak", "daily-streak", "history-streak" };
+
         public event Action<SkillLevel> NewGameRequested;
         public event Action<SkillLevel> DailyRequested;
         public event Action MyGameRequested;
@@ -57,12 +59,17 @@ namespace ScrambledNet.View
         readonly LocalizedString victoryText = new LocalizedString();
         readonly LocalizedString sparesText = new LocalizedString();
         readonly LocalizedString recordText = new LocalizedString();
+        readonly LocalizedString dailyResultText = new LocalizedString();
+        readonly LocalizedString streakText = new LocalizedString();
         readonly LocalizedString eraseText = new LocalizedString();
         readonly LocalizedString columnsText = new LocalizedString();
         readonly LocalizedString rowsText = new LocalizedString();
         readonly StringVariable time = new StringVariable();
         readonly IntVariable clicks = new IntVariable();
         readonly IntVariable spares = new IntVariable();
+        readonly StringVariable dailyTime = new StringVariable();
+        readonly IntVariable dailyClicks = new IntVariable();
+        readonly IntVariable streak = new IntVariable();
         readonly StringVariable bestTime = new StringVariable();
         readonly IntVariable bestClicks = new IntVariable();
         readonly StringVariable boardSize = new StringVariable();
@@ -80,6 +87,7 @@ namespace ScrambledNet.View
         bool isDaily;
         SkillLevel rulesLevel;
         bool hasRecord;
+        bool hasDailyResult;
         bool isNewRecord;
         ColorEditor colorEditor;
         KeyBindings keyBindings;
@@ -94,6 +102,7 @@ namespace ScrambledNet.View
         public ScreenId Current { get; private set; }
         public Settings Settings { get; private set; }
         public HighScores HighScores { get; set; }
+        public DailyHistory DailyHistory { get; set; }
 
         // The size for the next game, in columns and rows. Null means the size of the level.
         public Vector2Int? CustomSize => Settings.isSizeCustom ? LimitedSize : (Vector2Int?)null;
@@ -133,6 +142,11 @@ namespace ScrambledNet.View
             recordText.LocalVariables.Add(bestClicks, "clicks");
             recordText.LocalVariables.Add(boardSize, "size");
             recordText.SetReference(Table, "win.best");
+            dailyResultText.LocalVariables.Add(dailyTime, "time");
+            dailyResultText.LocalVariables.Add(dailyClicks, "clicks");
+            dailyResultText.SetReference(Table, "daily.result");
+            streakText.LocalVariables.Add(streak, "days");
+            streakText.SetReference(Table, "daily.streak");
             eraseText.SetReference(Table, "records.erase");
             columnsText.LocalVariables.Add(columns, "columns");
             columnsText.LocalVariables.Add(maxColumns, "max");
@@ -177,6 +191,8 @@ namespace ScrambledNet.View
             OnClick("victory-mine", () => MyGameRequested?.Invoke());
             OnClick("victory-continue", Close);
             OnClick("daily-back", () => Show(ScreenId.Menu));
+            OnClick("daily-history", ShowHistory);
+            OnClick("history-back", ShowDaily);
             OnClick("about-games", () => Application.OpenURL(
                 Application.platform == RuntimePlatform.Android ? PhoneGamesUrl : GamesUrl));
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
@@ -192,6 +208,9 @@ namespace ScrambledNet.View
             root.Q<Label>("victory-text").SetBinding("text", victoryText);
             root.Q<Label>("victory-spares").SetBinding("text", sparesText);
             root.Q<Label>("victory-record").SetBinding("text", recordText);
+            root.Q<Label>("victory-daily-result").SetBinding("text", dailyResultText);
+            foreach (string label in StreakLabels)
+                root.Q<Label>(label).SetBinding("text", streakText);
             root.Q<Label>("size-columns").SetBinding("text", columnsText);
             root.Q<Label>("size-rows").SetBinding("text", rowsText);
 
@@ -296,6 +315,7 @@ namespace ScrambledNet.View
             victoryText.RefreshString();
             sparesText.RefreshString();
             ShowRecord(session, newRecord);
+            ShowDailyResult(session);
             Show(ScreenId.Victory);
         }
 
@@ -639,10 +659,57 @@ namespace ScrambledNet.View
         }
 
         // One row for each level: the button, the size, and the result that counts.
+        // The result that counts, which is not the one of this game when it was played before.
+        void ShowDailyResult(GameSession session)
+        {
+            int today = DailyChallenge.GetDay(DateTime.UtcNow);
+            SavedGame result = session.IsDaily && session.Day == today
+                ? SaveStore.ReadDailyResult(today, session.Level) : null;
+            hasDailyResult = result != null;
+            if (!hasDailyResult)
+                return;
+            dailyClicks.Value = result.clicks;
+            dailyTime.Value = FormatTime(result.elapsedTime);
+            dailyResultText.RefreshString();
+            CountStreak();
+        }
+
+        void CountStreak()
+        {
+            streak.Value = DailyHistory.GetStreak(DailyChallenge.GetDay(DateTime.UtcNow));
+            streakText.RefreshString();
+        }
+
+        void ShowHistory()
+        {
+            CountStreak();
+            var list = root.Q("history-list");
+            list.Clear();
+            int day = 0;
+            foreach (DailyEntry entry in DailyHistory.GetSorted())
+            {
+                var row = new VisualElement();
+                row.AddToClassList("record-row");
+                row.EnableInClassList("history-day", entry.day != day);
+                AddRecordCell(row, entry.day != day ? FormatDay(entry.day) : "").AddToClassList("history-date");
+                var levelText = new LocalizedString();
+                levelText.SetReference(Table, GetLevelKey(entry.Level));
+                AddRecordCell(row, "").SetBinding("text", levelText);
+                AddRecordCell(row, entry.clicks.ToString());
+                AddRecordCell(row, FormatTime(entry.time));
+                list.Add(row);
+                day = entry.day;
+            }
+            Show(ScreenId.History);
+        }
+
+        static string FormatDay(int day) => $"{day / 10000}-{day / 100 % 100:00}-{day % 100:00}";
+
         public void ShowDaily()
         {
+            CountStreak();
             int day = DailyChallenge.GetDay(DateTime.UtcNow);
-            root.Q<Label>("daily-day").text = $"{day / 10000}-{day / 100 % 100:00}-{day % 100:00}";
+            root.Q<Label>("daily-day").text = FormatDay(day);
             var list = root.Q("daily-list");
             list.Clear();
             bool hasNext = false;
@@ -731,6 +798,11 @@ namespace ScrambledNet.View
             SetVisible("victory-spares", spares.Value > 0);
             SetVisible("victory-record", hasRecord);
             root.Q("victory-record").EnableInClassList("new-record", isNewRecord);
+            SetVisible("victory-daily-result", isDaily && hasDailyResult);
+            foreach (string label in StreakLabels)
+                SetVisible(label, streak.Value > 0);
+            SetVisible("victory-streak", isDaily && hasDailyResult && streak.Value > 1);
+            SetVisible("daily-history", DailyHistory != null && DailyHistory.entries.Count > 0);
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
             SetVisible("menu-keys", !UnityEngine.Device.Application.isMobilePlatform);

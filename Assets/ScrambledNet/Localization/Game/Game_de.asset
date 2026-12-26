@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814517
   - rid: 7277200758906814518
   - rid: 7277200758906814520
+  - rid: 7277200758906814693
+  - rid: 7277200758906814694
+  - rid: 7277200758906814695
+  - rid: 7277200758906814696
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Zur\xFCck zu meinem Spiel"
+    - rid: 7277200758906814693
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dein Ergebnis heute: {clicks:plural:{} Klick|{} Klicks} \xB7 {time}"
+    - rid: 7277200758906814694
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Tage in Folge: {days}'
+    - rid: 7277200758906814695
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Meine Ergebnisse
+    - rid: 7277200758906814696
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Tag

@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814621
   - rid: 7277200758906814622
   - rid: 7277200758906814624
+  - rid: 7277200758906814797
+  - rid: 7277200758906814798
+  - rid: 7277200758906814799
+  - rid: 7277200758906814800
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Natrag na moju igru
+    - rid: 7277200758906814797
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tvoj dana\u0161nji rezultat: {clicks:plural:{} klik|{} klika|{} klikova} \xB7 {time}"
+    - rid: 7277200758906814798
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Dana zaredom: {days}'
+    - rid: 7277200758906814799
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Moji rezultati
+    - rid: 7277200758906814800
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Dan

@@ -14,4 +14,5 @@ namespace ScrambledNet.Server;
 /// which the storage writes by itself.
 /// </summary>
 public sealed record Submission(
-    string Id, string Player, string? Nickname, DateTime ReceivedAt, string Game, int Failures = 0);
+    string Id, string Player, string? Nickname, DateTime ReceivedAt, string Game,
+    int Failures = 0, string? Country = null);

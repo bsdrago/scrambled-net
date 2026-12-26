@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814493
   - rid: 7277200758906814494
   - rid: 7277200758906814496
+  - rid: 7277200758906814669
+  - rid: 7277200758906814670
+  - rid: 7277200758906814671
+  - rid: 7277200758906814672
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Takaisin omaan peliin
+    - rid: 7277200758906814669
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tuloksesi t\xE4n\xE4\xE4n: {clicks:plural:{} napsautus|{} napsautusta} \xB7 {time}"
+    - rid: 7277200758906814670
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4ivi\xE4 per\xE4kk\xE4in: {days}"
+    - rid: 7277200758906814671
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Omat tulokset
+    - rid: 7277200758906814672
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4iv\xE4"

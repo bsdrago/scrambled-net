@@ -15,7 +15,7 @@ const today = () => dayOf(new Date());
 const daysAgo = days => dayOf(new Date(Date.now() - days * 24 * HOUR));
 
 const game = changes => ({
-  player: 'ana', nickname: 'Ana', receivedAt: serverTimestamp(), game: '{"version":1}', ...changes
+  player: 'ana', nickname: 'Ana', country: 'BR', receivedAt: serverTimestamp(), game: '{"version":1}', ...changes
 });
 const send = (database, id, data = game()) => setDoc(doc(database, 'queue', id), data);
 
@@ -74,6 +74,7 @@ test('a player sends one game of each level', async () => {
     await assertSucceeds(send(ana, `ana-${today()}-${level}`));
   const noName = game();
   delete noName.nickname;
+  delete noName.country;
   await assertSucceeds(send(bia, `bia-${today()}-0`, { ...noName, player: 'bia' }));
 });
 
@@ -108,7 +109,7 @@ test('strange games are refused', async () => {
   const id = `ana-${today()}-0`;
   for (const changes of [
     { extra: 1 }, { failures: -5 }, { game: '' }, { game: 5 }, { game: null }, { game: 'x'.repeat(262145) },
-    { nickname: 'x'.repeat(33) }, { nickname: 7 }, { receivedAt: Timestamp.fromMillis(Date.now() - HOUR) },
+    { nickname: 'x'.repeat(33) }, { nickname: 7 }, { country: 'Brasil' }, { country: 'br' }, { country: 5 }, { receivedAt: Timestamp.fromMillis(Date.now() - HOUR) },
     { receivedAt: 'now' }
   ])
     await assertFails(send(ana, id, game(changes)));

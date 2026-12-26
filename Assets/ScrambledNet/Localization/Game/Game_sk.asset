@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814533
   - rid: 7277200758906814534
   - rid: 7277200758906814536
+  - rid: 7277200758906814709
+  - rid: 7277200758906814710
+  - rid: 7277200758906814711
+  - rid: 7277200758906814712
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Sp\xE4\u0165 k mojej hre"
+    - rid: 7277200758906814709
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tvoj dne\u0161n\xFD v\xFDsledok: {clicks:plural:{} kliknutie|{} kliknutia|{} kliknut\xED} \xB7 {time}"
+    - rid: 7277200758906814710
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dn\xED po sebe: {days}"
+    - rid: 7277200758906814711
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "Moje v\xFDsledky"
+    - rid: 7277200758906814712
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: "De\u0148"

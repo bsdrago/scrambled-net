@@ -11,11 +11,11 @@ using ScrambledNet.Core;
 
 namespace ScrambledNet.Server;
 
-public sealed record LeaderboardEntry(string Player, string? Nickname, int Clicks, float Time);
+public sealed record LeaderboardEntry(string Player, string? Nickname, string? Country, int Clicks, float Time);
 
 /// <summary>
-/// The best players of one board of the day, in two lists, like the two records of the game.
-/// The game downloads it whole, so it stays small.
+/// The best players of one board of the day, in two lists, like the two records of the game,
+/// and the place of everyone else. The game downloads it whole, so it stays small.
 /// </summary>
 public sealed class Leaderboard
 {
@@ -26,10 +26,20 @@ public sealed class Leaderboard
     public List<LeaderboardEntry> FewestClicks { get; init; } = [];
     public List<LeaderboardEntry> ShortestTime { get; init; } = [];
 
-    // Adding the same result again changes nothing.
+    public PlaceCounts ClickPlaces { get; init; } = new();
+    public PlaceCounts TimePlaces { get; init; } = new();
+    public string? LastSubmission { get; set; }
+
+    // Adding the last result again changes nothing. A stopped visit repeats only that one.
     public void Add(Result result)
     {
-        var entry = new LeaderboardEntry(result.Player, result.Nickname, result.Clicks, result.Time);
+        if (result.SubmissionId == LastSubmission)
+            return;
+        LastSubmission = result.SubmissionId;
+        ClickPlaces.Add(result.Clicks);
+        TimePlaces.Add(PlaceCounts.GetTimeStep(result.Time));
+
+        var entry = new LeaderboardEntry(result.Player, result.Nickname, result.Country, result.Clicks, result.Time);
         Add(FewestClicks, entry, (a, b) => (a.Clicks, a.Time).CompareTo((b.Clicks, b.Time)));
         Add(ShortestTime, entry, (a, b) => (a.Time, a.Clicks).CompareTo((b.Time, b.Clicks)));
     }

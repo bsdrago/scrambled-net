@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814477
   - rid: 7277200758906814478
   - rid: 7277200758906814480
+  - rid: 7277200758906814653
+  - rid: 7277200758906814654
+  - rid: 7277200758906814655
+  - rid: 7277200758906814656
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: Volver a mi partida
+    - rid: 7277200758906814653
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tu resultado de hoy: {clicks:plural:{} clic|{} clics} \xB7 {time}"
+    - rid: 7277200758906814654
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\xEDas seguidos: {days}"
+    - rid: 7277200758906814655
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: Mis resultados
+    - rid: 7277200758906814656
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: "D\xEDa"

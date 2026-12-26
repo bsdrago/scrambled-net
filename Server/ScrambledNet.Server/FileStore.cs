@@ -17,7 +17,7 @@ namespace ScrambledNet.Server;
 /// </summary>
 public sealed class FileStore : IRankingStore
 {
-    static readonly JsonSerializerOptions Options = new() { WriteIndented = true };
+    static readonly JsonSerializerOptions Options = new() { WriteIndented = true, IncludeFields = true };
 
     readonly string root;
 

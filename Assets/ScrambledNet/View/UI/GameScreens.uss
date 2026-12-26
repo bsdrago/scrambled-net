@@ -166,8 +166,14 @@
     max-height: 100%;
 }
 
+/* Only the list gives up space, never the buttons. */
+.records-box > .row {
+    flex-shrink: 0;
+}
+
 /* The list shrinks and scrolls when it does not fit. */
 #daily-table,
+#history-table,
 #records-table {
     flex-shrink: 1;
     margin-bottom: 10px;
@@ -175,6 +181,7 @@
 
 #about-list,
 #daily-list,
+#history-list,
 #records-list {
     flex-shrink: 1;
 }
@@ -220,6 +227,7 @@
 /* Over the list, so that the columns stay under their titles. */
 #about-list .unity-scroll-view__vertical-scroller,
 #daily-list .unity-scroll-view__vertical-scroller,
+#history-list .unity-scroll-view__vertical-scroller,
 #records-list .unity-scroll-view__vertical-scroller,
 #help-list .unity-scroll-view__vertical-scroller,
 #languages-list .unity-scroll-view__vertical-scroller,
@@ -236,6 +244,7 @@
 
 #about-list .unity-scroller__low-button,
 #daily-list .unity-scroller__low-button,
+#history-list .unity-scroller__low-button,
 #records-list .unity-scroller__low-button,
 #help-list .unity-scroller__low-button,
 #languages-list .unity-scroller__low-button,
@@ -244,6 +253,7 @@
 #colors-parts .unity-scroller__low-button,
 #about-list .unity-scroller__high-button,
 #daily-list .unity-scroller__high-button,
+#history-list .unity-scroller__high-button,
 #records-list .unity-scroller__high-button,
 #help-list .unity-scroller__high-button,
 #languages-list .unity-scroller__high-button,
@@ -255,6 +265,7 @@
 
 #about-list .unity-scroller__slider,
 #daily-list .unity-scroller__slider,
+#history-list .unity-scroller__slider,
 #records-list .unity-scroller__slider,
 #help-list .unity-scroller__slider,
 #languages-list .unity-scroller__slider,
@@ -266,6 +277,7 @@
 
 #about-list .unity-base-slider__tracker,
 #daily-list .unity-base-slider__tracker,
+#history-list .unity-base-slider__tracker,
 #records-list .unity-base-slider__tracker,
 #help-list .unity-base-slider__tracker,
 #languages-list .unity-base-slider__tracker,
@@ -278,6 +290,7 @@
 
 #about-list .unity-base-slider__dragger,
 #daily-list .unity-base-slider__dragger,
+#history-list .unity-base-slider__dragger,
 #records-list .unity-base-slider__dragger,
 #help-list .unity-base-slider__dragger,
 #languages-list .unity-base-slider__dragger,
@@ -580,4 +593,26 @@
     margin: 2px 4px;
     padding: 2px 6px;
     font-size: 18px;
+}
+
+.daily-today {
+    flex-direction: row;
+    flex-shrink: 0;
+    justify-content: center;
+}
+
+.daily-today > .text {
+    margin-left: 14px;
+    margin-right: 14px;
+}
+
+.record-row > .history-date {
+    flex-basis: 0;
+    flex-grow: 1.25;
+}
+
+/* A line between the days. */
+.history-day {
+    border-top-width: 1px;
+    border-color: rgb(50, 58, 76);
 }

@@ -150,6 +150,10 @@ MonoBehaviour:
   - rid: 7277200758906814553
   - rid: 7277200758906814554
   - rid: 7277200758906814556
+  - rid: 7277200758906814729
+  - rid: 7277200758906814730
+  - rid: 7277200758906814731
+  - rid: 7277200758906814732
   references:
     version: 2
     RefIds:
@@ -1084,3 +1088,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Zp\u011Bt k m\xE9 h\u0159e"
+    - rid: 7277200758906814729
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178944
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tv\u016Fj dne\u0161n\xED v\xFDsledek: {clicks:plural:{} kliknut\xED|{} kliknut\xED|{} kliknut\xED} \xB7 {time}"
+    - rid: 7277200758906814730
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178945
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dn\xED v \u0159ad\u011B: {days}"
+    - rid: 7277200758906814731
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178946
+        m_Metadata:
+          m_Items: []
+        m_Value: "Moje v\xFDsledky"
+    - rid: 7277200758906814732
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 924478697332178947
+        m_Metadata:
+          m_Items: []
+        m_Value: Den
