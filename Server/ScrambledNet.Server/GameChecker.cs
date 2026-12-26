@@ -25,7 +25,6 @@ public static class GameChecker
 
     // Nobody keeps this pace for a whole game.
     const float MovesPerSecond = 10f;
-    const int LongestNickname = 16;
 
     static readonly JsonSerializerOptions Options = new() { IncludeFields = true, MaxDepth = 4 };
 
@@ -76,12 +75,8 @@ public static class GameChecker
     // Null means that the player has no name in the ranking. The game is still good.
     public static string? CleanNickname(string? nickname)
     {
-        if (nickname == null)
-            return null;
-        string clean = string.Join(' ', nickname.Split(' ', StringSplitOptions.RemoveEmptyEntries));
-        bool isGood = clean.Length is > 0 and <= LongestNickname
-            && clean.All(letter => char.IsLetterOrDigit(letter) || letter is ' ' or '-' or '_' or '.');
-        return isGood ? clean : null;
+        string clean = Nickname.Clean(nickname ?? "");
+        return clean == "" ? null : clean;
     }
 
     // The two letters of ISO 3166, such as BR. The game writes the name in the language of who reads.

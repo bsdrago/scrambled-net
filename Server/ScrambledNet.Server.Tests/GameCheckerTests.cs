@@ -134,9 +134,9 @@ public class GameCheckerTests
     [TestCase("  Ana   Maria ", "Ana Maria")]
     [TestCase("José_7", "José_7")]
     [TestCase("さくら", "さくら")]
-    [TestCase("12345678901234567", null)]
-    [TestCase("<b>x</b>", null)]
-    [TestCase("a\nb", null)]
+    [TestCase("12345678901234567", "1234567890123456")]
+    [TestCase("<b>x</b>", "bxb")]
+    [TestCase("a\nb", "ab")]
     [TestCase("   ", null)]
     [TestCase(null, null)]
     public void Nickname_IsCleaned(string? nickname, string? expected)

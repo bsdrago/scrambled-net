@@ -47,6 +47,8 @@ namespace ScrambledNet.View
         HighScores highScores;
         NewRecord newRecord;
         Cell lastTurnedCell;
+        DailyRanking ranking;
+        bool isDailyStarting;
         bool isStartPending;
         bool isVictoryPending;
         bool wasSolving;
@@ -64,6 +66,7 @@ namespace ScrambledNet.View
             highScores = SaveStore.ReadHighScores();
             screens.HighScores = highScores;
             screens.DailyHistory = SaveStore.ReadDailyHistory();
+            ranking = new DailyRanking(RankingService.Load());
         }
 
         void OnEnable()
@@ -79,6 +82,7 @@ namespace ScrambledNet.View
             screens.StopRequested += OnStopRequested;
             screens.NewGameRequested += OnNewGameRequested;
             screens.DailyRequested += OnDailyRequested;
+            screens.DailyOpened += OnDailyOpened;
             screens.MyGameRequested += OnMyGameRequested;
             screens.AnimationChanged += OnAnimationChanged;
             screens.SoundChanged += OnSoundChanged;
@@ -99,6 +103,7 @@ namespace ScrambledNet.View
             screens.StopRequested -= OnStopRequested;
             screens.NewGameRequested -= OnNewGameRequested;
             screens.DailyRequested -= OnDailyRequested;
+            screens.DailyOpened -= OnDailyOpened;
             screens.MyGameRequested -= OnMyGameRequested;
             screens.AnimationChanged -= OnAnimationChanged;
             screens.SoundChanged -= OnSoundChanged;
@@ -325,20 +330,40 @@ namespace ScrambledNet.View
                 screens.ShowRules(newLevel);
         }
 
+        async void OnDailyOpened()
+        {
+            await ranking.FindSeed(Today);
+            await ranking.SendResults();
+        }
+
         // Continues a challenge of today, or begins it. The other games wait in their own places.
-        void OnDailyRequested(SkillLevel newLevel)
+        async void OnDailyRequested(SkillLevel newLevel)
         {
             if (session.Day == Today && session.Level == newLevel && !session.IsSolved)
             {
                 screens.Close();
                 return;
             }
+            if (isDailyStarting)
+                return;
+            SaveGame();
+            if (ContinueGame(SaveStore.ReadDaily(Today, newLevel)))
+            {
+                screens.Close();
+                return;
+            }
+
+            isDailyStarting = true;
+            int day = Today;
+            long dailySeed = await ranking.GetSeed(day);
+            isDailyStarting = false;
+
+            // The player may have left the list meanwhile.
+            if (this == null || screens.Current != ScreenId.Daily)
+                return;
             SaveGame();
             screens.Close();
-            if (ContinueGame(SaveStore.ReadDaily(Today, newLevel)))
-                return;
-
-            session.StartDaily(Today, newLevel, DailyChallenge.GetOfflineSeed(Today));
+            session.StartDaily(day, newLevel, dailySeed);
             ShowGame(false);
             isStartPending = true;
             if (newLevel > screens.Settings.level && newLevel >= SkillLevel.Master)
@@ -362,6 +387,7 @@ namespace ScrambledNet.View
                 SaveStore.WriteDailyResult(session.Save());
                 screens.DailyHistory.Add(session.Day, session.Level, session.Clicks, session.ElapsedTime);
                 SaveStore.WriteDailyHistory(screens.DailyHistory);
+                _ = ranking.SendResults();
             }
         }
 

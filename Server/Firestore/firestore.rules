@@ -6,8 +6,9 @@ service cloud.firestore {
   match /databases/{database}/documents {
 
     // The seed of a day, for the ones who know which day they want. Nobody can list them.
+    // It needs no login, because the game only creates one for who joins the ranking.
     match /seeds/{day} {
-      allow get: if request.auth != null;
+      allow get: if true;
     }
 
     match /leaderboards/{board} {

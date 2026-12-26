@@ -45,6 +45,7 @@ namespace ScrambledNet.View
 
         public event Action<SkillLevel> NewGameRequested;
         public event Action<SkillLevel> DailyRequested;
+        public event Action DailyOpened;
         public event Action MyGameRequested;
         public event Action SolveRequested;
         public event Action StopRequested;
@@ -723,6 +724,7 @@ namespace ScrambledNet.View
             }
             root.Q("daily-back").EnableInClassList("main", !hasNext);
             Show(ScreenId.Daily);
+            DailyOpened?.Invoke();
         }
 
         VisualElement CreateDailyRow(SkillLevel level, SavedGame result, bool hasBegun, bool isNext)

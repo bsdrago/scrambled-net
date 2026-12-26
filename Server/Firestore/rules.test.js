@@ -49,7 +49,8 @@ test('a player reads the seed and the leaderboards', async () => {
 });
 
 test('who did not sign in reads and sends nothing', async () => {
-  await assertFails(getDoc(doc(visitor, 'seeds', today())));
+  await assertSucceeds(getDoc(doc(visitor, 'seeds', today())));
+  await assertFails(setDoc(doc(visitor, 'seeds', today()), { seed: 6 }));
   await assertFails(getDoc(doc(visitor, 'leaderboards', `${today()}-0`)));
   await assertFails(send(visitor, `ana-${today()}-0`));
 });

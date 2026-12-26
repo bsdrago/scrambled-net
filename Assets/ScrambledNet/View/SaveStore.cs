@@ -28,6 +28,8 @@ namespace ScrambledNet.View
         const string DailyKey = "daily-game-";
         const string DailyResultKey = "daily-result-";
         const string DailyHistoryKey = "daily-history";
+        const string DailySeedKey = "daily-seed";
+        const string RankingProfileKey = "ranking-profile";
         const string SettingsKey = "settings";
         const string HighScoresKey = "high-scores";
 
@@ -74,6 +76,19 @@ namespace ScrambledNet.View
                     history.Add(game.day, level, game.clicks, game.elapsedTime);
             }
             return history;
+        }
+
+        public static void WriteDailySeed(DailySeed seed) => Write(DailySeedKey, seed);
+
+        public static DailySeed ReadDailySeed() => Read<DailySeed>(DailySeedKey);
+
+        public static void WriteRankingProfile(RankingProfile profile) => Write(RankingProfileKey, profile);
+
+        public static RankingProfile ReadRankingProfile()
+        {
+            RankingProfile profile = Read<RankingProfile>(RankingProfileKey) ?? new RankingProfile();
+            profile.Repair();
+            return profile;
         }
 
         static SavedGame ReadOfDay(string key, int day, SkillLevel level)

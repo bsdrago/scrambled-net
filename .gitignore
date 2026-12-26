@@ -154,6 +154,9 @@ crashlytics-build.properties
 # Generated per machine by Unity 7
 /Assets/*.gen.props
 
+# The Firebase project of the ranking. Without this file the game works, but offline.
+/Assets/ScrambledNet/View/Resources/ranking.json*
+
 # Videos (local documentation)
 /Videos/
 
