@@ -162,3 +162,5 @@ crashlytics-build.properties
 /Server/**/bin/
 /Server/**/obj/
 /Server/data/
+/Server/Firestore/node_modules/
+/Server/Firestore/package-lock.json

@@ -1,0 +1,43 @@
+rules_version = '2';
+
+// The ranking of the daily challenge. The server uses a service account, which these rules
+// do not limit. They are for the players: what is not allowed here is forbidden.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // The seed of a day, for the ones who know which day they want. Nobody can list them.
+    match /seeds/{day} {
+      allow get: if request.auth != null;
+    }
+
+    match /leaderboards/{board} {
+      allow get: if request.auth != null;
+    }
+
+    // Each player may leave one game of each level, and never see, change or remove it.
+    match /queue/{id} {
+      allow create: if request.auth != null
+        && isMyGameOf(id, request.time)
+        && isSubmission(request.resource.data);
+    }
+
+    // The server accepts a game until one hour after its day.
+    function isMyGameOf(id, time) {
+      return id.matches(request.auth.uid + '-' + dayOf(time) + '-[0-4]')
+        || id.matches(request.auth.uid + '-' + dayOf(time - duration.value(1, 'h')) + '-[0-4]');
+    }
+
+    function dayOf(time) {
+      return string(time.year() * 10000 + time.month() * 100 + time.day());
+    }
+
+    function isSubmission(data) {
+      return data.keys().hasOnly(['player', 'nickname', 'receivedAt', 'game'])
+        && data.keys().hasAll(['player', 'receivedAt', 'game'])
+        && data.player == request.auth.uid
+        && data.receivedAt == request.time
+        && data.game is string && data.game.size() > 0 && data.game.size() <= 262144
+        && (!('nickname' in data) || (data.nickname is string && data.nickname.size() <= 32));
+    }
+  }
+}

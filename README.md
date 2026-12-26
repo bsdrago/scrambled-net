@@ -52,6 +52,8 @@ dotnet test Server/ScrambledNet.Server.Tests
 dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
 ```
 
+`Server/Firestore` has the access rules of the database, with tests that run in the local emulator (`npm install` and `npm test`, with Node 24 and Java 25).
+
 ## Português
 
 Port para Unity do quebra-cabeça **Scrambled Net**, com Android, Windows, Linux e WebGL como plataformas-alvo. O jogador gira as peças de uma rede embaralhada até conectar todos os terminais ao servidor.
@@ -101,3 +103,5 @@ Unity `7000.0.0b2`, com os módulos Android, Linux e Web para gerar essas versõ
 dotnet test Server/ScrambledNet.Server.Tests
 dotnet run --project Server/ScrambledNet.Server -- --folder Server/data
 ```
+
+`Server/Firestore` tem as regras de acesso do banco de dados, com testes que rodam no emulador local (`npm install` e `npm test`, com Node 24 e Java 25).
