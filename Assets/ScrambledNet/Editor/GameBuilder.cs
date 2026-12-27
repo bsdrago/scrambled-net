@@ -21,7 +21,31 @@ namespace ScrambledNet.Editor
         [MenuItem("Scrambled Net/Build/Android")]
         public static void BuildAndroid()
         {
+            EditorUserBuildSettings.buildAppBundle = false;
             Build(BuildTarget.Android, "Builds/Android/ScrambledNet.apk");
+        }
+
+        /// <summary>
+        /// Builds the signed bundle that Google Play asks for. Choose the key and type its
+        /// passwords in Player Settings > Publishing Settings first: Unity never saves them.
+        /// </summary>
+        [MenuItem("Scrambled Net/Build/Android for Google Play")]
+        public static void BuildAndroidForGooglePlay()
+        {
+            if (!PlayerSettings.Android.useCustomKeystore
+                || string.IsNullOrEmpty(PlayerSettings.Android.keystorePass)
+                || string.IsNullOrEmpty(PlayerSettings.Android.keyaliasPass))
+                throw new Exception("Choose the signing key and type its passwords in Player Settings first.");
+
+            EditorUserBuildSettings.buildAppBundle = true;
+            try
+            {
+                Build(BuildTarget.Android, $"Builds/Android/ScrambledNet-{PlayerSettings.bundleVersion}.aab");
+            }
+            finally
+            {
+                EditorUserBuildSettings.buildAppBundle = false;
+            }
         }
 
         [MenuItem("Scrambled Net/Build/Linux")]
@@ -44,6 +68,12 @@ namespace ScrambledNet.Editor
 
         static void Build(BuildTarget target, string path)
         {
+            // The notifications package adds its permissions with a class that only exists when the
+            // editor scripts were compiled for Android. Without it the reminders fail in silence.
+            if (target == BuildTarget.Android &&
+                Type.GetType("Unity.Notifications.AndroidNotificationPostProcessor, Unity.Notifications") == null)
+                throw new Exception("Switch the active platform to Android and recompile the scripts before building.");
+
             var options = new BuildPlayerOptions
             {
                 // The opening scene may have been deleted: see README.md.
