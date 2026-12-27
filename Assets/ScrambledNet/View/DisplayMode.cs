@@ -11,12 +11,13 @@ using UnityEngine;
 
 namespace ScrambledNet.View
 {
-    /// <summary>Full screen or window. Only the Windows version lets the player choose.</summary>
+    /// <summary>Full screen or window. Only the computer versions let the player choose.</summary>
     public static class DisplayMode
     {
         // The editor shows the options, but they only work in the built game.
         public static bool IsSupported =>
-            Application.platform == RuntimePlatform.WindowsPlayer || Application.isEditor;
+            Application.platform is RuntimePlatform.WindowsPlayer or RuntimePlatform.LinuxPlayer
+            || Application.isEditor;
 
         // Two thirds of the monitor: clearly a window, and still comfortable to play.
         public static void UseWindow()
