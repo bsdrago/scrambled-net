@@ -23,13 +23,23 @@ jobs:
         run: |
           sudo snap install --dangerous "$SNAP_FILE"
           snap connections xuti-scrambled-net
-          sudo apt-get update -q && sudo apt-get install -yq xvfb imagemagick x11-apps
+          sudo apt-get update -q && sudo apt-get install -yq xvfb imagemagick openbox pulseaudio pulseaudio-utils
           Xvfb :99 -screen 0 1280x720x24 & export DISPLAY=:99
           sleep 2
+          openbox &
+          # A sound server with a silent output, as on a desktop
+          export XDG_RUNTIME_DIR=/run/user/$(id -u)
+          sudo install -d -m 700 -o "$(id -u)" -g "$(id -g)" "$XDG_RUNTIME_DIR"
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=test
+          pactl set-default-sink test
           xuti-scrambled-net -logFile - > player.log 2>&1 &
           sleep 40
           import -window root screen.png || true
           pgrep -f ScrambledNet.x86_64
+          pactl list sink-inputs | tee sound.txt
+          grep -q "Sink Input" sound.txt
+          ! grep "FMOD failed" player.log
       - if: always()
         run: tail -n 80 player.log
       - if: always()
@@ -40,3 +50,4 @@ jobs:
             *.snap
             screen.png
             player.log
+            sound.txt
