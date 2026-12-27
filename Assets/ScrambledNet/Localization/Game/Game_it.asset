@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489026
   - rid: 7277200763454489327
   - rid: 7277200763454489366
+  - rid: 7277200800397393936
+  - rid: 7277200800397393937
+  - rid: 7277200800397393938
+  - rid: 7277200800397393939
   references:
     version: 2
     RefIds:
@@ -617,7 +621,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Tastiera: {move} scelgono il pezzo. Gira a sinistra: {back}. Gira a destra: {turn}. Blocca: {lock}. Pausa: {pause}. Menu: {menu}. Per cambiarli, apri Menu > Tasti.'
+        m_Value: 'Tastiera: {move} scelgono il pezzo. Gira a sinistra: {back}. Gira a destra: {turn}. Blocca: {lock}. Pausa: {pause}. Menu: {menu}. Per cambiarli, apri Menu > Opzioni > Tasti.'
     - rid: 7277200757013348899
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1381,3 +1385,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Nessuna connessione: i risultati non entrano in classifica.'
+    - rid: 7277200800397393936
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opzioni
+    - rid: 7277200800397393937
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Risultati
+    - rid: 7277200800397393938
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "La partita salvata sar\xE0 sostituita da quella nuova."
+    - rid: 7277200800397393939
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: La sfida del giorno resta salvata.

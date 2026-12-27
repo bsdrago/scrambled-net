@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488978
   - rid: 7277200763454489321
   - rid: 7277200763454489352
+  - rid: 7277200800397394076
+  - rid: 7277200800397394077
+  - rid: 7277200800397394078
+  - rid: 7277200800397394079
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Sleutelbord: {move} kies 'n te\xEBl. Draai links: {back}. Draai regs: {turn}. Sluit: {lock}. Onderbreek: {pause}. Kieslys: {menu}. Verander dit in Kieslys > Sleutels."
+        m_Value: "Sleutelbord: {move} kies 'n te\xEBl. Draai links: {back}. Draai regs: {turn}. Sluit: {lock}. Onderbreek: {pause}. Kieslys: {menu}. Verander dit in Kieslys > Opsies > Sleutels."
     - rid: 7277200757463712295
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1374,3 +1378,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Geen verbinding: resultate kom nie op die ranglys nie.'
+    - rid: 7277200800397394076
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opsies
+    - rid: 7277200800397394077
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultate
+    - rid: 7277200800397394078
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Jou gestoorde spel sal deur die nuwe een vervang word.
+    - rid: 7277200800397394079
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Die uitdaging van die dag bly gestoor.

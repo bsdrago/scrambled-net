@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488986
   - rid: 7277200763454489322
   - rid: 7277200763454489353
+  - rid: 7277200800397394016
+  - rid: 7277200800397394017
+  - rid: 7277200800397394018
+  - rid: 7277200800397394019
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "B\xE0n ph\xEDm: {move} \u0111\u1EC3 ch\u1ECDn \xF4. Xoay tr\xE1i: {back}. Xoay ph\u1EA3i: {turn}. Kh\xF3a: {lock}. T\u1EA1m d\u1EEBng: {pause}. Menu: {menu}. \u0110\u1ED5i ph\xEDm trong Menu > Ph\xEDm."
+        m_Value: "B\xE0n ph\xEDm: {move} \u0111\u1EC3 ch\u1ECDn \xF4. Xoay tr\xE1i: {back}. Xoay ph\u1EA3i: {turn}. Kh\xF3a: {lock}. T\u1EA1m d\u1EEBng: {pause}. Menu: {menu}. \u0110\u1ED5i ph\xEDm trong Menu > T\xF9y ch\u1ECDn > Ph\xEDm."
     - rid: 7277200757463449634
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Kh\xF4ng c\xF3 k\u1EBFt n\u1ED1i: k\u1EBFt qu\u1EA3 s\u1EBD kh\xF4ng v\xE0o b\u1EA3ng x\u1EBFp h\u1EA1ng."
+    - rid: 7277200800397394016
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "T\xF9y ch\u1ECDn"
+    - rid: 7277200800397394017
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: "K\u1EBFt qu\u1EA3"
+    - rid: 7277200800397394018
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xE1n \u0111\xE3 l\u01B0u c\u1EE7a b\u1EA1n s\u1EBD \u0111\u01B0\u1EE3c thay b\u1EB1ng v\xE1n m\u1EDBi."
+    - rid: 7277200800397394019
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "Th\u1EED th\xE1ch h\xF4m nay v\u1EABn \u0111\u01B0\u1EE3c l\u01B0u."

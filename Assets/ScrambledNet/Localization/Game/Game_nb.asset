@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488922
   - rid: 7277200763454489314
   - rid: 7277200763454489379
+  - rid: 7277200800397393992
+  - rid: 7277200800397393993
+  - rid: 7277200800397393994
+  - rid: 7277200800397393995
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tastatur: {move} velger brikke. Vri til venstre: {back}. Vri til h\xF8yre: {turn}. L\xE5s: {lock}. Pause: {pause}. Meny: {menu}. Endre dem under Meny > Taster."
+        m_Value: "Tastatur: {move} velger brikke. Vri til venstre: {back}. Vri til h\xF8yre: {turn}. L\xE5s: {lock}. Pause: {pause}. Meny: {menu}. Endre dem under Meny > Innstillinger > Taster."
     - rid: 7277200757463711775
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ingen forbindelse: resultatene kommer ikke p\xE5 ranglisten."
+    - rid: 7277200800397393992
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Innstillinger
+    - rid: 7277200800397393993
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultater
+    - rid: 7277200800397393994
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Det lagrede spillet ditt blir erstattet av det nye.
+    - rid: 7277200800397393995
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Dagens utfordring forblir lagret.

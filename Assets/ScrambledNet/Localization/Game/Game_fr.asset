@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488850
   - rid: 7277200763454489305
   - rid: 7277200763454489359
+  - rid: 7277200800397393932
+  - rid: 7277200800397393933
+  - rid: 7277200800397393934
+  - rid: 7277200800397393935
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Clavier : {move} pour choisir une pi\xE8ce. Tourner \xE0 gauche : {back}. Tourner \xE0 droite : {turn}. Verrouiller : {lock}. Pause : {pause}. Menu : {menu}. Pour les changer, ouvrez Menu > Touches."
+        m_Value: "Clavier : {move} pour choisir une pi\xE8ce. Tourner \xE0 gauche : {back}. Tourner \xE0 droite : {turn}. Verrouiller : {lock}. Pause : {pause}. Menu : {menu}. Pour les changer, ouvrez Menu > Options > Touches."
     - rid: 7277200757013348395
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Pas de connexion : les r\xE9sultats n'entrent pas dans le classement."
+    - rid: 7277200800397393932
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Options
+    - rid: 7277200800397393933
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: "R\xE9sultats"
+    - rid: 7277200800397393934
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Votre partie enregistr\xE9e sera remplac\xE9e par la nouvelle."
+    - rid: 7277200800397393935
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "Le d\xE9fi du jour reste enregistr\xE9."

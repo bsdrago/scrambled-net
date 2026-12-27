@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488890
   - rid: 7277200763454489310
   - rid: 7277200763454489364
+  - rid: 7277200800397393996
+  - rid: 7277200800397393997
+  - rid: 7277200800397393998
+  - rid: 7277200800397393999
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Klavye: {move} karo se\xE7er. Sola d\xF6nd\xFCr: {back}. Sa\u011Fa d\xF6nd\xFCr: {turn}. Kilitle: {lock}. Duraklat: {pause}. Men\xFC: {menu}. De\u011Fi\u015Ftirmek i\xE7in Men\xFC > Tu\u015Flar b\xF6l\xFCm\xFCn\xFC a\xE7."
+        m_Value: "Klavye: {move} karo se\xE7er. Sola d\xF6nd\xFCr: {back}. Sa\u011Fa d\xF6nd\xFCr: {turn}. Kilitle: {lock}. Duraklat: {pause}. Men\xFC: {menu}. De\u011Fi\u015Ftirmek i\xE7in Men\xFC > Se\xE7enekler > Tu\u015Flar b\xF6l\xFCm\xFCn\xFC a\xE7."
     - rid: 7277200757463450390
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ba\u011Flant\u0131 yok: sonu\xE7lar s\u0131ralamaya girmez."
+    - rid: 7277200800397393996
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Se\xE7enekler"
+    - rid: 7277200800397393997
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: "Sonu\xE7lar"
+    - rid: 7277200800397393998
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Kay\u0131tl\u0131 oyununun yerini yeni oyun alacak."
+    - rid: 7277200800397393999
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "G\xFCn\xFCn g\xF6revi kay\u0131tl\u0131 kal\u0131r."

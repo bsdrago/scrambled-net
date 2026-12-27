@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489042
   - rid: 7277200763454489329
   - rid: 7277200763454489368
+  - rid: 7277200800397394064
+  - rid: 7277200800397394065
+  - rid: 7277200800397394066
+  - rid: 7277200800397394067
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Klaviatuur: {move} \u2013 plaadi valik. P\xF6\xF6ra vasakule: {back}. P\xF6\xF6ra paremale: {turn}. Lukusta: {lock}. Paus: {pause}. Men\xFC\xFC: {menu}. Muuda: Men\xFC\xFC > Klahvid."
+        m_Value: "Klaviatuur: {move} \u2013 plaadi valik. P\xF6\xF6ra vasakule: {back}. P\xF6\xF6ra paremale: {turn}. Lukusta: {lock}. Paus: {pause}. Men\xFC\xFC: {menu}. Muuda: Men\xFC\xFC > Valikud > Klahvid."
     - rid: 7277200757463712673
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "\xDChendus puudub: tulemused ei p\xE4\xE4se edetabelisse."
+    - rid: 7277200800397394064
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Valikud
+    - rid: 7277200800397394065
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Tulemused
+    - rid: 7277200800397394066
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Uus m\xE4ng asendab sinu salvestatud m\xE4ngu."
+    - rid: 7277200800397394067
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4eva v\xE4ljakutse j\xE4\xE4b salvestatuks."

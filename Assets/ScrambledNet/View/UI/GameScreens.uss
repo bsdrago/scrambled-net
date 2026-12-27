@@ -744,3 +744,17 @@
     margin: 0;
     -unity-text-align: middle-center;
 }
+
+.spacer {
+    flex-grow: 1;
+}
+
+.level-size {
+    position: absolute;
+    right: 20px;
+    top: 0;
+    bottom: 0;
+    font-size: 19px;
+    -unity-text-align: middle-right;
+    color: rgb(160, 170, 190);
+}

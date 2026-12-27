@@ -231,11 +231,13 @@ namespace ScrambledNet.View
             else if (screens.Current == ScreenId.Report)
                 screens.CloseReport();
             else if (screens.Current is ScreenId.History or ScreenId.Ranking)
-                screens.ShowDaily();
+                screens.CloseResult();
+            else if (screens.Current == ScreenId.Records)
+                screens.Show(ScreenId.Results);
             else if (!screens.IsOpen || screens.Current == ScreenId.About
                 || screens.Current == ScreenId.Help
                 || screens.Current == ScreenId.Daily
-                || screens.Current == ScreenId.Records)
+                || screens.Current is ScreenId.NewGame or ScreenId.Results or ScreenId.Options)
                 screens.Show(ScreenId.Menu);
             else
                 screens.Close();
@@ -345,7 +347,10 @@ namespace ScrambledNet.View
 
         void OnNewGameRequested(SkillLevel newLevel)
         {
-            SkillLevel oldLevel = session.Level;
+            // The challenge waits in its own place, and does not count as a level already known.
+            SkillLevel oldLevel = screens.Settings.level;
+            if (session.IsDaily)
+                SaveGame();
             StartGame(newLevel);
 
             // The rules change at Master, and again at Insane.

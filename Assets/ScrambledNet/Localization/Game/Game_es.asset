@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488802
   - rid: 7277200763454489299
   - rid: 7277200763454489345
+  - rid: 7277200800397393928
+  - rid: 7277200800397393929
+  - rid: 7277200800397393930
+  - rid: 7277200800397393931
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Teclado: {move} eligen la pieza. Girar a la izquierda: {back}. Girar a la derecha: {turn}. Bloquear: {lock}. Pausa: {pause}. Men\xFA: {menu}. Para cambiarlas, abre Men\xFA > Teclas."
+        m_Value: "Teclado: {move} eligen la pieza. Girar a la izquierda: {back}. Girar a la derecha: {turn}. Bloquear: {lock}. Pausa: {pause}. Men\xFA: {menu}. Para cambiarlas, abre Men\xFA > Opciones > Teclas."
     - rid: 7277200742937002421
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Sin conexi\xF3n: los resultados no entran en la clasificaci\xF3n."
+    - rid: 7277200800397393928
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opciones
+    - rid: 7277200800397393929
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultados
+    - rid: 7277200800397393930
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tu partida guardada se reemplazar\xE1 por la nueva."
+    - rid: 7277200800397393931
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "El desaf\xEDo del d\xEDa queda guardado."

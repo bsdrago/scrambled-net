@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488834
   - rid: 7277200763454489303
   - rid: 7277200763454489354
+  - rid: 7277200800397394020
+  - rid: 7277200800397394021
+  - rid: 7277200800397394022
+  - rid: 7277200800397394023
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "N\xE4pp\xE4imist\xF6: {move} valitsee laatan. K\xE4\xE4nn\xE4 vasemmalle: {back}. K\xE4\xE4nn\xE4 oikealle: {turn}. Lukitse: {lock}. Tauko: {pause}. Valikko: {menu}. Vaihda: Valikko > N\xE4pp\xE4imet."
+        m_Value: "N\xE4pp\xE4imist\xF6: {move} valitsee laatan. K\xE4\xE4nn\xE4 vasemmalle: {back}. K\xE4\xE4nn\xE4 oikealle: {turn}. Lukitse: {lock}. Tauko: {pause}. Valikko: {menu}. Vaihda: Valikko > Asetukset > N\xE4pp\xE4imet."
     - rid: 7277200757463449760
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ei yhteytt\xE4: tulokset eiv\xE4t p\xE4\xE4se tulostaululle."
+    - rid: 7277200800397394020
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Asetukset
+    - rid: 7277200800397394021
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Tulokset
+    - rid: 7277200800397394022
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Uusi peli korvaa tallennetun pelisi.
+    - rid: 7277200800397394023
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "P\xE4iv\xE4n haaste pysyy tallessa."

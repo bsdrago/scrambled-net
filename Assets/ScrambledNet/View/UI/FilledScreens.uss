@@ -12,13 +12,18 @@
     justify-content: center;
 }
 
-.filled .menu-box {
+.filled .menu-groups {
+    flex-grow: 1;
     justify-content: space-between;
 }
 
 .filled .group {
     flex-grow: 1;
-    justify-content: space-around;
+    justify-content: flex-start;
+}
+
+.filled .menu-more {
+    justify-content: flex-end;
 }
 
 .filled .title {
@@ -44,15 +49,17 @@
     min-height: 96px;
 }
 
-/* A whole line for the most used button. */
-.filled #menu-continue {
-    flex-basis: 90%;     /* The margins need the rest. It grows to fill the line. */
+.filled .level {
+    font-size: 30px;
 }
 
-.filled .row > .level {
-    flex-basis: 0;
-    padding: 0;
-    font-size: 22px;
+.filled .level-size {
+    font-size: 25px;
+}
+
+.filled .new-notice {
+    margin-bottom: 14px;
+    font-size: 26px;
 }
 
 .filled .option {
@@ -187,11 +194,11 @@
 }
 
 /* A screen wider than tall has little height, so the two groups go side by side. */
-.filled-wide .menu-box {
+.filled-wide .menu-groups {
     flex-direction: row;
 }
 
-.filled-wide .menu-box > .group {
+.filled-wide .menu-groups > .group {
     flex-basis: 0;
     margin: 0 10px;
 }
@@ -405,13 +412,56 @@
     font-size: 28px;
 }
 
-.filled-wide .menu-box .row > .level {
-    font-size: 19px;
+/* The title of the challenge stays above both groups, and the buttons do not move with it. */
+.filled-wide .menu-box {
+    padding-top: 144px;
 }
 
-.filled-wide .menu-box .row > .choice {
-    min-height: 64px;
+.filled-wide #menu-challenge {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+}
+
+.filled-wide .menu-more {
+    justify-content: flex-start;
+}
+
+.filled-wide #size-choice {
+    flex-direction: row;
+}
+
+.filled-wide #size-choice > .option {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.filled-wide .new-notice {
+    margin-bottom: 6px;
     font-size: 24px;
+}
+
+/* The five levels side by side, with the size below the name. */
+.filled-wide .levels {
+    flex-direction: row;
+}
+
+.filled-wide .level {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-height: 96px;
+    padding: 0 0 26px 0;
+    font-size: 26px;
+}
+
+.filled-wide .level-size {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 8px;
+    font-size: 22px;
+    -unity-text-align: middle-center;
 }
 
 .filled-wide .option .unity-toggle__label {

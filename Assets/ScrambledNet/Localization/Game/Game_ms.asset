@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489106
   - rid: 7277200763454489337
   - rid: 7277200763454489380
+  - rid: 7277200800397394068
+  - rid: 7277200800397394069
+  - rid: 7277200800397394070
+  - rid: 7277200800397394071
   references:
     version: 2
     RefIds:
@@ -617,7 +621,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Papan kekunci: {move} memilih jubin. Putar ke kiri: {back}. Putar ke kanan: {turn}. Kunci: {lock}. Jeda: {pause}. Menu: {menu}. Tukar di Menu > Kekunci.'
+        m_Value: 'Papan kekunci: {move} memilih jubin. Putar ke kiri: {back}. Putar ke kanan: {turn}. Kunci: {lock}. Jeda: {pause}. Menu: {menu}. Tukar di Menu > Pilihan > Kekunci.'
     - rid: 7277200757699379861
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1383,3 +1387,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Tiada sambungan: keputusan tidak akan masuk kedudukan.'
+    - rid: 7277200800397394068
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Pilihan
+    - rid: 7277200800397394069
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Keputusan
+    - rid: 7277200800397394070
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Permainan anda yang disimpan akan digantikan dengan yang baharu.
+    - rid: 7277200800397394071
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Cabaran harian kekal disimpan.

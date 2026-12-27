@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488818
   - rid: 7277200763454489301
   - rid: 7277200763454489350
+  - rid: 7277200800397393944
+  - rid: 7277200800397393945
+  - rid: 7277200800397393946
+  - rid: 7277200800397393947
   references:
     version: 2
     RefIds:
@@ -617,7 +621,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Papan ketik: {move} memilih petak. Putar ke kiri: {back}. Putar ke kanan: {turn}. Kunci: {lock}. Jeda: {pause}. Menu: {menu}. Untuk mengubahnya, buka Menu > Tombol.'
+        m_Value: 'Papan ketik: {move} memilih petak. Putar ke kiri: {back}. Putar ke kanan: {turn}. Kunci: {lock}. Jeda: {pause}. Menu: {menu}. Untuk mengubahnya, buka Menu > Opsi > Tombol.'
     - rid: 7277200742937002799
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1383,3 +1387,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Tidak ada koneksi: hasil tidak masuk peringkat.'
+    - rid: 7277200800397393944
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opsi
+    - rid: 7277200800397393945
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Hasil
+    - rid: 7277200800397393946
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Permainan yang tersimpan akan diganti dengan yang baru.
+    - rid: 7277200800397393947
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Tantangan harian tetap tersimpan.

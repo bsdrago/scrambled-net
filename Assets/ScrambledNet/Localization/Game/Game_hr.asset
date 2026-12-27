@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489090
   - rid: 7277200763454489335
   - rid: 7277200763454489376
+  - rid: 7277200800397394028
+  - rid: 7277200800397394029
+  - rid: 7277200800397394030
+  - rid: 7277200800397394031
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tipkovnica: {move} \u2013 odabir plo\u010Dice. Okreni ulijevo: {back}. Okreni udesno: {turn}. Zaklju\u010Daj: {lock}. Pauza: {pause}. Izbornik: {menu}. Promjena: Izbornik > Tipke."
+        m_Value: "Tipkovnica: {move} \u2013 odabir plo\u010Dice. Okreni ulijevo: {back}. Okreni udesno: {turn}. Zaklju\u010Daj: {lock}. Pauza: {pause}. Izbornik: {menu}. Promjena: Izbornik > Opcije > Tipke."
     - rid: 7277200757699379735
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Nema veze: rezultati ne ulaze na ljestvicu.'
+    - rid: 7277200800397394028
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opcije
+    - rid: 7277200800397394029
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Rezultati
+    - rid: 7277200800397394030
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Spremljena igra bit \u0107e zamijenjena novom."
+    - rid: 7277200800397394031
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Izazov dana ostaje spremljen.

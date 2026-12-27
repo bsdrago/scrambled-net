@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489002
   - rid: 7277200763454489324
   - rid: 7277200763454489357
+  - rid: 7277200800397393988
+  - rid: 7277200800397393989
+  - rid: 7277200800397393990
+  - rid: 7277200800397393991
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tastatur: {move} v\xE6lger brik. Drej til venstre: {back}. Drej til h\xF8jre: {turn}. L\xE5s: {lock}. Pause: {pause}. Menu: {menu}. Skift dem under Menu > Taster."
+        m_Value: "Tastatur: {move} v\xE6lger brik. Drej til venstre: {back}. Drej til h\xF8jre: {turn}. L\xE5s: {lock}. Pause: {pause}. Menu: {menu}. Skift dem under Menu > Indstillinger > Taster."
     - rid: 7277200757463450012
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ingen forbindelse: resultaterne kommer ikke p\xE5 ranglisten."
+    - rid: 7277200800397393988
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Indstillinger
+    - rid: 7277200800397393989
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultater
+    - rid: 7277200800397393990
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Dit gemte spil bliver erstattet af det nye.
+    - rid: 7277200800397393991
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Dagens udfordring forbliver gemt.

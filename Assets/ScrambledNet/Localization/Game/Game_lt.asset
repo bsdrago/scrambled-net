@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489034
   - rid: 7277200763454489328
   - rid: 7277200763454489367
+  - rid: 7277200800397394056
+  - rid: 7277200800397394057
+  - rid: 7277200800397394058
+  - rid: 7277200800397394059
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Klaviat\u016Bra: {move} \u2013 plytel\u0117s pasirinkimas. Sukti kair\u0117n: {back}. Sukti de\u0161in\u0117n: {turn}. U\u017Erakinti: {lock}. Pauz\u0117: {pause}. Meniu: {menu}. Keisti: Meniu > Klavi\u0161ai."
+        m_Value: "Klaviat\u016Bra: {move} \u2013 plytel\u0117s pasirinkimas. Sukti kair\u0117n: {back}. Sukti de\u0161in\u0117n: {turn}. U\u017Erakinti: {lock}. Pauz\u0117: {pause}. Meniu: {menu}. Keisti: Meniu > Parinktys > Klavi\u0161ai."
     - rid: 7277200757463712547
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "N\u0117ra ry\u0161io: rezultatai nepateks \u012F reiting\u0105."
+    - rid: 7277200800397394056
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Parinktys
+    - rid: 7277200800397394057
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Rezultatai
+    - rid: 7277200800397394058
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "I\u0161saugot\u0105 \u017Eaidim\u0105 pakeis naujas."
+    - rid: 7277200800397394059
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dienos i\u0161\u0161\u016Bkis lieka i\u0161saugotas."

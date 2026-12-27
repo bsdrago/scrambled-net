@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489098
   - rid: 7277200763454489336
   - rid: 7277200763454489377
+  - rid: 7277200800397393984
+  - rid: 7277200800397393985
+  - rid: 7277200800397393986
+  - rid: 7277200800397393987
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tangentbord: {move} v\xE4ljer bricka. Vrid \xE5t v\xE4nster: {back}. Vrid \xE5t h\xF6ger: {turn}. L\xE5s: {lock}. Paus: {pause}. Meny: {menu}. \xC4ndra under Meny > Tangenter."
+        m_Value: "Tangentbord: {move} v\xE4ljer bricka. Vrid \xE5t v\xE4nster: {back}. Vrid \xE5t h\xF6ger: {turn}. L\xE5s: {lock}. Paus: {pause}. Meny: {menu}. \xC4ndra under Meny > Alternativ > Tangenter."
     - rid: 7277200757463450529
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Ingen anslutning: resultaten kommer inte med p\xE5 topplistan."
+    - rid: 7277200800397393984
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Alternativ
+    - rid: 7277200800397393985
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultat
+    - rid: 7277200800397393986
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ditt sparade spel ers\xE4tts av det nya."
+    - rid: 7277200800397393987
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dagens utmaning f\xF6rblir sparad."

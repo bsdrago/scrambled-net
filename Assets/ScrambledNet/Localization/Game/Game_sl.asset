@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489058
   - rid: 7277200763454489331
   - rid: 7277200763454489370
+  - rid: 7277200800397394032
+  - rid: 7277200800397394033
+  - rid: 7277200800397394034
+  - rid: 7277200800397394035
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tipkovnica: {move} \u2013 izbira plo\u0161\u010Dice. Zavrti v levo: {back}. Zavrti v desno: {turn}. Zakleni: {lock}. Premor: {pause}. Meni: {menu}. Spremeni: Meni > Tipke."
+        m_Value: "Tipkovnica: {move} \u2013 izbira plo\u0161\u010Dice. Zavrti v levo: {back}. Zavrti v desno: {turn}. Zakleni: {lock}. Premor: {pause}. Meni: {menu}. Spremeni: Meni > Mo\u017Enosti > Tipke."
     - rid: 7277200757699379357
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1374,3 +1378,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Ni povezave: rezultati ne pridejo na lestvico.'
+    - rid: 7277200800397394032
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mo\u017Enosti"
+    - rid: 7277200800397394033
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Rezultati
+    - rid: 7277200800397394034
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Shranjeno igro bo zamenjala nova.
+    - rid: 7277200800397394035
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Izziv dneva ostane shranjen.

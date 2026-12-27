@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488874
   - rid: 7277200763454489308
   - rid: 7277200763454489362
+  - rid: 7277200800397393980
+  - rid: 7277200800397393981
+  - rid: 7277200800397393982
+  - rid: 7277200800397393983
   references:
     version: 2
     RefIds:
@@ -617,7 +621,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Toetsenbord: {move} kiezen een tegel. Linksom draaien: {back}. Rechtsom draaien: {turn}. Vastzetten: {lock}. Pauze: {pause}. Menu: {menu}. Wijzigen kan via Menu > Toetsen.'
+        m_Value: 'Toetsenbord: {move} kiezen een tegel. Linksom draaien: {back}. Rechtsom draaien: {turn}. Vastzetten: {lock}. Pauze: {pause}. Menu: {menu}. Wijzigen kan via Menu > Opties > Toetsen.'
     - rid: 7277200757463450264
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1383,3 +1387,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Geen verbinding: resultaten komen niet in de ranglijst.'
+    - rid: 7277200800397393980
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opties
+    - rid: 7277200800397393981
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultaten
+    - rid: 7277200800397393982
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Je opgeslagen spel wordt vervangen door het nieuwe.
+    - rid: 7277200800397393983
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: De uitdaging van de dag blijft bewaard.

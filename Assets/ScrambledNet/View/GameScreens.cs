@@ -22,7 +22,7 @@ using UnityEngine.UIElements;
 
 namespace ScrambledNet.View
 {
-    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking, Report, Reminder }
+    public enum ScreenId { None, Welcome, Menu, Paused, Rules, Victory, Records, Help, About, Themes, Colors, Keys, Languages, Daily, History, Join, Countries, Ranking, Report, Reminder, NewGame, Results, Options }
 
     /// <summary>
     /// The screens that open over the board, one at a time. They only show and ask:
@@ -101,8 +101,11 @@ namespace ScrambledNet.View
         KeyEditor keyEditor;
         RankingScreens rankingScreens;
         ReminderScreen reminderScreen;
-        ScreenId afterThemes = ScreenId.Menu;
-        ScreenId afterLanguages = ScreenId.Menu;
+        ScreenId afterThemes = ScreenId.Options;
+        ScreenId afterLanguages = ScreenId.Options;
+        ScreenId afterResult = ScreenId.Daily;     // Where the ranking and the history came from.
+        SkillLevel chosenLevel;                    // For the next game, until it starts.
+        SkillLevel currentLevel;
         bool isFirstTime;
         bool isErasing;
         Rect safeArea;
@@ -196,6 +199,9 @@ namespace ScrambledNet.View
             SetUpTapToClose("welcome");
             SetUpTapToClose("paused");
             SetUpMenu();
+            SetUpNewGame();
+            SetUpResults();
+            SetUpOptions();
             SetUpThemes();
             keyEditor.SetUp(root);
             rankingScreens.Ranking = Ranking;
@@ -209,16 +215,16 @@ namespace ScrambledNet.View
             OnClick("victory-continue", Close);
             OnClick("daily-back", () => Show(ScreenId.Menu));
             OnClick("daily-history", ShowHistory);
-            OnClick("history-back", ShowDaily);
-            OnClick("victory-ranking", () => rankingScreens.Open(Settings.DailyLevel));
+            OnClick("history-back", CloseResult);
+            OnClick("victory-ranking", OpenRanking);
             dailyNotice.SetReference(Table, "ranking.out");
             root.Q<Label>("daily-notice").SetBinding("text", dailyNotice);
-            OnClick("daily-ranking", () => rankingScreens.Open(Settings.DailyLevel));
+            OnClick("daily-ranking", OpenRanking);
             OnClick("about-games", () => Application.OpenURL(
                 Application.platform == RuntimePlatform.Android ? PhoneGamesUrl : GamesUrl));
             OnClick("about-source", () => Application.OpenURL(SourceCodeUrl));
             OnClick("about-publisher", () => Application.OpenURL(PublisherUrl));
-            OnClick("records-back", () => Show(ScreenId.Menu));
+            OnClick("records-back", () => Show(ScreenId.Results));
             OnClick("records-erase", EraseRecords);
             root.Q<Button>("records-erase").SetBinding("text", eraseText);
             OnClick("help-back", () => Show(ScreenId.Menu));
@@ -250,14 +256,85 @@ namespace ScrambledNet.View
         void SetUpMenu()
         {
             OnClick("menu-continue", Close);
-            OnClick("menu-new", () => NewGameRequested?.Invoke(Settings.level));
+            OnClick("menu-new", ShowNewGame);
             OnClick("menu-daily", ShowDaily);
             OnClick("menu-mine", () => MyGameRequested?.Invoke());
             OnClick("menu-solve", () => SolveRequested?.Invoke());
             OnClick("menu-stop", () => StopRequested?.Invoke());
-            foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
-                OnClick(GetLevelButton(choice), () => NewGameRequested?.Invoke(choice));
+            OnClick("menu-results", () => Show(ScreenId.Results));
+            OnClick("menu-options", () => Show(ScreenId.Options));
+            OnClick("menu-help", ShowHelp);
+            OnClick("menu-about", () => Show(ScreenId.About));
+            OnClick("menu-quit", Application.Quit);
+        }
 
+        // Touching a level only chooses it: the game in progress is lost when another one starts.
+        void SetUpNewGame()
+        {
+            foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
+            {
+                BoardSize size = BoardSize.For(choice);
+                var label = new Label($"{size.Minor} × {size.Major}") { pickingMode = PickingMode.Ignore };
+                label.AddToClassList("level-size");
+                root.Q(GetLevelButton(choice)).Add(label);
+                OnClick(GetLevelButton(choice), () =>
+                {
+                    chosenLevel = choice;
+                    Refresh();
+                });
+            }
+            OnToggle("menu-size", Settings.isSizeCustom, value =>
+            {
+                Settings.isSizeCustom = value;
+                if (Settings.chosenSize == Vector2Int.zero)
+                    Settings.chosenSize = GetLevelSize();
+                SaveStore.WriteSettings(Settings);
+                Refresh();
+            });
+            OnHold("columns-less", () => ChangeSize(-1, 0));
+            OnHold("columns-more", () => ChangeSize(1, 0));
+            OnHold("rows-less", () => ChangeSize(0, -1));
+            OnHold("rows-more", () => ChangeSize(0, 1));
+            OnClick("newgame-back", () => Show(ScreenId.Menu));
+            OnClick("newgame-start", () => NewGameRequested?.Invoke(chosenLevel));
+        }
+
+        void ShowNewGame()
+        {
+            chosenLevel = Settings.level;
+            Show(ScreenId.NewGame);
+        }
+
+        void SetUpResults()
+        {
+            OnClick("results-records", ShowRecords);
+            OnClick("results-history", ShowHistory);
+            OnClick("results-ranking", OpenRanking);
+            OnClick("results-back", () => Show(ScreenId.Menu));
+        }
+
+        void OpenRanking()
+        {
+            KeepOrigin();
+            rankingScreens.Open(Settings.DailyLevel);
+        }
+
+        // The ranking and the history are reached from the challenge and from the results.
+        void KeepOrigin()
+        {
+            afterResult = Current == ScreenId.Results ? ScreenId.Results : ScreenId.Daily;
+        }
+
+        public void CloseResult()
+        {
+            if (afterResult == ScreenId.Results)
+                Show(ScreenId.Results);
+            else
+                ShowDaily();
+        }
+
+        void SetUpOptions()
+        {
             foreach (SoundMode mode in Enum.GetValues(typeof(SoundMode)))
                 OnClick(GetSoundButton(mode), () => ChangeSound(mode));
 
@@ -274,27 +351,11 @@ namespace ScrambledNet.View
                 ScreenRotation.SetLocked(value);
             });
 
-            OnToggle("menu-size", Settings.isSizeCustom, value =>
-            {
-                Settings.isSizeCustom = value;
-                if (Settings.chosenSize == Vector2Int.zero)
-                    Settings.chosenSize = GetLevelSize();
-                SaveStore.WriteSettings(Settings);
-                Refresh();
-            });
-            OnHold("columns-less", () => ChangeSize(-1, 0));
-            OnHold("columns-more", () => ChangeSize(1, 0));
-            OnHold("rows-less", () => ChangeSize(0, -1));
-            OnHold("rows-more", () => ChangeSize(0, 1));
-
             OnClick("menu-window", DisplayMode.UseWindow);
             OnClick("menu-fullscreen", DisplayMode.UseFullScreen);
             OnClick("menu-theme", ShowThemes);
-            OnClick("menu-records", ShowRecords);
-            OnClick("menu-help", ShowHelp);
             OnClick("menu-keys", ShowKeys);
-            OnClick("menu-about", () => Show(ScreenId.About));
-            OnClick("menu-quit", Application.Quit);
+            OnClick("options-back", () => Show(ScreenId.Menu));
         }
 
         void Update()
@@ -305,8 +366,8 @@ namespace ScrambledNet.View
             if (focusFrame >= 0 && Time.frameCount >= focusFrame)
                 FocusMainButton();
 
-            // Alt + Enter also changes the mode, so the menu cannot just remember it.
-            if (Current == ScreenId.Menu && root != null)
+            // Alt + Enter also changes the mode, so the options cannot just remember it.
+            if (Current == ScreenId.Options && root != null)
                 RefreshDisplayButtons();
         }
 
@@ -470,7 +531,7 @@ namespace ScrambledNet.View
 
         void ShowThemes()
         {
-            afterThemes = ScreenId.Menu;
+            afterThemes = ScreenId.Options;
             Show(ScreenId.Themes);
         }
 
@@ -544,7 +605,7 @@ namespace ScrambledNet.View
         public void CloseKeys()
         {
             keyEditor.Stop();
-            Show(ScreenId.Menu);
+            Show(ScreenId.Options);
         }
 
         void OnKeysChanged()
@@ -663,7 +724,7 @@ namespace ScrambledNet.View
         // The size of the level, lying down or standing up like the window.
         Vector2Int GetLevelSize()
         {
-            BoardSize size = BoardSize.For(Settings.level);
+            BoardSize size = BoardSize.For(chosenLevel);
             return Screen.height >= Screen.width
                 ? new Vector2Int(size.Minor, size.Major)
                 : new Vector2Int(size.Major, size.Minor);
@@ -714,6 +775,7 @@ namespace ScrambledNet.View
 
         void ShowHistory()
         {
+            KeepOrigin();
             CountStreak();
             var list = root.Q("history-list");
             list.Clear();
@@ -812,6 +874,7 @@ namespace ScrambledNet.View
         public void SetGame(SkillLevel newLevel, bool isNowDaily)
         {
             isDaily = isNowDaily;
+            currentLevel = newLevel;
             Settings.openDaily = isNowDaily ? (int)newLevel : Settings.NoDaily;
             if (!isNowDaily)
                 Settings.level = newLevel;
@@ -837,18 +900,22 @@ namespace ScrambledNet.View
                     SetVisible(screen.ToString().ToLowerInvariant(), screen == Current);
             }
 
-            // A new game would replace the one that waits while the player is in the challenge.
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
-            {
-                VisualElement button = root.Q(GetLevelButton(choice));
-                button.EnableInClassList(CurrentClass, choice == Settings.level);
-                button.SetEnabled(!isDaily);
-            }
-            SetVisible("menu-new", !isDaily);
-            SetVisible("menu-mine", isDaily);
-            SetVisible("victory-new", !isDaily);
+                root.Q(GetLevelButton(choice)).EnableInClassList(CurrentClass, choice == chosenLevel);
+
+            // The other game waits while the player is in the challenge, and a new one replaces it.
+            SavedGame waiting = SaveStore.ReadGame();
+            SetVisible("newgame-replace", waiting is { HasBegun: true });
+            SetVisible("newgame-keep", isDaily && !isSolved);
+            SetVisible("menu-challenge", isDaily);
+            var currentText = new LocalizedString();
+            currentText.SetReference(Table, GetLevelKey(currentLevel));
+            root.Q<Label>("menu-daily-level").SetBinding("text", currentText);
+            SetVisible("menu-mine", isDaily && waiting != null);
+            SetVisible("victory-new", !isDaily || waiting == null);
+            root.Q("victory-new").EnableInClassList("main", !isDaily);
             SetVisible("victory-daily", isDaily);
-            SetVisible("victory-mine", isDaily);
+            SetVisible("victory-mine", isDaily && waiting != null);
             bool isInviting = rankingScreens.IsInviting && !isOutside;
             SetVisible("victory-outside", hasDailyResult && isOutside);
             SetVisible("victory-invitation", hasDailyResult && isInviting);
@@ -874,7 +941,11 @@ namespace ScrambledNet.View
             foreach (string label in StreakLabels)
                 SetVisible(label, streak.Value > 0);
             SetVisible("victory-streak", isDaily && hasDailyResult && streak.Value > 1);
-            SetVisible("daily-history", DailyHistory != null && DailyHistory.entries.Count > 0);
+            bool hasHistory = DailyHistory != null && DailyHistory.entries.Count > 0;
+            SetVisible("daily-history", hasHistory);
+            SetVisible("results-history", hasHistory);
+            SetVisible("results-ranking", rankingScreens.IsAvailable);
+            SetVisible("results-daily", hasHistory || rankingScreens.IsAvailable);
             SetVisible("menu-quit", DisplayMode.IsSupported);
             SetVisible("menu-rotation", ScreenRotation.IsSupported);
             SetVisible("menu-keys", !UnityEngine.Device.Application.isMobilePlatform);

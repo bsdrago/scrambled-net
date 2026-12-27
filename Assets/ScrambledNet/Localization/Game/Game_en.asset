@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488866
   - rid: 7277200763454489307
   - rid: 7277200763454489361
+  - rid: 7277200800397393920
+  - rid: 7277200800397393921
+  - rid: 7277200800397393922
+  - rid: 7277200800397393923
   references:
     version: 2
     RefIds:
@@ -617,7 +621,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Keyboard: {move} choose a tile. Turn left: {back}. Turn right: {turn}. Lock: {lock}. Pause: {pause}. Menu: {menu}. To change them, open Menu > Keys.'
+        m_Value: 'Keyboard: {move} choose a tile. Turn left: {back}. Turn right: {turn}. Lock: {lock}. Pause: {pause}. Menu: {menu}. To change them, open Menu > Options > Keys.'
     - rid: 7277200742937002198
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1383,3 +1387,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'No connection: results will not enter the ranking.'
+    - rid: 7277200800397393920
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Options
+    - rid: 7277200800397393921
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Results
+    - rid: 7277200800397393922
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Your saved game will be replaced by the new one.
+    - rid: 7277200800397393923
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: The daily challenge stays saved.

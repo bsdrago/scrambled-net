@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488858
   - rid: 7277200763454489306
   - rid: 7277200763454489360
+  - rid: 7277200800397394004
+  - rid: 7277200800397394005
+  - rid: 7277200800397394006
+  - rid: 7277200800397394007
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tastatur\u0103: {move} aleg piesa. Rotire la st\xE2nga: {back}. Rotire la dreapta: {turn}. Blocare: {lock}. Pauz\u0103: {pause}. Meniu: {menu}. Schimb\u0103-le \xEEn Meniu > Taste."
+        m_Value: "Tastatur\u0103: {move} aleg piesa. Rotire la st\xE2nga: {back}. Rotire la dreapta: {turn}. Blocare: {lock}. Pauz\u0103: {pause}. Meniu: {menu}. Schimb\u0103-le \xEEn Meniu > Op\u021Biuni > Taste."
     - rid: 7277200757463450138
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "F\u0103r\u0103 conexiune: rezultatele nu intr\u0103 \xEEn clasament."
+    - rid: 7277200800397394004
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Op\u021Biuni"
+    - rid: 7277200800397394005
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Rezultate
+    - rid: 7277200800397394006
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Jocul t\u0103u salvat va fi \xEEnlocuit cu cel nou."
+    - rid: 7277200800397394007
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "Provocarea zilei r\u0103m\xE2ne salvat\u0103."

@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488882
   - rid: 7277200763454489309
   - rid: 7277200763454489372
+  - rid: 7277200800397393940
+  - rid: 7277200800397393941
+  - rid: 7277200800397393942
+  - rid: 7277200800397393943
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tastatur: {move} w\xE4hlen ein Teil. Links drehen: {back}. Rechts drehen: {turn}. Sperren: {lock}. Pause: {pause}. Men\xFC: {menu}. \xC4ndern unter Men\xFC > Tasten."
+        m_Value: "Tastatur: {move} w\xE4hlen ein Teil. Links drehen: {back}. Rechts drehen: {turn}. Sperren: {lock}. Pause: {pause}. Men\xFC: {menu}. \xC4ndern unter Men\xFC > Optionen > Tasten."
     - rid: 7277200757013348521
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Keine Verbindung: Ergebnisse kommen nicht in die Rangliste.'
+    - rid: 7277200800397393940
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Optionen
+    - rid: 7277200800397393941
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Ergebnisse
+    - rid: 7277200800397393942
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Dein gespeichertes Spiel wird durch das neue ersetzt.
+    - rid: 7277200800397393943
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Die Tagesaufgabe bleibt gespeichert.

@@ -85,7 +85,7 @@ namespace ScrambledNet.View
             OnClick("join-back", CloseJoin);
             OnClick("countries-back", CloseCountries);
             OnClick("ranking-profile", ShowJoin);
-            OnClick("ranking-back", screens.ShowDaily);
+            OnClick("ranking-back", screens.CloseResult);
             OnClick("ranking-clicks", () => ChooseOrder(false));
             OnClick("ranking-time", () => ChooseOrder(true));
             foreach (SkillLevel choice in Enum.GetValues(typeof(SkillLevel)))
@@ -191,7 +191,7 @@ namespace ScrambledNet.View
             else if (afterJoin == ScreenId.Victory)
                 screens.Show(ScreenId.Victory);
             else
-                screens.ShowDaily();
+                screens.CloseResult();
         }
 
         // Rebuilt only when the language changes.

@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489010
   - rid: 7277200763454489325
   - rid: 7277200763454489358
+  - rid: 7277200800397394072
+  - rid: 7277200800397394073
+  - rid: 7277200800397394074
+  - rid: 7277200800397394075
   references:
     version: 2
     RefIds:
@@ -617,7 +621,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: 'Keyboard: {move} para pumili ng tile. Iikot pakaliwa: {back}. Iikot pakanan: {turn}. I-lock: {lock}. I-pause: {pause}. Menu: {menu}. Baguhin sa Menu > Mga key.'
+        m_Value: 'Keyboard: {move} para pumili ng tile. Iikot pakaliwa: {back}. Iikot pakanan: {turn}. I-lock: {lock}. I-pause: {pause}. Menu: {menu}. Baguhin sa Menu > Mga opsyon > Mga key.'
     - rid: 7277200757463712421
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1383,3 +1387,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: 'Walang koneksiyon: hindi papasok sa ranking ang mga resulta.'
+    - rid: 7277200800397394072
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga opsyon
+    - rid: 7277200800397394073
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Mga resulta
+    - rid: 7277200800397394074
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: Papalitan ng bagong laro ang naka-save mong laro.
+    - rid: 7277200800397394075
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Mananatiling naka-save ang hamon ngayong araw.

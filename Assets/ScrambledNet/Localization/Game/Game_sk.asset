@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488914
   - rid: 7277200763454489313
   - rid: 7277200763454489378
+  - rid: 7277200800397394024
+  - rid: 7277200800397394025
+  - rid: 7277200800397394026
+  - rid: 7277200800397394027
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Kl\xE1vesnica: {move} \u2013 v\xFDber dielika. Oto\u010Di\u0165 do\u013Eava: {back}. Oto\u010Di\u0165 doprava: {turn}. Zamkn\xFA\u0165: {lock}. Pauza: {pause}. Ponuka: {menu}. Zmena: Ponuka > Kl\xE1vesy."
+        m_Value: "Kl\xE1vesnica: {move} \u2013 v\xFDber dielika. Oto\u010Di\u0165 do\u013Eava: {back}. Oto\u010Di\u0165 doprava: {turn}. Zamkn\xFA\u0165: {lock}. Pauza: {pause}. Ponuka: {menu}. Zmena: Ponuka > Mo\u017Enosti > Kl\xE1vesy."
     - rid: 7277200757463712043
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Bez pripojenia: v\xFDsledky sa do rebr\xED\u010Dka nedostan\xFA."
+    - rid: 7277200800397394024
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Mo\u017Enosti"
+    - rid: 7277200800397394025
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xFDsledky"
+    - rid: 7277200800397394026
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Ulo\u017Een\xE1 hra bude nahraden\xE1 novou."
+    - rid: 7277200800397394027
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "V\xFDzva d\u0148a zostane ulo\u017Een\xE1."

@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489050
   - rid: 7277200763454489330
   - rid: 7277200763454489369
+  - rid: 7277200800397394048
+  - rid: 7277200800397394049
+  - rid: 7277200800397394050
+  - rid: 7277200800397394051
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Teclat: {move} trien la pe\xE7a. Gira a l'esquerra: {back}. Gira a la dreta: {turn}. Bloqueja: {lock}. Pausa: {pause}. Men\xFA: {menu}. Canvia-les a Men\xFA > Tecles."
+        m_Value: "Teclat: {move} trien la pe\xE7a. Gira a l'esquerra: {back}. Gira a la dreta: {turn}. Bloqueja: {lock}. Pausa: {pause}. Men\xFA: {menu}. Canvia-les a Men\xFA > Opcions > Tecles."
     - rid: 7277200757699379231
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Sense connexi\xF3: els resultats no entren a la classificaci\xF3."
+    - rid: 7277200800397394048
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opcions
+    - rid: 7277200800397394049
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultats
+    - rid: 7277200800397394050
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "La teva partida desada se substituir\xE0 per la nova."
+    - rid: 7277200800397394051
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: El repte del dia queda desat.

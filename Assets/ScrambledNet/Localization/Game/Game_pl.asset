@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488810
   - rid: 7277200763454489300
   - rid: 7277200763454489349
+  - rid: 7277200800397393976
+  - rid: 7277200800397393977
+  - rid: 7277200800397393978
+  - rid: 7277200800397393979
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Klawiatura: {move} \u2013 wyb\xF3r p\u0142ytki. Obr\xF3t w lewo: {back}. Obr\xF3t w prawo: {turn}. Blokada: {lock}. Pauza: {pause}. Menu: {menu}. Zmiana: Menu > Klawisze."
+        m_Value: "Klawiatura: {move} \u2013 wyb\xF3r p\u0142ytki. Obr\xF3t w lewo: {back}. Obr\xF3t w prawo: {turn}. Blokada: {lock}. Pauza: {pause}. Menu: {menu}. Zmiana: Menu > Opcje > Klawisze."
     - rid: 7277200757409186598
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Brak po\u0142\u0105czenia: wyniki nie wejd\u0105 do rankingu."
+    - rid: 7277200800397393976
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: Opcje
+    - rid: 7277200800397393977
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Wyniki
+    - rid: 7277200800397393978
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Zapisana gra zostanie zast\u0105piona now\u0105."
+    - rid: 7277200800397393979
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: Wyzwanie dnia pozostanie zapisane.

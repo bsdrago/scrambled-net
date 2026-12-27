@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454489114
   - rid: 7277200763454489338
   - rid: 7277200763454489381
+  - rid: 7277200800397394052
+  - rid: 7277200800397394053
+  - rid: 7277200800397394054
+  - rid: 7277200800397394055
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Teclado: {move} escollen a peza. Xirar \xE1 esquerda: {back}. Xirar \xE1 dereita: {turn}. Bloquear: {lock}. Pausa: {pause}. Men\xFA: {menu}. C\xE1mbiaas en Men\xFA > Teclas."
+        m_Value: "Teclado: {move} escollen a peza. Xirar \xE1 esquerda: {back}. Xirar \xE1 dereita: {turn}. Bloquear: {lock}. Pausa: {pause}. Men\xFA: {menu}. C\xE1mbiaas en Men\xFA > Opci\xF3ns > Teclas."
     - rid: 7277200757699379987
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Sen conexi\xF3n: os resultados non entran na clasificaci\xF3n."
+    - rid: 7277200800397394052
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Opci\xF3ns"
+    - rid: 7277200800397394053
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: Resultados
+    - rid: 7277200800397394054
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "A t\xFAa partida gardada substituirase pola nova."
+    - rid: 7277200800397394055
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "O desaf\xEDo do d\xEDa queda gardado."

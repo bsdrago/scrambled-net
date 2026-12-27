@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488946
   - rid: 7277200763454489317
   - rid: 7277200763454489344
+  - rid: 7277200800397394008
+  - rid: 7277200800397394009
+  - rid: 7277200800397394010
+  - rid: 7277200800397394011
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Billenty\u0171zet: {move} \u2013 mez\u0151 v\xE1laszt\xE1sa. Forgat\xE1s balra: {back}. Forgat\xE1s jobbra: {turn}. R\xF6gz\xEDt\xE9s: {lock}. Sz\xFCnet: {pause}. Men\xFC: {menu}. M\xF3dos\xEDt\xE1s: Men\xFC > Billenty\u0171k."
+        m_Value: "Billenty\u0171zet: {move} \u2013 mez\u0151 v\xE1laszt\xE1sa. Forgat\xE1s balra: {back}. Forgat\xE1s jobbra: {turn}. R\xF6gz\xEDt\xE9s: {lock}. Sz\xFCnet: {pause}. Men\xFC: {menu}. M\xF3dos\xEDt\xE1s: Men\xFC > Be\xE1ll\xEDt\xE1sok > Billenty\u0171k."
     - rid: 7277200757409186346
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Nincs kapcsolat: az eredm\xE9nyek nem ker\xFClnek fel a ranglist\xE1ra."
+    - rid: 7277200800397394008
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Be\xE1ll\xEDt\xE1sok"
+    - rid: 7277200800397394009
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: "Eredm\xE9nyek"
+    - rid: 7277200800397394010
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "A mentett j\xE1t\xE9kod hely\xE9re az \xFAj ker\xFCl."
+    - rid: 7277200800397394011
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "A napi kih\xEDv\xE1s mentve marad."

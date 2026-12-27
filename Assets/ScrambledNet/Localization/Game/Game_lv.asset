@@ -186,6 +186,10 @@ MonoBehaviour:
   - rid: 7277200763454488930
   - rid: 7277200763454489315
   - rid: 7277200763454489342
+  - rid: 7277200800397394060
+  - rid: 7277200800397394061
+  - rid: 7277200800397394062
+  - rid: 7277200800397394063
   references:
     version: 2
     RefIds:
@@ -608,7 +612,7 @@ MonoBehaviour:
         m_KeyId: 924366293281701894
         m_Metadata:
           m_Items: []
-        m_Value: "Tastat\u016Bra: {move} \u2013 pl\u0101ksn\u012Btes izv\u0113le. Griezt pa kreisi: {back}. Griezt pa labi: {turn}. Nofiks\u0113t: {lock}. Pauze: {pause}. Izv\u0113lne: {menu}. Main\u012Bt: Izv\u0113lne > Tausti\u0146i."
+        m_Value: "Tastat\u016Bra: {move} \u2013 pl\u0101ksn\u012Btes izv\u0113le. Griezt pa kreisi: {back}. Griezt pa labi: {turn}. Nofiks\u0113t: {lock}. Pauze: {pause}. Izv\u0113lne: {menu}. Main\u012Bt: Izv\u0113lne > Iesp\u0113jas > Tausti\u0146i."
     - rid: 7277200757463712169
       type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
       data:
@@ -1372,3 +1376,31 @@ MonoBehaviour:
         m_Metadata:
           m_Items: []
         m_Value: "Nav savienojuma: rezult\u0101ti netiks iek\u013Cauti rang\u0101."
+    - rid: 7277200800397394060
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799404367872
+        m_Metadata:
+          m_Items: []
+        m_Value: "Iesp\u0113jas"
+    - rid: 7277200800397394061
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562176
+        m_Metadata:
+          m_Items: []
+        m_Value: "Rezult\u0101ti"
+    - rid: 7277200800397394062
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562177
+        m_Metadata:
+          m_Items: []
+        m_Value: "Saglab\u0101to sp\u0113li aizst\u0101s jaun\u0101."
+    - rid: 7277200800397394063
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 925086799408562178
+        m_Metadata:
+          m_Items: []
+        m_Value: "Dienas izaicin\u0101jums paliek saglab\u0101ts."
