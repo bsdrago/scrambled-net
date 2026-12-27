@@ -1,0 +1,47 @@
+# Packs the released Linux files. For a new version, change version, source and source-checksum.
+name: xuti-scrambled-net
+title: Scrambled Net (XUTI)
+version: "1.1"
+summary: Turn the pieces and connect every computer to the server
+description: |
+  The network got scrambled. Every piece of cable turns in place, and you have to
+  bring the data from the server to all the computers.
+
+  - Boards of every size, from a quick 4x4 to giants with hundreds of pieces
+  - Daily challenge: five new boards every day, the same for everyone
+  - Optional world ranking
+  - 10 themes and a color editor
+  - 40 languages
+  - Your game is saved, and there are no ads
+
+  This is a Unity port of the open source Android game Scrambled Net, by Ian Cameron
+  Smith (2007-2010) and Michael Mueller (2014). Port by Bruno Drago, XUTI GAME
+  DEVELOPMENT. It is not the snap "scrambled-net", which is another port of the same game.
+license: GPL-2.0-only
+website: https://xuti.net/2026/12/scrambled-net/
+source-code: https://github.com/bsdrago/scrambled-net
+issues: https://github.com/bsdrago/scrambled-net/issues
+contact: mailto:xuti@xuti.net
+icon: snap/gui/icon.png
+
+base: core24
+grade: stable
+confinement: strict
+platforms:
+  amd64:
+
+apps:
+  xuti-scrambled-net:
+    command: game/ScrambledNet.x86_64
+    extensions: [gnome]
+    plugs:
+      - audio-playback
+      - network
+
+parts:
+  game:
+    plugin: dump
+    source: https://github.com/bsdrago/scrambled-net/releases/download/v$CRAFT_PROJECT_VERSION/scrambled-net-$CRAFT_PROJECT_VERSION-linux.tar.gz
+    source-checksum: sha256/db7012f6dc5eb1a9d7da68ac757afe3edc061d77c77242bea398a1efedf63656
+    organize:
+      "*": game/

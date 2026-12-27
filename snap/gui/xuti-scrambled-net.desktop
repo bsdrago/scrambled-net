@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Scrambled Net
+Comment=Turn the pieces and connect every computer to the server
+Comment[pt_BR]=Gire as peças e ligue todos os computadores ao servidor
+Exec=xuti-scrambled-net
+Icon=${SNAP}/meta/gui/icon.png
+Terminal=false
+Categories=Game;LogicGame;

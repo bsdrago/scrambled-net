@@ -1,0 +1,42 @@
+# Builds the snap and opens the game once, to see that the package works. Publishes nothing.
+name: Snap
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [ "snap/**", ".github/workflows/snap.yml" ]
+
+permissions:
+  contents: read
+
+jobs:
+  snap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: snapcore/action-build@v1
+        id: build
+      - name: Open the game
+        env:
+          SNAP_FILE: ${{ steps.build.outputs.snap }}
+        run: |
+          sudo snap install --dangerous "$SNAP_FILE"
+          snap connections xuti-scrambled-net
+          sudo apt-get update -q && sudo apt-get install -yq xvfb imagemagick x11-apps
+          Xvfb :99 -screen 0 1280x720x24 & export DISPLAY=:99
+          sleep 2
+          xuti-scrambled-net -logFile - > player.log 2>&1 &
+          sleep 40
+          import -window root screen.png || true
+          pgrep -f ScrambledNet.x86_64
+      - if: always()
+        run: tail -n 80 player.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: snap
+          path: |
+            *.snap
+            screen.png
+            player.log
