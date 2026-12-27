@@ -38,7 +38,8 @@ namespace ScrambledNet.View
         const string CurrentClass = "current";
         const string SourceCodeUrl = "https://github.com/bsdrago/scrambled-net";
         const string PublisherUrl = "https://www.xuti.net";
-        const string PrivacyUrl = "";    // Without an address, the button stays hidden.
+        const string PrivacyUrl = "https://xuti.net/privacy-policy/#games";    // Empty hides the button.
+        const string PortuguesePrivacyUrl = "https://xuti.net/politica-de-privacidade/#games";
         const string GamesUrl = "https://xuti.itch.io/";
         const string PhoneGamesUrl = "https://play.google.com/store/apps/developer?id=XuTi+Game+Development";
 
@@ -221,7 +222,8 @@ namespace ScrambledNet.View
             OnClick("records-erase", EraseRecords);
             root.Q<Button>("records-erase").SetBinding("text", eraseText);
             OnClick("help-back", () => Show(ScreenId.Menu));
-            OnClick("about-privacy", () => Application.OpenURL(PrivacyUrl));
+            OnClick("about-privacy", () => Application.OpenURL(
+                LocalizationSettings.SelectedLocale.Identifier.Code.StartsWith("pt") ? PortuguesePrivacyUrl : PrivacyUrl));
             SetVisible("about-privacy", PrivacyUrl.Length > 0);
             OnClick("about-back", () => Show(ScreenId.Menu));
             OnClick("keys-back", CloseKeys);

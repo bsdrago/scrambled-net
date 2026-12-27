@@ -40,7 +40,7 @@ The ranking only exists when `Assets/ScrambledNet/View/Resources/ranking.json` p
 
 1. Create your own Firebase project and server. Do not use the ones of another version.
 2. Write your own policy, with your name, a way to contact you, where your data is stored, how long you keep it and how to erase it.
-3. Put its address in `PrivacyUrl`, in `Assets/ScrambledNet/View/GameScreens.cs`. The button on the About screen appears by itself.
+3. The button on the About screen opens the policy of XUTI. Put the address of yours in `PrivacyUrl` and `PortuguesePrivacyUrl`, in `Assets/ScrambledNet/View/GameScreens.cs`. An empty `PrivacyUrl` hides the button.
 4. Decide the minimum age for the ranking. The game does not ask for the age.
 5. Fill in the data forms of the stores to match your policy.
 6. If you add ads, analytics or other services, this overview is no longer enough.
@@ -83,7 +83,7 @@ O ranking só existe quando `Assets/ScrambledNet/View/Resources/ranking.json` ap
 
 1. Crie o seu próprio projeto do Firebase e o seu servidor. Não use os de outra versão.
 2. Escreva a sua política, com o seu nome, uma forma de contato, onde os dados ficam, por quanto tempo e como apagá-los.
-3. Ponha o endereço dela em `PrivacyUrl`, em `Assets/ScrambledNet/View/GameScreens.cs`. O botão da tela Sobre aparece sozinho.
+3. O botão da tela Sobre abre a política da XUTI. Ponha o endereço da sua em `PrivacyUrl` e `PortuguesePrivacyUrl`, em `Assets/ScrambledNet/View/GameScreens.cs`. Com `PrivacyUrl` vazio, o botão some.
 4. Decida a idade mínima do ranking. O jogo não pergunta a idade.
 5. Preencha os formulários de dados das lojas de acordo com a sua política.
 6. Se você acrescentar anúncios, ferramentas de análise ou outros serviços, este apanhado deixa de ser suficiente.
